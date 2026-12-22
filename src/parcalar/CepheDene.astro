@@ -1,39 +1,70 @@
 ---
-// Cepheyi deneyin: seçimler radyo düğmesi, görünüm tamamen CSS (src/stil/dene.css). JavaScript gerekmez.
+// Cepheyi deneyin: 4 sistem × 4 renk × gündüz/gece için hazır görseller (src/gorseller/cephe). Görselleri üreten araç: araclar/cephe
 import '../stil/dene.css';
-import { sayfaYolu, sistemler, u } from '../lib/veri.js';
+import { getImage } from 'astro:assets';
+import { gorsel, sayfaYolu, sistemler, u } from '../lib/veri.js';
 import { M } from '../lib/metin.js';
 const { dil } = Astro.props, m = M[dil].dene;
-const secenek = [['silikon', 'siliconeFacade'], ['kapakli', 'cappedFacade'], ['kompozit', 'compositePanel'], ['mesh', 'meshFacade']].map(([k, a]) => ({ k, s: sistemler.find((x) => x.anahtar === a) })).filter((x) => x.s);
-const EN = 4, DERIN = 3, KAT = 6, B = 74, H = 58, PARAPET = 0.3;
-const n = (x, y, z) => [(x - y) * B * 0.866, (x + y) * B * 0.5 - z * H].map((s) => +s.toFixed(1));
-const yol = (...p) => 'M' + p.map((q) => q.join(' ')).join('L');
-const dizi = (k) => Array.from({ length: k }, (_, i) => i);
-const dort = (f, a, b, c, d) => yol(f(a, c), f(b, c), f(b, d), f(a, d)) + 'Z';
-const yuz = (k, f, ek) => dizi(k * 2).flatMap((i) => dizi(KAT).map((z) => {
-  const r = (i * 13 + z * 7 + ek * 3) % 10;
-  return { g: (KAT - 1 - z) * 55 + i * 45 + ek * 180, r, dolu: (i + z * 2 + ek) % 4 === 0, cam: dort(f, i / 2, i / 2 + 0.5, z + PARAPET, z + 1), alt: dort(f, i / 2, i / 2 + 0.5, z, z + PARAPET), tum: dort(f, i / 2, i / 2 + 0.5, z, z + 1) };
-}));
-const yuzler = [{ ad: 'sol', p: yuz(EN, (x, z) => n(x, DERIN, z), 0) }, { ad: 'sag', p: yuz(DERIN, (y, z) => n(EN, DERIN - y, z), 1) }];
-const kapak = [...dizi(EN * 2 + 1).map((x) => [n(x / 2, DERIN, 0), n(x / 2, DERIN, KAT)]), ...dizi(DERIN * 2).map((y) => [n(EN, y / 2, 0), n(EN, y / 2, KAT)]), ...dizi(KAT + 1).flatMap((z) => [[n(0, DERIN, z), n(EN, DERIN, z)], [n(EN, DERIN, z), n(EN, 0, z)]]), ...dizi(KAT).flatMap((z) => [[n(0, DERIN, z + PARAPET), n(EN, DERIN, z + PARAPET)], [n(EN, DERIN, z + PARAPET), n(EN, 0, z + PARAPET)]])].map((p) => yol(...p));
-const cati = yol(n(0, DERIN, KAT), n(0, 0, KAT), n(EN, 0, KAT), n(EN, DERIN, KAT)) + 'Z';
-const zemin = yol(n(-0.8, DERIN + 0.8, 0), n(-0.8, -0.8, 0), n(EN + 0.8, -0.8, 0), n(EN + 0.8, DERIN + 0.8, 0)) + 'Z';
+const secenek = [['silikon', 'siliconeFacade'], ['kapakli', 'cappedFacade'], ['kompozit', 'compositePanel'], ['mesh', 'meshFacade']].map(([k, a], i) => ({ k, ad: m.kisa[i], s: sistemler.find((x) => x.anahtar === a) })).filter((x) => x.s);
+const RENK = ['antrasit', 'gri', 'bronz', 'beyaz'], ZAMAN = ['gunduz', 'gece'], ILK = [secenek[0]?.k, RENK[0], ZAMAN[0]].join('-');
+const boyutlar = async (ad) => Promise.all([1440, 1920].map(async (width) => (await getImage({ src: gorsel(`/src/gorseller/cephe/${ad}.webp`), width, quality: 80 })).src));
+const adlar = [...secenek.map((x) => x.k).flatMap((k) => RENK.flatMap((r) => ZAMAN.map((z) => [k, r, z].join('-')))), ...ZAMAN.map((z) => `iskelet-${z}`), 'maske'];
+const kareler = Object.fromEntries(await Promise.all(adlar.map(async (ad) => [ad, await boyutlar(ad)])));
 ---
-{secenek.length > 1 && <section class="dene"><div class="sar">
-  <div class="dene-form">
-    <h2>{m.baslik}</h2><p class="dene-giris">{m.metin}</p>
-    <fieldset><legend>{m.sistem}</legend><div class="dene-sistem">{secenek.map(({ k, s }, i) => <label><input type="radio" name="d-sistem" value={k} checked={i === 0} />{s[dil].name}</label>)}</div></fieldset>
-    <fieldset><legend>{m.renk}</legend><div class="dene-renk">{['antrasit', 'gri', 'bronz', 'beyaz'].map((r, i) => <label><input type="radio" name="d-renk" value={r} checked={i === 0} /><i class={`r-${r}`} />{m.renkler[i]}</label>)}</div></fieldset>
-    <fieldset><legend>{m.zaman}</legend><div class="dene-zaman">{['gunduz', 'gece'].map((r, i) => <label><input type="radio" name="d-zaman" value={r} checked={i === 0} />{m.zamanlar[i]}</label>)}</div></fieldset>
-    {secenek.map(({ k, s }) => <div class={`dene-bilgi b-${k}`}><p>{s[dil].whatIs.split(/(?<=[.!?])\s/)[0]}</p><div class="butonlar"><a class="btn" href={u(sayfaYolu(dil, 'systems', s.adres[dil]))}>{m.incele}</a><a class="btn hayalet" href={u(sayfaYolu(dil, 'quote')) + `?sistem=${s.grup}`}>{M[dil].teklif}</a></div></div>)}
-  </div>
-  <figure class="dene-cizim">
-    <svg viewBox="-280 -370 640 690" role="img" aria-label={m.cizim}>
-      <defs><pattern id="orgu" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0H7M0 0V7" class="orgu-tel" /></pattern></defs>
-      <path class="d-zemin" d={zemin} /><path class="d-cati" d={cati} />
-      {yuzler.map(({ ad, p }) => <g class={ad}>{p.map((x) => <g class={x.dolu ? 'dolu' : undefined} style={`--g:${x.g}ms`}><path class={`d-cam c${x.r % 3}${x.r < 5 ? ' isik' : ''}`} d={x.cam} /><path class="d-alt" d={x.alt} /><path class="d-mesh" d={x.tum} /></g>)}</g>)}
-      <g class="d-kapak">{kapak.map((d, i) => <path d={d} pathLength="1" style={`--g:${i * 14}ms`} />)}</g>
-    </svg>
-    <figcaption>{m.not}</figcaption>
+{secenek.length > 1 && <section class="dene" data-kareler={JSON.stringify(kareler)}>
+  <figure class="dene-sahne">
+    <img src={kareler[ILK][1]} srcset={`${kareler[ILK][0]} 1440w, ${kareler[ILK][1]} 1920w`} sizes="(max-width:960px) 178vw, 100vw" width="1920" height="1080" loading="lazy" alt={`${m.cizim}: ${secenek[0].ad}, ${m.renkler[0]}, ${m.zamanlar[0]}`} />
+    <canvas aria-hidden="true"></canvas>
+    <figcaption>{m.not[0]} <span>{m.not[1]}</span></figcaption>
   </figure>
-</div></section>}
+  <div class="sar">
+    <div class="dene-bas"><h2>{m.baslik}</h2><p>{m.metin}</p></div>
+    <fieldset class="dene-zaman"><legend class="gizli">{m.zaman}</legend>{ZAMAN.map((z, i) => <label><input type="radio" name="d-zaman" value={z} data-ad={m.zamanlar[i]} checked={i === 0} />{m.zamanlar[i]}</label>)}</fieldset>
+    <div class="dene-panel">
+      <fieldset class="dene-sistem"><legend>{m.sistem}</legend><div>{secenek.map(({ k, ad }, i) => <label><input type="radio" name="d-sistem" value={k} data-ad={ad} checked={i === 0} />{ad}</label>)}</div></fieldset>
+      <fieldset class="dene-renk"><legend>{m.renk}</legend><div>{RENK.map((r, i) => <label><input type="radio" name="d-renk" value={r} data-ad={m.renkler[i]} checked={i === 0} /><i class={`r-${r}`} /><span>{m.renkler[i]}</span></label>)}</div></fieldset>
+      <div class="dene-bilgi">{secenek.map(({ k, s }) => <div class={`b-${k}`}><p>{s[dil].whatIs.split(/(?<=[.!?])\s/)[0]}</p><div class="butonlar"><a class="btn" href={u(sayfaYolu(dil, 'systems', s.adres[dil]))}>{m.incele}</a><a class="ok" href={u(sayfaYolu(dil, 'quote')) + `?sistem=${s.grup}`}>{M[dil].teklif}</a></div></div>)}</div>
+    </div>
+  </div>
+</section>}
+<script>
+  import { montaj } from './cephe-montaj.js';
+  const b = document.querySelector('.dene');
+  if (b) {
+    const kareler = JSON.parse(b.dataset.kareler), resim = b.querySelector('.dene-sahne img'), canvas = b.querySelector('canvas'), on = resim.alt.split(':')[0];
+    const sakin = matchMedia('(prefers-reduced-motion:reduce)').matches, buyuk = innerWidth > 960, W = buyuk ? 1920 : 1440, H = W * 9 / 16, sahne = montaj(canvas, W, H);
+    const ALAN = ['sistem', 'renk', 'zaman'], secili = (ad) => b.querySelector(`[name=d-${ad}]:checked`), secim = () => ALAN.map((x) => secili(x).value);
+    const bellek = new Map(); // son kullanılan görseller çizime hazır durur
+    const al = (ad) => {
+      if (bellek.has(ad)) { const v = bellek.get(ad); bellek.delete(ad); bellek.set(ad, v); return v; }
+      const v = (async () => { const g = new Image(); g.src = kareler[ad][+buyuk]; await g.decode(); return createImageBitmap(g, { resizeWidth: W, resizeHeight: H }); })();
+      v.catch(() => bellek.delete(ad)); bellek.set(ad, v); if (bellek.size > 9) bellek.delete(bellek.keys().next().value); return v;
+    };
+    let simdi = null, no = 0;
+    const goster = async (tur) => {
+      const s = secim(), ad = s.join('-'), n = ++no; if (simdi?.join('-') === ad && !tur) return;
+      b.classList.add('yukleniyor');
+      try {
+        const [yeni, iskelet, maske] = await Promise.all([al(ad), al(`iskelet-${s[2]}`), al('maske')]); if (n !== no) return;
+        if (!simdi) { tur = 'kur'; sahne.koy(iskelet); canvas.classList.add('gorunur'); }
+        tur ??= s[0] !== simdi[0] ? 'sistem' : s[2] !== simdi[2] ? 'zaman' : 'renk'; simdi = s;
+        resim.alt = `${on}: ${ALAN.map((x) => secili(x).dataset.ad).join(', ')}`;
+        if (sakin) sahne.koy(yeni); else sahne.oynat(tur, yeni, iskelet, maske);
+      } catch {} finally { if (n === no) b.classList.remove('yukleniyor'); }
+    };
+    b.classList.add('hazir');
+    b.addEventListener('change', () => goster());
+    // Üzerine gelinen seçeneğin görseli önceden iner
+    b.querySelectorAll('label').forEach((l) => l.addEventListener('pointerenter', () => { const i = l.querySelector('input'); al(ALAN.map((x) => (i.name === `d-${x}` ? i.value : secili(x).value)).join('-')).catch(() => {}); }));
+    // Bölüme yaklaşınca iskelet hazırlanır, görününce bina kurulur
+    new IntersectionObserver(async ([e], g) => {
+      if (!e.isIntersecting) return; g.disconnect(); if (simdi) return;
+      try {
+        const s = secim(), [isk] = await Promise.all([al(`iskelet-${s[2]}`), al(s.join('-')), al('maske')]); if (simdi) return;
+        if (sakin) { canvas.classList.add('gorunur'); return goster(); }
+        sahne.koy(isk); canvas.classList.add('gorunur');
+        new IntersectionObserver(([x], h) => { if (x.isIntersecting) { h.disconnect(); if (!simdi) goster('kur'); } }, { threshold: 0.45 }).observe(canvas);
+      } catch {}
+    }, { rootMargin: '900px 0px' }).observe(b);
+  }
+</script>

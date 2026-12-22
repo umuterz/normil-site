@@ -8,6 +8,7 @@ const { dil } = Astro.props, m = M[dil], s = sayfalar.home[dil], f = sayfalar.ho
 const vitrin = [...projeler.filter((p) => p.one_cikan), ...projeler.filter((p) => !p.one_cikan)].slice(0, 9);
 const sehirler = [...new Set(projeler.map((p) => p.sehir[dil]))];
 const gruplar = Object.keys(GRUPLAR).map((g) => ({ g, l: sistemler.filter((x) => x.grup === g) })).filter((x) => x.l.length);
+const onizleme = new Map(await Promise.all(sistemler.map(async (x) => { const g = gorsel(x.fotograflar[0].gorsel); return [x, (await getImage({ src: g, width: Math.min(g.width, 1200) })).src]; })));
 // Açılış fotoğrafı bir projeye aitse adı ve bağlantısı kendiliğinden gelir
 const kareler = await Promise.all(f.hero.map(async (x) => { const g = gorsel(x.gorsel), p = projeler.find((y) => y.fotograflar.some((z) => z.gorsel === x.gorsel)); return { src: (await getImage({ src: g, width: Math.min(g.width, 1600) })).src, alt: x.alt[dil], ad: p?.ad[dil] ?? x.alt[dil], yer: p ? `${yer(p, dil)}, ${yillar(p)}` : '', url: p ? u(sayfaYolu(dil, 'projects', p.adres[dil])) : u(sayfaYolu(dil, 'projects')) }; }));
 const SUTUN = [0, 31, 54, 77, 100], SATIR = [0, 30, 78, 100];
@@ -33,10 +34,11 @@ const SUTUN = [0, 31, 54, 77, 100], SATIR = [0, 30, 78, 100];
 
 <section class="bolum"><div class="sar">
   <div class="baslik"><div><h2>{s.systems.title}</h2><p>{s.systems.body}</p></div><a class="ok" href={u(sayfaYolu(dil, 'systems'))}>{s.systems.all}</a></div>
-  <div class="secici">
-    <ul>{gruplar.map(({ g, l }, i) => <li><a href={u(sayfaYolu(dil, 'systems')) + `#${g}`} class={i ? '' : 'secili'} data-i={i}><span class="mini"><Foto foto={l[0].fotograflar[0]} dil={dil} alt="" sizes="96px" /></span><span><strong>{GRUPLAR[g][dil]}</strong><small>{l.slice(0, 3).map((x) => x[dil].name).join(', ')}{l.length > 3 && (dil === 'tr' ? ` ve ${l.length - 3} sistem daha` : ` and ${l.length - 3} more`)}</small></span></a></li>)}</ul>
-    <div class="sahne" aria-hidden="true">{gruplar.map(({ l }, i) => <Foto foto={l[0].fotograflar[0]} dil={dil} alt="" sizes="(max-width:960px) 1px, 620px" class={i ? '' : 'secili'} />)}</div>
-  </div>
+  <ul class="bolmeler" data-sec="0">{gruplar.map(({ g, l }, i) => <li class={i ? 'bolme' : 'bolme secili'}>
+    <Foto foto={l[0].fotograflar[0]} dil={dil} alt="" sizes="(max-width:960px) 100vw, 660px" /><img class="ust-foto" alt="" />
+    <h3><button type="button" aria-expanded={i ? 'false' : 'true'} aria-controls={`g-${g}`}>{GRUPLAR[g][dil]}<small>{m.adet(l.length)}</small></button></h3>
+    <div class="acilan" id={`g-${g}`}><ul>{l.map((x) => <li><a href={u(sayfaYolu(dil, 'systems', x.adres[dil]))} data-foto={onizleme.get(x)}>{x[dil].name}</a></li>)}</ul></div>
+  </li>)}</ul>
 </div></section>
 
 <section class="surec lacivert"><div class="sar">
@@ -100,10 +102,22 @@ const SUTUN = [0, 31, 54, 77, 100], SATIR = [0, 30, 78, 100];
   // Camda fareyi izleyen yansıma
   const camlar = duvar.querySelector('.cam');
   if (!sakin && matchMedia('(hover: hover)').matches) camlar.addEventListener('pointermove', (e) => { const r = camlar.getBoundingClientRect(); camlar.style.setProperty('--x', `${e.clientX - r.left}px`); camlar.style.setProperty('--y', `${e.clientY - r.top}px`); });
-  // Sistemler: üzerine gelinen satırın fotoğrafı
-  const satirlar = [...document.querySelectorAll('.secici a')], foto = [...document.querySelectorAll('.sahne img')];
-  const sec = (a) => { satirlar.forEach((x) => x.classList.toggle('secili', x === a)); foto.forEach((x, n) => x.classList.toggle('secili', n === Number(a.dataset.i))); };
-  satirlar.forEach((a) => { a.addEventListener('pointerenter', () => sec(a)); a.addEventListener('focus', () => sec(a)); });
+  // Sistemler: seçilen bölme büyür, sistem adına gelince fotoğraf o sisteme döner
+  const duzen = document.querySelector('.bolmeler'), bolmeler = [...duzen.children], fareli = matchMedia('(hover: hover) and (min-width: 961px)');
+  const sec = (b) => { duzen.dataset.sec = bolmeler.indexOf(b); bolmeler.forEach((x) => { x.classList.toggle('secili', x === b); x.querySelector('button').setAttribute('aria-expanded', String(x === b)); }); };
+  bolmeler.forEach((b) => {
+    const ust = b.querySelector('.ust-foto');
+    b.addEventListener('pointerenter', () => { if (fareli.matches) sec(b); });
+    b.addEventListener('click', (e) => { if (!e.target.closest('a')) sec(b); });
+    b.querySelector('button').addEventListener('focus', (e) => { if (e.target.matches(':focus-visible')) sec(b); });
+    b.addEventListener('pointerleave', () => { delete b.dataset.istek; ust.classList.remove('gorunur'); });
+    b.querySelectorAll('a').forEach((a, n) => ['pointerenter', 'focus'].forEach((o) => a.addEventListener(o, async () => {
+      if (!fareli.matches) return; const src = a.dataset.foto; b.dataset.istek = src;
+      if (n === 0) return ust.classList.remove('gorunur');
+      const y = new Image(); y.src = src; try { await y.decode(); } catch { return; }
+      if (b.dataset.istek === src) { ust.src = src; ust.classList.add('gorunur'); }
+    })));
+  });
   // Süreç: çizim okunan adıma göre ilerler
   const cizim = document.querySelector('.surec-cizim'), adimlar = [...document.querySelectorAll('.surec li')];
   const adim = (n) => { if (cizim.dataset.adim === String(n) && adimlar[n - 1].classList.contains('secili')) return; cizim.dataset.adim = n; adimlar.forEach((x) => x.classList.toggle('secili', x.dataset.adim === String(n))); };

@@ -1,0 +1,26 @@
+/* Cepheyi deneyin */
+.dene{--profil:#3b424f;--gok:#d9e2f3;--ust:var(--murekkep);--alt-yazi:#46506d;--cam1:#7e9ad8;--cam2:#93aee6;--cam3:#6a87c9;--yer:#c5d0e6;background:var(--gok);color:var(--ust);padding-block:clamp(48px,6vw,80px);transition:background-color .9s,color .9s;overflow:clip}
+.dene:has([value=gri]:checked){--profil:#a4acb9}.dene:has([value=bronz]:checked){--profil:#7d5c40}.dene:has([value=beyaz]:checked){--profil:#eceff4}
+.dene:has([value=gece]:checked){--gok:#111a35;--ust:#fff;--alt-yazi:#c0cae4;--cam1:#2a3a68;--cam2:#324477;--cam3:#24325b;--yer:#1b2748}
+.dene .sar{display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,5vw,80px);align-items:center}
+.dene-giris{margin:12px 0 28px;max-width:46ch;color:var(--alt-yazi);transition:color .9s}.dene fieldset{margin-top:22px}.dene legend{padding:0;margin-bottom:10px;font-weight:600}
+.dene-sistem{display:grid;grid-template-columns:1fr 1fr;gap:8px}.dene-renk,.dene-zaman{display:flex;flex-wrap:wrap;gap:8px}
+.dene label{position:relative;display:flex;align-items:center;gap:10px;min-height:48px;padding:8px 14px;border-radius:6px;background:#fff;color:var(--murekkep);font-weight:550;line-height:1.25;cursor:pointer;transition:background-color .2s,color .2s}.dene label:hover{background:#eef2fb}.dene label:has(:checked){background:var(--mavi);color:#fff}.dene label input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.dene label:has(:focus-visible){outline:3px solid var(--ust);outline-offset:3px}
+.dene-renk label{gap:8px;padding-inline:10px 12px}.dene-renk i{width:22px;height:22px;border-radius:50%;box-shadow:0 0 0 1.5px #ffffffb3,inset 0 0 0 1px #18203a40}.r-antrasit{background:#3b424f}.r-gri{background:#a4acb9}.r-bronz{background:#7d5c40}.r-beyaz{background:#eceff4}
+.dene-bilgi{display:none;margin-top:26px;min-height:150px}.dene-bilgi p{margin-bottom:18px;max-width:54ch}.dene:has([value=silikon]:checked) .b-silikon,.dene:has([value=kapakli]:checked) .b-kapakli,.dene:has([value=kompozit]:checked) .b-kompozit,.dene:has([value=mesh]:checked) .b-mesh{display:block}
+.dene:has([value=gece]:checked) .dene-bilgi .btn:not(.hayalet){background:#fff;color:var(--lacivert)}.dene:has([value=gece]:checked) .btn.hayalet{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px #ffffff8c}
+.dene-cizim svg{width:100%;height:auto;max-height:76svh;overflow:visible}.dene-cizim figcaption{text-align:center;color:var(--alt-yazi)}
+.d-zemin{fill:var(--yer);transition:fill .9s}.d-cati{fill:color-mix(in srgb,var(--profil) 82%,#fff);transition:fill .6s}.dene:has([value=gece]:checked) .d-cati{fill:color-mix(in srgb,var(--profil) 45%,#0c1326)}
+.dene svg g>path{transition:fill .5s var(--g),stroke .5s var(--g),opacity .45s var(--g),transform .6s cubic-bezier(.2,.7,.2,1) var(--g),stroke-width .5s var(--g)}
+.d-cam{fill:var(--cam1);stroke:#1c295080;stroke-width:.8}.d-cam.c1{fill:var(--cam2)}.d-cam.c2{fill:var(--cam3)}.d-alt{fill:color-mix(in srgb,var(--profil) 58%,var(--cam3));stroke:#1c295080;stroke-width:.8}
+.sag .d-cam{fill:color-mix(in srgb,var(--cam1) 74%,#fff)}.sag .d-cam.c1{fill:color-mix(in srgb,var(--cam2) 74%,#fff)}.sag .d-cam.c2{fill:color-mix(in srgb,var(--cam3) 74%,#fff)}
+.dene:has([value=gece]:checked) .sag .d-cam:not(.isik){fill:color-mix(in srgb,var(--cam2) 90%,#fff)}.dene:has([value=gece]:checked) .d-cam.isik{fill:#ffd98a}.dene:has([value=gece]:checked) .sag .d-cam.isik{fill:#ffe5ac}
+/* kapaklı: profiller öne çıkar */
+.d-kapak path{fill:none;stroke:var(--profil);stroke-width:5;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1.02;opacity:0;transition:stroke-dashoffset .7s ease-out var(--g),opacity .2s var(--g),stroke .4s!important}.dene:has([value=kapakli]:checked) .d-kapak path{stroke-dashoffset:0;opacity:1}
+/* kompozit: parapetler ve bazı bölmeler levha olur */
+.dene:has([value=kompozit]:checked) .d-alt,.dene:has([value=kompozit]:checked) .dolu .d-cam{fill:color-mix(in srgb,var(--profil) 86%,#000);stroke:#0c132680}.dene:has([value=kompozit]:checked) .sag .d-alt,.dene:has([value=kompozit]:checked) .sag .dolu .d-cam{fill:color-mix(in srgb,var(--profil) 90%,#fff)}
+.dene:has([value=gece]:checked):has([value=kompozit]:checked) :is(.d-alt,.dolu .d-cam){fill:color-mix(in srgb,var(--profil) 62%,#0c1326)}
+/* mesh: camın önüne metal örgü takılır */
+.d-mesh{fill:url(#orgu);stroke:var(--profil);stroke-width:1.6;opacity:0}.sol .d-mesh{transform:translate(-46px,27px)}.sag .d-mesh{transform:translate(46px,27px)}.orgu-tel{fill:none;stroke:var(--profil);stroke-width:2.2;transition:stroke .5s}.dene:has([value=mesh]:checked) .d-mesh{opacity:1;transform:none}
+@media (max-width:960px){.dene .sar{grid-template-columns:minmax(0,1fr)}.dene-form{display:contents}.dene h2{order:0}.dene-giris{order:0;margin:-14px 0 0}.dene-cizim{order:1;position:sticky;top:76px;z-index:2;margin-inline:calc(var(--kenar)*-1);padding:8px var(--kenar) 10px;background:var(--gok);transition:background-color .9s}.dene-cizim svg{display:block;height:30svh}.dene-cizim figcaption{margin-top:4px;font-size:.875rem;line-height:1.35}.dene fieldset{order:2;margin:0}.dene-bilgi{order:3;margin:0;min-height:0}}
+@media (max-width:640px){.dene label{padding-inline:12px;font-size:1rem}.dene-renk{display:grid;grid-template-columns:1fr 1fr}.dene-zaman label{flex:1;justify-content:center}}

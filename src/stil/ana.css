@@ -26,3 +26,15 @@
  .surec .sar{gap:0}.surec-cizim{order:0;z-index:2;height:44svh;padding-block:16px 8px;background:var(--lacivert)}.surec-yazi{padding-block:20px 12svh}.surec li{min-height:40svh}
 }
 @media (max-width:640px){.acilis .btn{padding-inline:16px}.vitrin-sag .yon{display:none}.tanitim p{font-size:1.125rem}.secici small{font-size:.9375rem}}
+/* Hareketler: hepsi görünür hâlden başlar; destek yoksa ya da hareket azaltma açıksa sayfa olduğu gibi durur */
+.perde,.perde b,.parilti{position:absolute;pointer-events:none}.perde{inset:0}.perde b{background:var(--lacivert);opacity:0}
+.parilti{inset:0;opacity:0;transition:opacity .4s;mix-blend-mode:soft-light;background:radial-gradient(circle 300px at var(--x,50%) var(--y,50%),#fff,#ffffff80 35%,#fff0 100%)}.cam:hover .parilti{opacity:.9}
+@media (prefers-reduced-motion:no-preference){
+ .perde b{animation:cam-ac .7s cubic-bezier(.3,0,.2,1) var(--g) backwards}@keyframes cam-ac{from{opacity:1}}
+ .acilis h1{animation:yuksel .8s cubic-bezier(.2,.7,.2,1) backwards}.acilis-yazi p{animation:yuksel .8s cubic-bezier(.2,.7,.2,1) .12s backwards}.acilis-yazi .butonlar{animation:yuksel .8s cubic-bezier(.2,.7,.2,1) .24s backwards}@keyframes yuksel{from{transform:translateY(28px);opacity:0}}
+ @supports (animation-timeline:view()){
+  .olgular li{border-bottom-color:transparent;background:linear-gradient(var(--cizgi),var(--cizgi)) left bottom/100% 1px no-repeat;animation:cizgi linear both;animation-timeline:view();animation-range:entry 0% cover 28%}@keyframes cizgi{from{background-size:0 1px}}
+  .sahne,#kariyer figure{animation:ac linear both;animation-timeline:view();animation-range:entry 10% cover 38%}@keyframes ac{from{clip-path:inset(0 0 0 45%)}to{clip-path:inset(0)}}#kariyer figure{animation-name:ac-sol}@keyframes ac-sol{from{clip-path:inset(0 45% 0 0)}to{clip-path:inset(0)}}
+  .serit .cerceve img{animation:kay linear both;animation-timeline:view(inline)}@keyframes kay{from{transform:scale(1.14) translateX(-5%)}to{transform:scale(1.14) translateX(5%)}}
+ }
+}

@@ -1,0 +1,130 @@
+{
+  "anahtar": "compactLaminate",
+  "yayinda": true,
+  "grup": "cladding",
+  "sira": 2,
+  "adres": {
+    "tr": "kompakt-lamine-kaplama-sistemleri",
+    "en": "compact-laminate-cladding"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/kompakt-lamine-kaplama-sistemleri-1.webp",
+      "alt": {
+        "tr": "Kompakt Lamine Kaplama Sistemleri",
+        "en": "Compact Laminate Cladding Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/kompakt-lamine-kaplama-sistemleri-2.webp",
+      "alt": {
+        "tr": "Kompakt Lamine Kaplama Sistemleri",
+        "en": "Compact Laminate Cladding Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Kompakt Lamine Kaplama Sistemleri",
+    "lede": "Normil, modern yapı projelerinde dayanıklı, estetik ve uzun ömürlü dış cephe çözümleri sunan kompakt lamine kaplama sistemleri uygular. Kompakt lamine cephe kaplama; güçlü yüzey yapısı, farklı renk seçenekleri ve mimari tasarıma uyum sağlayan karakteriyle kurumsal ve prestijli yapılarda tercih edilen etkili bir kaplama çözümüdür.",
+    "whatIsTitle": "Kompakt lamine kaplama nedir?",
+    "whatIs": "Kompakt lamine kaplama sistemleri, yapıların dış cephelerinde estetik görünüm ve dayanıklı yüzey performansı sağlamak amacıyla kullanılan modern levha kaplama çözümlerindendir. Renk, doku ve yüzey seçenekleri sayesinde farklı mimari konseptlere uyum sağlayabilir.",
+    "features": [
+      {
+        "title": "Dayanıklı Levha Yapısı",
+        "text": "Dış cephede uzun ömürlü kullanım hedefleyen güçlü yüzey yapısıyla güvenilir bir kaplama çözümü sunar."
+      },
+      {
+        "title": "Mimari Renk Seçenekleri",
+        "text": "Farklı renk ve yüzey seçenekleriyle yapının tasarım diline uygun modern cephe görünümleri oluşturur."
+      },
+      {
+        "title": "Temiz ve Düzenli Görünüm",
+        "text": "Doğru derz planı ve profesyonel uygulama sayesinde cephede sade, net ve prestijli bir yüzey etkisi sağlar."
+      },
+      {
+        "title": "Proje Bazlı Uygulama",
+        "text": "Levha ölçüsü, bağlantı yöntemi, taşıyıcı sistem ve cephe detayları yapının ihtiyaçlarına göre planlanır."
+      }
+    ],
+    "usesTitle": "Modern yapılarda güçlü ve estetik kaplama çözümü.",
+    "uses": [
+      "Eğitim, kamu ve kurumsal yapı cepheleri",
+      "Ofis, ticari yapı ve showroom uygulamaları",
+      "Konut, otel ve karma kullanım projeleri",
+      "Sosyal tesis ve hizmet yapıları",
+      "Cephe yenileme ve renovasyon çalışmaları"
+    ],
+    "approachTitle": "Doğru levha seçimi, sağlam altyapı, kaliteli montaj.",
+    "steps": [
+      {
+        "title": "Keşif ve Analiz",
+        "text": "Yapının cephe yüzeyi, ölçüleri, kullanım amacı ve mimari beklentileri değerlendirilir."
+      },
+      {
+        "title": "Detay Planlama",
+        "text": "Levha ölçüsü, derz düzeni, taşıyıcı altyapı ve bağlantı detayları projeye göre hazırlanır."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve proje detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Yüzey, derz, bağlantı ve genel uygulama kalitesi kontrol edilerek teslim süreci tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Compact Laminate Cladding Systems",
+    "lede": "Normil installs compact laminate cladding systems that give modern buildings durable, aesthetic and long-lasting facades. With a strong surface, a range of colours and a character that adapts to the architectural design, compact laminate cladding is an effective choice for corporate and prestigious buildings.",
+    "whatIsTitle": "What is compact laminate cladding?",
+    "whatIs": "Compact laminate cladding systems are modern panel cladding solutions used to give building facades an aesthetic appearance and durable surface performance. Their colour, texture and finish options adapt to different architectural concepts.",
+    "features": [
+      {
+        "title": "Durable panel structure",
+        "text": "A reliable cladding solution with a strong surface built for long use on the facade."
+      },
+      {
+        "title": "Architectural colour options",
+        "text": "Colour and finish options create modern facades that suit the building’s design language."
+      },
+      {
+        "title": "Clean, orderly appearance",
+        "text": "A well-planned joint layout and professional installation give a plain, crisp and prestigious surface."
+      },
+      {
+        "title": "Project-based installation",
+        "text": "Panel size, fixing method, substructure and facade details are planned for the building."
+      }
+    ],
+    "usesTitle": "A strong, aesthetic cladding for modern buildings.",
+    "uses": [
+      "Educational, public and corporate facades",
+      "Office, commercial and showroom projects",
+      "Residential, hotel and mixed-use projects",
+      "Social and service buildings",
+      "Facade renewal and renovation"
+    ],
+    "approachTitle": "The right panel, a solid substructure, quality installation.",
+    "steps": [
+      {
+        "title": "Survey and analysis",
+        "text": "The building’s facade, dimensions, intended use and architectural expectations are assessed."
+      },
+      {
+        "title": "Detail planning",
+        "text": "Panel size, joint layout, substructure and fixing details are prepared for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is carried out in a controlled, clean way that follows the project details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Surface, joints, fixings and overall workmanship are checked before handover."
+      }
+    ]
+  }
+}

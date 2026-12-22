@@ -1,0 +1,130 @@
+{
+  "anahtar": "liftAndSlide",
+  "yayinda": true,
+  "grup": "sliding",
+  "sira": 13,
+  "adres": {
+    "tr": "kaldir-sur-sistemleri",
+    "en": "lift-and-slide-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/kaldir-sur-sistemleri-1.webp",
+      "alt": {
+        "tr": "Kaldır-Sür Sistemleri",
+        "en": "Lift-and-Slide Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/kaldir-sur-sistemleri-2.webp",
+      "alt": {
+        "tr": "Kaldır-Sür Sistemleri",
+        "en": "Lift-and-Slide Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Kaldır-Sür Sistemleri",
+    "lede": "Normil, geniş cam açıklıklarda yüksek konfor, güçlü yalıtım ve modern mimari görünüm sunan kaldır-sür sistemleri uygular. Alüminyum kaldır-sür kapı ve pencere çözümleri; villa, konut, otel, ofis, teras ve bahçe geçişlerinde ferah, güvenli ve uzun ömürlü kullanım sağlar.",
+    "whatIsTitle": "Kaldır-sür sistemi nedir?",
+    "whatIs": "Kaldır-sür sistemleri, büyük ve ağır cam panellerin özel mekanizma sayesinde hafifçe kaldırılarak ray üzerinde kolayca hareket etmesini sağlayan gelişmiş alüminyum sürme sistemleridir. Bu sistemler, geniş açıklıklarda yüksek kullanım konforu ve güçlü mimari etki sunar.",
+    "features": [
+      {
+        "title": "Geniş Cam Açıklık",
+        "text": "Büyük cam yüzeylerle ferah, aydınlık ve modern yaşam alanları oluşturulmasına katkı sağlar."
+      },
+      {
+        "title": "Konforlu Kullanım",
+        "text": "Özel kaldır-sür mekanizması sayesinde geniş ve ağır panellerin daha rahat hareket etmesi hedeflenir."
+      },
+      {
+        "title": "Yüksek Yalıtım Performansı",
+        "text": "Doğru profil, cam ve sızdırmazlık detaylarıyla ısı, ses ve hava geçirimsizliği açısından güçlü çözüm sunar."
+      },
+      {
+        "title": "Modern Mimari Görünüm",
+        "text": "İnce çizgili alüminyum sistem yapısı ve geniş cam etkisiyle prestijli bir dış görünüm oluşturur."
+      }
+    ],
+    "usesTitle": "Geniş açıklıklarda konforlu ve prestijli geçişler.",
+    "uses": [
+      "Villa, konut, teras ve bahçe geçişleri",
+      "Otel, ofis ve prestijli yaşam alanları",
+      "Showroom, mağaza ve ticari kullanım alanları",
+      "Balkon, kış bahçesi ve sosyal tesis projeleri",
+      "Geniş cam açıklık istenen modern mimari projeler"
+    ],
+    "approachTitle": "Güçlü mekanizma, doğru yalıtım, temiz uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Uygulama alanı, açıklık ölçüsü, zemin durumu ve kullanım ihtiyacı değerlendirilir."
+      },
+      {
+        "title": "Sistem Planlama",
+        "text": "Panel ölçüsü, cam tipi, profil yapısı, ray, eşik ve kilit detayları projeye göre hazırlanır."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Panel hareketi, kilit sistemi, sızdırmazlık, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Lift-and-Slide Systems",
+    "lede": "Normil installs lift-and-slide systems that bring comfort, strong insulation and a modern look to large glazed openings. Aluminium lift-and-slide doors and windows give spacious, safe and long-lasting use in villas, homes, hotels, offices, terraces and garden openings.",
+    "whatIsTitle": "What is a lift-and-slide system?",
+    "whatIs": "Lift-and-slide systems are advanced aluminium sliding systems in which a special mechanism lifts large, heavy glass panels slightly so they move easily along the track. They bring high comfort and strong architectural impact to wide openings.",
+    "features": [
+      {
+        "title": "Wide glazed openings",
+        "text": "Large glass surfaces help create spacious, bright and modern living areas."
+      },
+      {
+        "title": "Comfortable use",
+        "text": "The lift-and-slide mechanism lets wide, heavy panels move more easily."
+      },
+      {
+        "title": "High insulation performance",
+        "text": "The right profiles, glass and seals give strong thermal, acoustic and air-tightness performance."
+      },
+      {
+        "title": "Modern appearance",
+        "text": "Slim aluminium lines and wide glass create a prestigious exterior."
+      }
+    ],
+    "usesTitle": "Comfortable, prestigious openings across wide spans.",
+    "uses": [
+      "Villa, home, terrace and garden openings",
+      "Hotels, offices and prestigious living spaces",
+      "Showrooms, shops and commercial spaces",
+      "Balconies, winter gardens and social facilities",
+      "Modern architecture that calls for wide glazing"
+    ],
+    "approachTitle": "A strong mechanism, the right insulation, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The area, opening sizes, floor conditions and intended use are assessed."
+      },
+      {
+        "title": "System planning",
+        "text": "Panel size, glass type, profiles, track, threshold and locking details are prepared for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Panel movement, locking, sealing, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

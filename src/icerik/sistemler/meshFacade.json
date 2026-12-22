@@ -1,0 +1,130 @@
+{
+  "anahtar": "meshFacade",
+  "yayinda": true,
+  "grup": "cladding",
+  "sira": 4,
+  "adres": {
+    "tr": "mesh-cephe-kaplama-sistemleri",
+    "en": "mesh-facade-cladding"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/mesh-cephe-kaplama-sistemleri-1.webp",
+      "alt": {
+        "tr": "Mesh Cephe Kaplama Sistemleri",
+        "en": "Mesh Facade Cladding Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/mesh-cephe-kaplama-sistemleri-2.webp",
+      "alt": {
+        "tr": "Mesh Cephe Kaplama Sistemleri",
+        "en": "Mesh Facade Cladding Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Mesh Cephe Kaplama Sistemleri",
+    "lede": "Normil, modern yapıların dış cephelerinde geçirgen, estetik ve güçlü bir mimari görünüm sunan mesh cephe kaplama sistemleri uygular. Metal örgü yüzey etkisiyle yapıya dinamik bir karakter kazandıran bu sistemler; güneş kontrolü, havalandırma, cephe derinliği ve tasarım bütünlüğü açısından proje bazlı çözümler sağlar.",
+    "whatIsTitle": "Mesh cephe kaplama nedir?",
+    "whatIs": "Mesh cephe kaplama sistemleri, metal örgü veya delikli yüzey yapısına sahip kaplama elemanlarının dış cephede uygulanmasıyla oluşturulan modern mimari sistemlerdir. Bu sistemler, cephede yarı geçirgen bir yüzey oluşturarak hem estetik hem de fonksiyonel bir dış kabuk meydana getirir.",
+    "features": [
+      {
+        "title": "Modern Cephe Etkisi",
+        "text": "Metal örgü yüzey yapısı sayesinde cepheye güçlü, dinamik ve çağdaş bir mimari görünüm kazandırır."
+      },
+      {
+        "title": "Güneş Kontrolü",
+        "text": "Yarı geçirgen yapısıyla güneş etkisini azaltmaya yardımcı olurken cephede kontrollü ışık geçişi sağlayabilir."
+      },
+      {
+        "title": "Havalandırmalı Yüzey",
+        "text": "Geçirgen cephe yapısı sayesinde dış kabukta hava sirkülasyonu ve yüzey derinliği oluşturur."
+      },
+      {
+        "title": "Proje Bazlı Tasarım",
+        "text": "Mesh tipi, ölçü, bağlantı ve taşıyıcı sistem detayları projenin mimari beklentilerine göre planlanır."
+      }
+    ],
+    "usesTitle": "Mimari karakteri güçlü dış cephe çözümü.",
+    "uses": [
+      "Otopark ve yarı açık yapı cepheleri",
+      "Ofis, ticari yapı ve showroom cepheleri",
+      "Sanayi tesisleri ve yönetim binaları",
+      "Kamu, eğitim ve kültür yapıları",
+      "Cephe yenileme ve dekoratif dış kabuk uygulamaları"
+    ],
+    "approachTitle": "Doğru yüzey seçimi, sağlam detay, temiz uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Analiz",
+        "text": "Yapı cephesi, cephe açıklıkları, ölçüler ve kullanım amacı teknik olarak değerlendirilir."
+      },
+      {
+        "title": "Yüzey Seçimi",
+        "text": "Mesh tipi, geçirgenlik oranı, yüzey dokusu ve mimari görünüm projeye göre belirlenir."
+      },
+      {
+        "title": "Montaj Detayı",
+        "text": "Taşıyıcı sistem, bağlantı elemanları ve panel yerleşimi sahaya uygun şekilde planlanır."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Uygulama sonrası yüzey, bağlantı, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Mesh Facade Cladding Systems",
+    "lede": "Normil installs mesh facade cladding systems that give modern buildings a permeable, aesthetic and strong architectural appearance. With the effect of a metal mesh surface, these systems give a building a dynamic character and provide project-specific solutions for sun control, ventilation, facade depth and design coherence.",
+    "whatIsTitle": "What is mesh facade cladding?",
+    "whatIs": "Mesh facade cladding systems are modern architectural systems made by applying metal mesh or perforated cladding elements to the facade. They create a semi-transparent surface that forms an outer skin that is both aesthetic and functional.",
+    "features": [
+      {
+        "title": "Modern facade effect",
+        "text": "The metal mesh surface gives the facade a strong, dynamic and contemporary look."
+      },
+      {
+        "title": "Sun control",
+        "text": "Its semi-transparent structure helps reduce solar gain while letting light through in a controlled way."
+      },
+      {
+        "title": "Ventilated surface",
+        "text": "The permeable skin creates air circulation and depth in the outer layer of the facade."
+      },
+      {
+        "title": "Project-based design",
+        "text": "Mesh type, size, fixings and substructure are planned around the architectural brief."
+      }
+    ],
+    "usesTitle": "An outer facade with strong architectural character.",
+    "uses": [
+      "Car parks and semi-open structures",
+      "Office, commercial and showroom facades",
+      "Industrial plants and administrative buildings",
+      "Public, educational and cultural buildings",
+      "Facade renewal and decorative outer skins"
+    ],
+    "approachTitle": "The right surface, sound detailing, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and analysis",
+        "text": "The facade, its openings, dimensions and intended use are assessed technically."
+      },
+      {
+        "title": "Surface selection",
+        "text": "Mesh type, openness, texture and appearance are chosen for the project."
+      },
+      {
+        "title": "Installation detail",
+        "text": "Substructure, fixings and panel layout are planned to suit the site."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Surface, fixings, alignment and overall workmanship are checked after installation."
+      }
+    ]
+  }
+}

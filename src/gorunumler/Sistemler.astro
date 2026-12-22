@@ -1,0 +1,10 @@
+---
+import Foto from '../parcalar/Foto.astro'; import SayfaBasi from '../parcalar/SayfaBasi.astro'; import Cagri from '../parcalar/Cagri.astro';
+import { sayfalar, sayfaYolu, sistemler, u } from '../lib/veri.js'; import { GRUPLAR, M } from '../lib/metin.js';
+const { dil } = Astro.props, s = sayfalar.systems[dil];
+const gruplar = Object.keys(GRUPLAR).map((g) => ({ g, l: sistemler.filter((x) => x.grup === g) })).filter((x) => x.l.length);
+---
+<SayfaBasi dil={dil} baslik={s.title} metin={s.lede} />
+<nav class="kisayol" aria-label={M[dil].sistemler}><div class="sar"><ul>{gruplar.map(({ g, l }) => <li><a href={`#${g}`}>{GRUPLAR[g][dil]} <span>{l.length}</span></a></li>)}</ul></div></nav>
+{gruplar.map(({ g, l }, i) => <section class={i % 2 ? 'bolum beyaz' : 'bolum'} id={g}><div class="sar"><h2>{GRUPLAR[g][dil]}</h2><ul class="kartlar">{l.map((x) => <li class="kart"><a href={u(sayfaYolu(dil, 'systems', x.adres[dil]))}><span class="cerceve"><Foto foto={x.fotograflar[0]} dil={dil} alt="" sizes="(max-width:640px) 100vw, (max-width:960px) 50vw, 400px" /></span><h3>{x[dil].name}</h3><p>{x[dil].whatIs.split(/(?<=[.!?])\s/)[0]}</p></a></li>)}</ul></div></section>)}
+<Cagri dil={dil} cta={s.cta} />

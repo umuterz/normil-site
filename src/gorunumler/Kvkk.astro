@@ -1,0 +1,11 @@
+---
+import SayfaBasi from '../parcalar/SayfaBasi.astro';
+import { ayarlar, sayfalar } from '../lib/veri.js'; import { M } from '../lib/metin.js';
+const { dil } = Astro.props, s = sayfalar.privacy[dil], c = s.controller, b = M[dil].gelecek, [on, son] = s.apply.split('{email}');
+---
+<SayfaBasi dil={dil} baslik={s.meta.title} metin={s.intro} />
+<section class="bolum dar-ust"><div class="sar metin"><p class="soluk">{s.updated}</p>
+  <h2>{s.controllerTitle}</h2><p>{s.controllerBody}</p><dl class="bilgi">{[[c.tradeName, ayarlar.ticari_unvan || b], [c.brand, 'Normil Yapı Sistemleri'], [c.address, ayarlar.kayitli_adres || b], [c.email, ayarlar.eposta], [c.phone, ayarlar.telefonlar[0]]].map(([a, d]) => <div><dt>{a}</dt><dd>{d}</dd></div>)}</dl>
+  {s.sections.map((x) => <><h2>{x.title}</h2>{x.paragraphs.map((p) => <p>{p}</p>)}{x.bullets.length > 0 && <ul class="liste">{x.bullets.map((y) => <li>{y}</li>)}</ul>}</>)}
+  <h2>{s.applyTitle}</h2><p>{on}<a href={`mailto:${ayarlar.eposta}`}>{ayarlar.eposta}</a>{son}</p>
+</div></section>

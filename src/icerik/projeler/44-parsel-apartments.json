@@ -1,0 +1,66 @@
+{
+  "anahtar": "44-parsel-apartments",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "44 Parsel Konutları",
+    "en": "44 Parsel Apartments"
+  },
+  "adres": {
+    "tr": "44-parsel-konutlari",
+    "en": "44-parsel-apartments"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Galata",
+  "baslangic": 2019,
+  "bitis": 2020,
+  "tur": "residential",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/44-parsel-konutlari-1.webp",
+      "alt": {
+        "tr": "44 Parsel Konutları",
+        "en": "44 Parsel Apartments"
+      },
+      "gorsellestirme": true
+    },
+    {
+      "gorsel": "/src/gorseller/44-parsel-konutlari-2.webp",
+      "alt": {
+        "tr": "44 Parsel Konutları",
+        "en": "44 Parsel Apartments"
+      },
+      "gorsellestirme": true
+    },
+    {
+      "gorsel": "/src/gorseller/44-parsel-konutlari-3.webp",
+      "alt": {
+        "tr": "44 Parsel Konutları",
+        "en": "44 Parsel Apartments"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/44-parsel-konutlari-4.webp",
+      "alt": {
+        "tr": "44 Parsel Konutları",
+        "en": "44 Parsel Apartments"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

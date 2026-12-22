@@ -1,0 +1,82 @@
+{
+  "anahtar": "saritas-dudullu-office-and-production-building",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "Sarıtaş Ofis ve Üretim Binası, Dudullu",
+    "en": "Sarıtaş Office and Production Building, Dudullu"
+  },
+  "adres": {
+    "tr": "saritas-ofis-ve-uretim-binasi-dudullu",
+    "en": "saritas-office-and-production-building-dudullu"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Dudullu",
+  "baslangic": 2018,
+  "bitis": 2019,
+  "tur": "industrial",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-dudullu-1.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Dudullu",
+        "en": "Sarıtaş Office and Production Building, Dudullu"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-dudullu-2.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Dudullu",
+        "en": "Sarıtaş Office and Production Building, Dudullu"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-dudullu-3.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Dudullu",
+        "en": "Sarıtaş Office and Production Building, Dudullu"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-dudullu-4.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Dudullu",
+        "en": "Sarıtaş Office and Production Building, Dudullu"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-dudullu-5.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Dudullu",
+        "en": "Sarıtaş Office and Production Building, Dudullu"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-dudullu-6.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Dudullu",
+        "en": "Sarıtaş Office and Production Building, Dudullu"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "anahtar": "compositePanel",
+  "yayinda": true,
+  "grup": "cladding",
+  "sira": 3,
+  "adres": {
+    "tr": "kompozit-panel-kaplama",
+    "en": "composite-panel-cladding"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/kompozit-panel-kaplama-1.webp",
+      "alt": {
+        "tr": "Kompozit Panel Kaplama",
+        "en": "Composite Panel Cladding"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/kompozit-panel-kaplama-2.webp",
+      "alt": {
+        "tr": "Kompozit Panel Kaplama",
+        "en": "Composite Panel Cladding"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Kompozit Panel Kaplama",
+    "lede": "Normil, modern yapıların dış cephelerinde estetik görünüm, uzun ömürlü kullanım ve teknik performansı bir araya getiren kompozit panel kaplama sistemleri sunar. Proje ihtiyaçlarına göre detaylandırılan uygulamalar; mimari çizgi, dayanım ve sürdürülebilir cephe yaklaşımıyla hayata geçirilir.",
+    "whatIsTitle": "Kompozit panel kaplama nedir?",
+    "whatIs": "Kompozit panel kaplama, yapıların dış cephelerinde hafif, estetik ve dayanıklı bir yüzey oluşturmak için kullanılan modern cephe kaplama sistemlerinden biridir. Alüminyum yüzey yapısı ve farklı renk/doku seçenekleri sayesinde hem yeni yapılarda hem de renovasyon projelerinde güçlü bir mimari görünüm sağlar.",
+    "features": [
+      {
+        "title": "Mimari Estetik",
+        "text": "Farklı renk, yüzey ve form seçenekleriyle yapının mimari karakterini güçlendiren modern cephe görünümü sağlar."
+      },
+      {
+        "title": "Dayanıklı Cephe Yüzeyi",
+        "text": "Dış ortam koşullarına karşı güçlü yüzey performansı sunarak uzun ömürlü kullanım hedefler."
+      },
+      {
+        "title": "Hafif Sistem Yapısı",
+        "text": "Yapıya fazla yük bindirmeden geniş cephe yüzeylerinde uygulanabilir, pratik ve kontrollü montaj imkânı sunar."
+      },
+      {
+        "title": "Proje Bazlı Detaylandırma",
+        "text": "Her uygulama; ölçü, taşıyıcı sistem, derz yapısı ve cephe detaylarına göre projeye özel planlanır."
+      }
+    ],
+    "usesTitle": "Modern dış cephelerde güçlü ve temiz çözüm.",
+    "uses": [
+      "Ofis ve ticari yapı dış cepheleri",
+      "Eğitim, sağlık ve kamu yapıları",
+      "Sanayi tesisleri ve yönetim binaları",
+      "Showroom, mağaza ve kurumsal cephe uygulamaları",
+      "Renovasyon ve mevcut cephe yenileme çalışmaları"
+    ],
+    "approachTitle": "Doğru detay, doğru uygulama, uzun ömürlü sonuç.",
+    "steps": [
+      {
+        "title": "Keşif ve Analiz",
+        "text": "Proje ölçüleri, cephe yapısı ve uygulama alanı teknik olarak değerlendirilir."
+      },
+      {
+        "title": "Detaylandırma",
+        "text": "Taşıyıcı sistem, derz yapısı ve panel yerleşimi projeye göre planlanır."
+      },
+      {
+        "title": "Uygulama",
+        "text": "Saha süreci kontrollü, temiz ve proje detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Teslim",
+        "text": "Uygulama sonrası yüzey, bağlantı ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Composite Panel Cladding",
+    "lede": "Normil offers composite panel cladding systems that combine an aesthetic appearance, long service life and technical performance on modern facades. Each installation is detailed for the project, with attention to architectural line, durability and a sustainable facade approach.",
+    "whatIsTitle": "What is composite panel cladding?",
+    "whatIs": "Composite panel cladding is a modern facade cladding system used to create a light, aesthetic and durable surface on building exteriors. Its aluminium surface and range of colours and textures give a strong architectural look to both new buildings and renovations.",
+    "features": [
+      {
+        "title": "Architectural aesthetics",
+        "text": "Colour, finish and form options give a modern facade that strengthens the building’s character."
+      },
+      {
+        "title": "Durable facade surface",
+        "text": "Strong surface performance against outdoor conditions, aiming for long service life."
+      },
+      {
+        "title": "Lightweight system",
+        "text": "Applicable on large facades without adding much load, with practical and controlled installation."
+      },
+      {
+        "title": "Project-based detailing",
+        "text": "Each installation is planned around dimensions, substructure, joints and facade details."
+      }
+    ],
+    "usesTitle": "A strong, clean solution for modern facades.",
+    "uses": [
+      "Office and commercial building facades",
+      "Educational, healthcare and public buildings",
+      "Industrial plants and administrative buildings",
+      "Showroom, shop and corporate facades",
+      "Renovation and renewal of existing facades"
+    ],
+    "approachTitle": "The right detail, the right installation, a long-lasting result.",
+    "steps": [
+      {
+        "title": "Survey and analysis",
+        "text": "Project dimensions, facade structure and the area to be clad are assessed technically."
+      },
+      {
+        "title": "Detailing",
+        "text": "Substructure, joints and panel layout are planned for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the project details."
+      },
+      {
+        "title": "Handover",
+        "text": "Surfaces, fixings and overall workmanship are checked after installation."
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+---
+import SayfaBasi from '../parcalar/SayfaBasi.astro'; import ProjeKarti from '../parcalar/ProjeKarti.astro'; import Cagri from '../parcalar/Cagri.astro';
+import { projeler, sayfalar } from '../lib/veri.js'; import { M, TURLER } from '../lib/metin.js';
+const { dil } = Astro.props, m = M[dil], s = sayfalar.projects[dil];
+const sehirler = [...new Map(projeler.map((p) => [p.sehir.tr, p.sehir[dil]]))], turler = [...new Set(projeler.map((p) => p.tur).filter(Boolean))];
+---
+<SayfaBasi dil={dil} baslik={m.projeler} metin={dil === 'tr' ? `${sehirler.length} şehirde uyguladığımız cephe ve alüminyum sistem projeleri, en yeniden eskiye.` : `Facade and aluminium system projects we have carried out in ${sehirler.length} cities, newest first.`} />
+<section class="bolum dar-ust"><div class="sar">
+  <div class="suzgec"><label>{m.lokasyon}<select id="f-sehir"><option value="">{m.tumu}</option>{sehirler.map(([d, a]) => <option value={d}>{a}</option>)}</select></label><label>{m.tur}<select id="f-tur"><option value="">{m.tumu}</option>{turler.map((t) => <option value={t}>{TURLER[t][dil]}</option>)}</select></label><p aria-live="polite"><b id="f-say">{projeler.length}</b> {m.proje}</p></div>
+  <ul class="kartlar" id="f-liste">{projeler.map((p) => <ProjeKarti p={p} dil={dil} />)}</ul>
+</div></section>
+<Cagri dil={dil} cta={s.cta} />
+<script>
+  const a = document.querySelector('#f-sehir'), b = document.querySelector('#f-tur'), k = [...document.querySelectorAll('#f-liste > li')];
+  const suz = () => { let n = 0; k.forEach((x) => { x.hidden = !((!a.value || x.dataset.sehir === a.value) && (!b.value || x.dataset.tur === b.value)); if (!x.hidden) n++; }); document.querySelector('#f-say').textContent = n; };
+  a.addEventListener('change', suz); b.addEventListener('change', suz); suz();
+</script>

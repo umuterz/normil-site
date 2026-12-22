@@ -1,0 +1,123 @@
+{
+  "anahtar": "nonThermalWindows",
+  "yayinda": true,
+  "grup": "windows",
+  "sira": 21,
+  "adres": {
+    "tr": "aluminyum-dogramalar-yalitimsiz-sistemler",
+    "en": "non-insulated-aluminium-windows"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/aluminyum-dogramalar-yalitimsiz-sistemler-1.webp",
+      "alt": {
+        "tr": "Alüminyum Doğramalar Yalıtımsız Sistemler",
+        "en": "Non-Insulated Aluminium Windows and Doors"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Alüminyum Doğramalar Yalıtımsız Sistemler",
+    "lede": "Normil, iç mekân bölmeleri, ticari alanlar, ofis yapıları ve ısı yalıtımı gerektirmeyen uygulama alanları için yalıtımsız alüminyum doğrama sistemleri sunar. Hafif, dayanıklı ve ekonomik yapısıyla öne çıkan bu sistemler; kapı, pencere, vitrin ve iç bölme çözümlerinde modern ve pratik kullanım sağlar.",
+    "whatIsTitle": "Yalıtımsız alüminyum doğrama nedir?",
+    "whatIs": "Yalıtımsız alüminyum doğrama sistemleri, ısı bariyeri bulunmayan alüminyum profillerle hazırlanan kapı, pencere, vitrin ve bölme çözümleridir. Daha çok iç mekânlarda, ticari alanlarda, ofis bölmelerinde ve ısı yalıtımı beklentisinin düşük olduğu uygulamalarda tercih edilir.",
+    "features": [
+      {
+        "title": "Ekonomik Çözüm",
+        "text": "Yalıtım gerektirmeyen alanlarda pratik, dayanıklı ve maliyet avantajı sağlayan alüminyum doğrama çözümü sunar."
+      },
+      {
+        "title": "Hafif ve Dayanıklı Yapı",
+        "text": "Alüminyum profil yapısı sayesinde hafif, sağlam ve uzun ömürlü kapı-pencere uygulamaları oluşturur."
+      },
+      {
+        "title": "Pratik Kullanım",
+        "text": "Ofis, mağaza, vitrin ve iç mekân bölmelerinde kolay uygulanabilir ve kullanışlı sistem alternatifleri sağlar."
+      },
+      {
+        "title": "Modern Görünüm",
+        "text": "Temiz profil çizgileri ve cam yüzeylerle mekâna sade, düzenli ve kurumsal bir görünüm kazandırır."
+      }
+    ],
+    "usesTitle": "İç mekân ve ticari alanlarda pratik doğrama çözümü.",
+    "uses": [
+      "Ofis bölmeleri ve iç mekân doğramaları",
+      "Mağaza, showroom ve vitrin sistemleri",
+      "Ticari alan kapı ve pencere uygulamaları",
+      "Depo, atölye ve servis alanları",
+      "Isı yalıtımı gerektirmeyen pratik uygulama alanları"
+    ],
+    "approachTitle": "Doğru profil, temiz ölçü, hızlı uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Kapı, pencere, vitrin veya bölme alanlarının ölçüleri ve kullanım ihtiyacı değerlendirilir."
+      },
+      {
+        "title": "Sistem Seçimi",
+        "text": "Profil serisi, cam tipi, aksesuar ve açılım sistemi projeye uygun şekilde belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, hızlı ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Açılım, kilit, yüzey, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Non-Insulated Aluminium Windows and Doors",
+    "lede": "Normil offers non-insulated aluminium window and door systems for interior partitions, commercial spaces, offices and areas that do not need thermal insulation. Light, durable and economical, they give modern, practical doors, windows, shopfronts and interior partitions.",
+    "whatIsTitle": "What are non-insulated aluminium windows?",
+    "whatIs": "Non-insulated aluminium window and door systems are doors, windows, shopfronts and partitions made from aluminium profiles without a thermal barrier. They are mostly used indoors, in commercial spaces, office partitions and places where thermal insulation matters less.",
+    "features": [
+      {
+        "title": "Economical solution",
+        "text": "A practical, durable aluminium option with a cost advantage where insulation is not needed."
+      },
+      {
+        "title": "Light and durable",
+        "text": "Aluminium profiles give light, solid and long-lasting doors and windows."
+      },
+      {
+        "title": "Practical use",
+        "text": "Easy-to-install options for offices, shops, shopfronts and interior partitions."
+      },
+      {
+        "title": "Modern appearance",
+        "text": "Clean profile lines and glass give a plain, orderly and corporate look."
+      }
+    ],
+    "usesTitle": "Practical windows and doors for interiors and commercial spaces.",
+    "uses": [
+      "Office partitions and interior frames",
+      "Shops, showrooms and shopfront systems",
+      "Doors and windows for commercial spaces",
+      "Warehouses, workshops and service areas",
+      "Practical uses that need no thermal insulation"
+    ],
+    "approachTitle": "The right profile, accurate sizes, fast installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "Sizes and use of the doors, windows, shopfronts or partitions are assessed."
+      },
+      {
+        "title": "System selection",
+        "text": "Profile series, glass type, hardware and opening type are chosen to suit the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, quick and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Opening, locks, surfaces, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

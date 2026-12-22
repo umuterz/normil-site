@@ -1,0 +1,6 @@
+---
+import SayfaBasi from '../parcalar/SayfaBasi.astro'; import { ayarlar, u } from '../lib/veri.js'; import { M } from '../lib/metin.js';
+const { dil } = Astro.props, m = M[dil];
+---
+<SayfaBasi dil={dil} baslik={m.belgeTitle} metin={m.belgeLede} />
+<section class="bolum dar-ust"><div class="sar"><ul class="satirlar">{ayarlar.belgeler.map((b) => <li><a href={u(b.dosya)} target="_blank">{b.ad[dil]} <small>{m.belgeAc}</small></a></li>)}</ul></div></section>

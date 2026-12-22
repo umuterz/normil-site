@@ -1,0 +1,17 @@
+{
+  "fotograflar": {},
+  "tr": {
+    "meta": {
+      "title": "Sayfa bulunamadı",
+      "description": "Aradığınız sayfa bulunamadı."
+    },
+    "lede": "Aradığınız sayfa taşınmış ya da hiç olmamış olabilir."
+  },
+  "en": {
+    "meta": {
+      "title": "Page not found",
+      "description": "The page you are looking for could not be found."
+    },
+    "lede": "The page you are looking for may have moved, or it may never have existed."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "fotograflar": {},
+  "tr": {
+    "meta": {
+      "title": "KVKK Aydınlatma Metni",
+      "description": "6698 sayılı Kişisel Verilerin Korunması Kanunu kapsamında Normil aydınlatma metni."
+    },
+    "updated": "Son güncelleme: 24.06.2026",
+    "intro": "İşbu Aydınlatma Metni, 6698 sayılı Kişisel Verilerin Korunması Kanunu’nun 10. maddesi kapsamında, kişisel verileri işlenen ilgili kişilerin bilgilendirilmesi amacıyla hazırlanmıştır.",
+    "controllerTitle": "1. Veri sorumlusu",
+    "controllerBody": "Kişisel verileriniz, veri sorumlusu sıfatıyla aşağıdaki şirket tarafından işlenmektedir:",
+    "controller": {
+      "tradeName": "Ticari unvan",
+      "brand": "Marka",
+      "address": "Adres",
+      "email": "E-posta",
+      "phone": "Telefon"
+    },
+    "sections": [
+      {
+        "title": "2. İşlenen kişisel veri kategorileri",
+        "paragraphs": [],
+        "bullets": [
+          "Kimlik bilgileri: ad, soyad",
+          "İletişim bilgileri: telefon numarası ve e-posta adresi",
+          "Müşteri işlem bilgileri: firma adı, proje bilgileri, talep konusu ve mesaj içeriği",
+          "İşlem güvenliği bilgileri: IP adresi, tarayıcı bilgisi, cihaz bilgisi ve erişim kayıtları",
+          "Ek dosya ve proje dokümanları: tarafınızca iletilen belge, görsel, teknik çizim ve benzeri içerikler"
+        ]
+      },
+      {
+        "title": "3. Kişisel verilerin işlenme amaçları",
+        "paragraphs": [],
+        "bullets": [
+          "İletişim, teklif ve bilgi taleplerinin değerlendirilmesi",
+          "Proje, keşif, ürün, hizmet ve teknik çözüm süreçlerinin yürütülmesi",
+          "Talep, öneri ve şikâyetlerin sonuçlandırılması",
+          "Müşteri ilişkileri ve satış öncesi süreçlerin yönetilmesi",
+          "Bilgi güvenliği, sistem güvenliği ve kayıt yönetiminin sağlanması",
+          "Hukuki yükümlülüklerin yerine getirilmesi",
+          "Açık rızanız bulunması hâlinde tanıtım ve duyuru faaliyetlerinin yürütülmesi"
+        ]
+      },
+      {
+        "title": "4. Kişisel verilerin aktarılması",
+        "paragraphs": [
+          "Kişisel verileriniz; yukarıda açıklanan amaçlarla sınırlı olmak üzere altyapı, hosting, e-posta, yazılım, teknik destek, hukuk, mali müşavirlik ve danışmanlık hizmeti alınan kişi veya kuruluşlarla paylaşılabilir.",
+          "Gerekli hâllerde verileriniz, yasal yükümlülükler kapsamında yetkili kamu kurum ve kuruluşlarına aktarılabilir. Yurt dışında bulunan hizmet sağlayıcılardan yararlanılması durumunda kişisel verileriniz, KVKK’nın ilgili hükümlerine uygun şekilde aktarılabilir."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "5. Kişisel verilerin toplanma yöntemi ve hukuki sebebi",
+        "paragraphs": [
+          "Kişisel verileriniz; internet sitesi, iletişim ve teklif formları, e-posta, telefon, çerezler ve sunucu kayıtları üzerinden otomatik veya otomatik olmayan yollarla toplanabilir.",
+          "Kişisel verileriniz; bir sözleşmenin kurulması veya ifasıyla doğrudan ilgili olması, hukuki yükümlülüklerin yerine getirilmesi, bir hakkın tesisi, kullanılması veya korunması, meşru menfaatlerimizin korunması ve gerektiğinde açık rızanızın bulunması hukuki sebeplerine dayanılarak işlenebilir."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "6. KVKK kapsamındaki haklarınız",
+        "paragraphs": [
+          "KVKK’nın 11. maddesi kapsamında aşağıdaki haklara sahipsiniz:"
+        ],
+        "bullets": [
+          "Kişisel verilerinizin işlenip işlenmediğini öğrenme",
+          "İşlenmişse buna ilişkin bilgi talep etme",
+          "İşleme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme",
+          "Kişisel verilerin aktarıldığı üçüncü kişileri öğrenme",
+          "Eksik veya yanlış işlenen verilerin düzeltilmesini isteme",
+          "Kişisel verilerin silinmesini veya yok edilmesini isteme",
+          "Otomatik sistemlerle analiz edilen veriler nedeniyle aleyhe bir sonucun ortaya çıkmasına itiraz etme",
+          "Kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme"
+        ]
+      }
+    ],
+    "applyTitle": "7. Başvuru",
+    "apply": "KVKK kapsamındaki taleplerinizi, kimliğinizi doğrulayacak bilgi ve belgelerle birlikte {email} adresine iletebilirsiniz."
+  },
+  "en": {
+    "meta": {
+      "title": "Privacy Notice (KVKK)",
+      "description": "Normil privacy notice under Turkish Personal Data Protection Law No. 6698."
+    },
+    "updated": "Last update: 24.06.2026",
+    "intro": "This Clarification Text has been prepared in accordance with Article 10 of the Law on the Protection of Personal Data No. 6698, to inform the relevant individuals whose personal data is being processed.",
+    "controllerTitle": "1. Data controller",
+    "controllerBody": "Your personal data is being processed by the company below in its capacity as the data controller:",
+    "controller": {
+      "tradeName": "Trade name",
+      "brand": "Brand",
+      "address": "Address",
+      "email": "Email",
+      "phone": "Phone"
+    },
+    "sections": [
+      {
+        "title": "2. Categories of personal data processed",
+        "paragraphs": [],
+        "bullets": [
+          "Identity information: first name, last name",
+          "Communication information: phone number and email address",
+          "Customer transaction information: company name, project details, request subject and message content",
+          "Transaction security information: IP address, browser information, device information and access logs",
+          "Additional files and project documents: documents, visuals, technical drawings and similar contents sent by you"
+        ]
+      },
+      {
+        "title": "3. Purposes of processing personal data",
+        "paragraphs": [],
+        "bullets": [
+          "Evaluation of communication, offers and information requests",
+          "Execution of project, discovery, product, service and technical solution processes",
+          "Finalising requests, suggestions and complaints",
+          "Management of customer relationships and pre-sales processes",
+          "Ensuring information security, system security and record management",
+          "Fulfilment of legal obligations",
+          "Carrying out promotional and announcement activities in case of your explicit consent"
+        ]
+      },
+      {
+        "title": "4. Transfer of personal data",
+        "paragraphs": [
+          "Your personal data may be shared with persons or organisations that provide infrastructure, hosting, email, software, technical support, legal, financial consultancy and advisory services, limited to the purposes disclosed above.",
+          "In necessary cases, your data may be transferred to authorised public institutions and organisations within the scope of legal obligations. Where services are provided by service providers located abroad, your personal data may be transferred in accordance with the relevant provisions of KVKK."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "5. Method of collecting personal data and legal reason",
+        "paragraphs": [
+          "Your personal data may be collected through the website, communication and proposal forms, emails, phone calls, cookies and server logs automatically or non-automatically.",
+          "Your personal data may be processed based on legal reasons such as being directly related to the establishment or performance of a contract, fulfilment of legal obligations, establishment, usage or protection of a right, safeguarding our legitimate interests and, when necessary, your explicit consent."
+        ],
+        "bullets": []
+      },
+      {
+        "title": "6. Your rights under KVKK",
+        "paragraphs": [
+          "You have the following rights under Article 11 of KVKK:"
+        ],
+        "bullets": [
+          "To learn whether your personal data is being processed",
+          "If processed, to request information regarding it",
+          "To learn the purpose of processing and whether it is used appropriately",
+          "To learn the third parties to whom personal data is transferred",
+          "To request correction of incomplete or inaccurate data",
+          "To request deletion or destruction of personal data",
+          "To object to a result arising against you due to automated systems",
+          "To request compensation for damages in case of unlawful processing"
+        ]
+      }
+    ],
+    "applyTitle": "7. Application",
+    "apply": "You can submit your requests regarding KVKK to {email} along with the information and documents that will verify your identity."
+  }
+}

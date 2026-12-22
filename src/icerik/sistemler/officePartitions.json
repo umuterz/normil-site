@@ -1,0 +1,130 @@
+{
+  "anahtar": "officePartitions",
+  "yayinda": true,
+  "grup": "interior",
+  "sira": 25,
+  "adres": {
+    "tr": "ofis-bolme-sistemleri",
+    "en": "office-partition-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/ofis-bolme-sistemleri-1.webp",
+      "alt": {
+        "tr": "Ofis Bölme Sistemleri",
+        "en": "Office Partition Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/ofis-bolme-sistemleri-2.webp",
+      "alt": {
+        "tr": "Ofis Bölme Sistemleri",
+        "en": "Office Partition Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Ofis Bölme Sistemleri",
+    "lede": "Normil, modern çalışma alanlarında estetik, fonksiyonel ve düzenli iç mekânlar oluşturmak için ofis bölme sistemleri uygular. Cam bölme, alüminyum bölme ve modüler iç mekân çözümleri; ofis, yönetim alanı, toplantı odası, showroom ve ticari mekânlarda şeffaf, ferah ve profesyonel kullanım sağlar.",
+    "whatIsTitle": "Ofis Bölme Sistemleri nedir?",
+    "whatIs": "Ofis bölme sistemleri, iç mekânlarda çalışma alanlarını düzenlemek, akustik ve görsel ayrım sağlamak, toplantı odası veya yönetim bölümleri oluşturmak için kullanılan cam ve alüminyum ağırlıklı sistem çözümleridir.",
+    "features": [
+      {
+        "title": "Modern Ofis Görünümü",
+        "text": "Cam ve alüminyum yüzeylerle çalışma alanlarına ferah, şeffaf ve profesyonel bir görünüm kazandırır."
+      },
+      {
+        "title": "Fonksiyonel Alan Kullanımı",
+        "text": "Çalışma, toplantı, yönetim ve bekleme alanlarını daha düzenli şekilde ayırmaya yardımcı olur."
+      },
+      {
+        "title": "Modüler Uygulama",
+        "text": "Proje ihtiyacına göre farklı ölçü, cam, kapı ve profil seçenekleriyle uygulanabilir."
+      },
+      {
+        "title": "Temiz Montaj",
+        "text": "Doğru ölçülendirme ve kaliteli işçilikle iç mekânda düzenli, temiz ve estetik sonuç oluşturur."
+      }
+    ],
+    "usesTitle": "Modern çalışma alanları için şık ve işlevsel çözüm.",
+    "uses": [
+      "Ofis, yönetim ve toplantı odaları",
+      "Showroom, mağaza ve ticari alanlar",
+      "Cam bölme ve alüminyum bölme uygulamaları",
+      "Kurumsal çalışma ve karşılama alanları",
+      "Modüler iç mekân bölme ihtiyaçları"
+    ],
+    "approachTitle": "Şeffaf tasarım, doğru ölçü, kaliteli uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Uygulama alanı, açıklık ölçüleri, kullanım ihtiyacı ve mimari beklenti değerlendirilir."
+      },
+      {
+        "title": "Sistem Seçimi",
+        "text": "Profil, cam, aksesuar, açılım ve bağlantı detayları projeye göre belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Açılım, yüzey, bağlantı, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Office Partition Systems",
+    "lede": "Normil installs office partition systems that create aesthetic, functional and orderly interiors in modern workplaces. Glass partitions, aluminium partitions and modular interior solutions give transparent, airy and professional spaces in offices, management areas, meeting rooms, showrooms and commercial interiors.",
+    "whatIsTitle": "What are office partition systems?",
+    "whatIs": "Office partition systems are mainly glass and aluminium systems used indoors to organise work areas, separate them visually and acoustically, and create meeting rooms or management areas.",
+    "features": [
+      {
+        "title": "Modern office look",
+        "text": "Glass and aluminium give workplaces an airy, transparent and professional appearance."
+      },
+      {
+        "title": "Functional use of space",
+        "text": "Helps separate work, meeting, management and waiting areas more clearly."
+      },
+      {
+        "title": "Modular installation",
+        "text": "Can be built with different sizes, glass, doors and profiles to suit the project."
+      },
+      {
+        "title": "Clean installation",
+        "text": "Accurate measuring and quality workmanship give an orderly, clean and aesthetic result."
+      }
+    ],
+    "usesTitle": "A stylish, functional solution for modern workplaces.",
+    "uses": [
+      "Offices, management and meeting rooms",
+      "Showrooms, shops and commercial interiors",
+      "Glass and aluminium partitions",
+      "Corporate work and reception areas",
+      "Modular interior partition needs"
+    ],
+    "approachTitle": "Transparent design, accurate sizes, quality installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The area, opening sizes, intended use and architectural brief are assessed."
+      },
+      {
+        "title": "System selection",
+        "text": "Profiles, glass, hardware, opening type and fixings are chosen for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Opening, surfaces, fixings, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

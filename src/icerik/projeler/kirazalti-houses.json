@@ -1,0 +1,66 @@
+{
+  "anahtar": "kirazalti-houses",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "Kirazaltı Evleri",
+    "en": "Kirazaltı Houses"
+  },
+  "adres": {
+    "tr": "kirazalti-evleri",
+    "en": "kirazalti-houses"
+  },
+  "sehir": {
+    "tr": "Kocaeli",
+    "en": "Kocaeli"
+  },
+  "ilce": "Kartepe",
+  "baslangic": 2021,
+  "bitis": 2022,
+  "tur": "residential",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/kirazalti-evleri-1.webp",
+      "alt": {
+        "tr": "Kirazaltı Evleri",
+        "en": "Kirazaltı Houses"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/kirazalti-evleri-2.webp",
+      "alt": {
+        "tr": "Kirazaltı Evleri",
+        "en": "Kirazaltı Houses"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/kirazalti-evleri-3.webp",
+      "alt": {
+        "tr": "Kirazaltı Evleri",
+        "en": "Kirazaltı Houses"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/kirazalti-evleri-4.webp",
+      "alt": {
+        "tr": "Kirazaltı Evleri",
+        "en": "Kirazaltı Houses"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

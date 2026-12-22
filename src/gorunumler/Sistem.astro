@@ -1,0 +1,20 @@
+---
+import Foto from '../parcalar/Foto.astro'; import SayfaBasi from '../parcalar/SayfaBasi.astro'; import ProjeKarti from '../parcalar/ProjeKarti.astro'; import Cagri from '../parcalar/Cagri.astro';
+import { projeler, sayfalar, sayfaYolu, sistemler, u } from '../lib/veri.js'; import { GRUPLAR, M } from '../lib/metin.js';
+const { dil, x } = Astro.props, m = M[dil], s = x[dil], o = sayfalar.system[dil];
+const bagli = projeler.filter((p) => p.sistemler?.includes(x.anahtar)), i = x.sira % projeler.length;
+const kartlar = (bagli.length ? bagli : [...projeler, ...projeler].slice(i, i + 3)).slice(0, 3);
+const diger = sistemler.filter((y) => y.grup === x.grup && y !== x), teknik = (x.teknik ?? []).filter((t) => t.deger);
+---
+<SayfaBasi dil={dil} baslik={s.name} metin={s.lede} ust={{ yol: sayfaYolu(dil, 'systems'), ad: m.sistemler }}><div class="butonlar"><a class="btn" href={u(sayfaYolu(dil, 'quote')) + `?sistem=${x.grup}`}>{m.sistemTeklif}</a>{x.katalog && <a class="btn hayalet" href={u(x.katalog)} target="_blank">{m.katalog}</a>}</div></SayfaBasi>
+<div class="sar"><div class="genis-foto"><Foto foto={x.fotograflar[0]} dil={dil} oncelik sizes="(max-width:1300px) 100vw, 1240px" /></div></div>
+<section class="bolum"><div class="sar iki ust-hiza"><div class="yazi"><h2>{s.whatIsTitle}</h2><p>{s.whatIs}</p></div><ul class="ozellik">{s.features.map((f) => <li><h3>{f.title}</h3><p>{f.text}</p></li>)}</ul></div></section>
+{teknik.length > 0 && <section class="bolum beyaz"><div class="sar iki ust-hiza"><h2>{m.teknik}</h2><dl class="bilgi">{teknik.map((t) => <div><dt>{t.ad[dil]}</dt><dd>{t.deger}</dd></div>)}</dl></div></section>}
+<section class="bolum beyaz"><div class="sar iki ust-hiza">
+  <div class="yazi"><h2>{o.uses}</h2><ul class="liste">{s.uses.map((y) => <li>{y}</li>)}</ul></div>
+  <div class="yazi"><h2>{o.approach}</h2><ol class="numara">{s.steps.map((y) => <li><h3>{y.title}</h3><p>{y.text}</p></li>)}</ol></div>
+</div></section>
+{x.fotograflar.length > 1 && <div class="sar foto-ara">{x.fotograflar.slice(1, 3).map((f) => <Foto foto={f} dil={dil} sizes="(max-width:1300px) 100vw, 1240px" />)}</div>}
+<section class="bolum"><div class="sar"><div class="baslik"><h2>{bagli.length ? m.buSistemle : m.projelerimizden}</h2><a class="ok" href={u(sayfaYolu(dil, 'projects'))}>{m.tumProjeler}</a></div><ul class="kartlar">{kartlar.map((p) => <ProjeKarti p={p} dil={dil} />)}</ul></div></section>
+{diger.length > 0 && <section class="bolum beyaz"><div class="sar iki ust-hiza"><div><h2>{o.othersTitle}</h2><p class="soluk">{GRUPLAR[x.grup][dil]}</p></div><ul class="satirlar">{diger.map((y) => <li><a href={u(sayfaYolu(dil, 'systems', y.adres[dil]))}>{y[dil].name}</a></li>)}</ul></div></section>}
+<Cagri dil={dil} cta={o.cta} sistem={x.grup} />

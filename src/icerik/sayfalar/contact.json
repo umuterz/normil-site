@@ -1,0 +1,31 @@
+{
+  "fotograflar": {},
+  "tr": {
+    "meta": {
+      "title": "İletişim",
+      "description": "Normil iletişim bilgileri: telefon, WhatsApp, e-posta ve Sancaktepe, İstanbul’daki adresimiz."
+    },
+    "lede": "Alüminyum cephe, kapı, pencere, sürme ve yapı sistemleriyle ilgili ürün bilgisi, proje değerlendirmesi ya da teklif için Normil ekibine ulaşın.",
+    "directions": "Yol tarifi al",
+    "whatsappText": "Merhaba, Normil hizmetleri hakkında bilgi almak istiyorum.",
+    "cardTitle": "Hemen ulaşın",
+    "cta": {
+      "title": "Teklif için çizimlerinizi gönderin",
+      "body": "Formu doldurun, inceleyip size dönelim."
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Contact",
+      "description": "Normil contact details: phone, WhatsApp, email and our address in Sancaktepe, Istanbul."
+    },
+    "lede": "Contact the Normil team for product information, project assessment or a quote for aluminium facades, doors, windows, sliding and building systems.",
+    "directions": "Get directions",
+    "whatsappText": "Hello, I would like information about Normil services.",
+    "cardTitle": "Reach us now",
+    "cta": {
+      "title": "Send your drawings for a quote",
+      "body": "Fill in the form and we will review it and get back to you."
+    }
+  }
+}

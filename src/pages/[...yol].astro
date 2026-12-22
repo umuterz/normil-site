@@ -1,0 +1,20 @@
+---
+import Iskelet from '../parcalar/Iskelet.astro';
+import Ana from '../gorunumler/Ana.astro'; import Sistemler from '../gorunumler/Sistemler.astro'; import Sistem from '../gorunumler/Sistem.astro'; import Projeler from '../gorunumler/Projeler.astro'; import Proje from '../gorunumler/Proje.astro';
+import Hakkimizda from '../gorunumler/Hakkimizda.astro'; import Iletisim from '../gorunumler/Iletisim.astro'; import Teklif from '../gorunumler/Teklif.astro'; import Kvkk from '../gorunumler/Kvkk.astro'; import Belgeler from '../gorunumler/Belgeler.astro';
+import { ayarlar, kapak, projeler, sayfalar, sayfaYolu, sistemler, yer, yillar } from '../lib/veri.js'; import { DILLER, M } from '../lib/metin.js';
+export function getStaticPaths() {
+  const cik = [], ekle = (tur, v, yolu, meta, foto) => { const yollar = { tr: yolu('tr'), en: yolu('en') }; for (const dil of DILLER) cik.push({ params: { yol: yollar[dil] || undefined }, props: { tur, v, dil, yollar, meta: meta(dil), foto } }); };
+  for (const t of ['home', 'systems', 'projects', 'quote', 'about', 'contact', 'privacy']) ekle(t, null, (d) => sayfaYolu(d, t), (d) => sayfalar[t][d].meta);
+  if (ayarlar.belgeler.length) ekle('quality', null, (d) => sayfaYolu(d, 'quality'), (d) => ({ title: M[d].belgeTitle, description: M[d].belgeLede }));
+  for (const x of sistemler) ekle('system', x, (d) => sayfaYolu(d, 'systems', x.adres[d]), (d) => ({ title: x[d].name, description: x[d].lede }), x.fotograflar[0]);
+  for (const p of projeler) ekle('project', p, (d) => sayfaYolu(d, 'projects', p.adres[d]), (d) => ({ title: p.ad[d], description: p.aciklama?.[d] || sayfalar.project[d].metaDescription.replace('{name}', p.ad[d]).replace('{location}', yer(p, d)).replace('{years}', yillar(p)) }), kapak(p));
+  return cik;
+}
+const { tur, v, dil, yollar, meta, foto } = Astro.props;
+const aktif = { system: 'systems', project: 'projects' }[tur] ?? tur;
+---
+<Iskelet dil={dil} meta={meta} yollar={yollar} aktif={aktif} foto={foto}>
+  {tur === 'home' && <Ana dil={dil} />}{tur === 'systems' && <Sistemler dil={dil} />}{tur === 'system' && <Sistem dil={dil} x={v} />}{tur === 'projects' && <Projeler dil={dil} />}{tur === 'project' && <Proje dil={dil} p={v} />}
+  {tur === 'about' && <Hakkimizda dil={dil} />}{tur === 'contact' && <Iletisim dil={dil} />}{tur === 'quote' && <Teklif dil={dil} />}{tur === 'privacy' && <Kvkk dil={dil} />}{tur === 'quality' && <Belgeler dil={dil} />}
+</Iskelet>

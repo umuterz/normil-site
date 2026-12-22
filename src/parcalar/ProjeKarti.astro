@@ -1,0 +1,13 @@
+---
+import Foto from './Foto.astro';
+import { kapak, sayfaYolu, u, yer, yillar } from '../lib/veri.js';
+import { M, TURLER } from '../lib/metin.js';
+const { p, dil } = Astro.props; const f = kapak(p);
+---
+<li class="kart" data-sehir={p.sehir.tr} data-tur={p.tur}>
+  <a href={u(sayfaYolu(dil, 'projects', p.adres[dil]))}>
+    <span class="cerceve"><Foto foto={f} dil={dil} alt="" sizes="(max-width:640px) 100vw, (max-width:960px) 50vw, 400px" />{f.gorsellestirme && <span class="etiket">{M[dil].gorsellestirme}</span>}</span>
+    <h3>{p.ad[dil]}</h3>
+    <p>{[yer(p, dil), yillar(p), TURLER[p.tur]?.[dil]].filter(Boolean).join(' · ')}</p>
+  </a>
+</li>

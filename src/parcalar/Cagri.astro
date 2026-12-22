@@ -1,0 +1,10 @@
+---
+import { sayfaYolu, u, waLink } from '../lib/veri.js';
+import { M } from '../lib/metin.js';
+import { sayfalar } from '../lib/veri.js';
+const { dil, cta, sistem } = Astro.props;
+---
+<section class="cagri"><div class="sar">
+  <div><h2>{cta.title}</h2><p>{cta.body}</p></div>
+  <div class="butonlar"><a class="btn acik" href={u(sayfaYolu(dil, 'quote')) + (sistem ? `?sistem=${sistem}` : '')}>{M[dil].teklif}</a><a class="btn cizgi" href={waLink(sayfalar.contact[dil].whatsappText)} target="_blank" rel="noopener noreferrer">WhatsApp</a></div>
+</div></section>

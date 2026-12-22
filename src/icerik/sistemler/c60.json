@@ -1,0 +1,130 @@
+{
+  "anahtar": "c60",
+  "yayinda": true,
+  "grup": "windows",
+  "sira": 24,
+  "adres": {
+    "tr": "c-60-sistemleri",
+    "en": "c-60-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/c-60-sistemleri-1.webp",
+      "alt": {
+        "tr": "C-60 Sistemleri",
+        "en": "C-60 Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/c-60-sistemleri-2.webp",
+      "alt": {
+        "tr": "C-60 Sistemleri",
+        "en": "C-60 Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "C-60 Sistemleri",
+    "lede": "Normil, kapı, pencere, vitrin ve iç mekân doğrama uygulamalarında sade, dayanıklı ve fonksiyonel çözümler sunan C-60 alüminyum sistemleri uygular. Yalıtımsız alüminyum doğrama grubu içinde değerlendirilen C-60 sistemleri; ticari alanlar, ofisler, mağazalar ve pratik kullanım gerektiren projelerde ekonomik ve modern bir çözüm sağlar.",
+    "whatIsTitle": "C-60 sistemi nedir?",
+    "whatIs": "C-60 sistemleri, alüminyum profil yapısıyla kapı, pencere, vitrin ve iç mekân bölme uygulamalarında kullanılan pratik doğrama çözümlerindendir. Isı yalıtım beklentisinin düşük olduğu alanlarda sade, ekonomik ve uygulanabilir bir sistem alternatifi sunar.",
+    "features": [
+      {
+        "title": "Fonksiyonel Kullanım",
+        "text": "Kapı, pencere, vitrin ve bölme uygulamalarında sade, pratik ve kullanışlı bir sistem yapısı sunar."
+      },
+      {
+        "title": "Ekonomik Çözüm",
+        "text": "Yalıtım gereksinimi düşük alanlarda maliyet avantajı sağlayan alüminyum doğrama alternatifidir."
+      },
+      {
+        "title": "Dayanıklı Profil Yapısı",
+        "text": "Alüminyum malzemenin sağlam ve hafif yapısıyla uzun ömürlü kullanım hedefleyen uygulamalar oluşturur."
+      },
+      {
+        "title": "Temiz Görünüm",
+        "text": "Sade profil çizgileriyle mağaza, ofis ve ticari alanlarda düzenli ve kurumsal bir görünüm sağlar."
+      }
+    ],
+    "usesTitle": "Pratik doğrama ihtiyaçları için güçlü alüminyum çözüm.",
+    "uses": [
+      "Mağaza, showroom ve vitrin sistemleri",
+      "Ofis bölmeleri ve iç mekân doğramaları",
+      "Ticari alan kapı ve pencere uygulamaları",
+      "Depo, atölye ve servis alanları",
+      "Ekonomik alüminyum doğrama ihtiyaçları"
+    ],
+    "approachTitle": "Uygun sistem, doğru ölçü, temiz uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Kapı, pencere, vitrin veya bölme alanının ölçüsü ve kullanım ihtiyacı değerlendirilir."
+      },
+      {
+        "title": "Sistem Seçimi",
+        "text": "Profil, cam, aksesuar ve açılım detayları projeye uygun şekilde belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, hızlı ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Açılım, kilit, yüzey, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "C-60 Systems",
+    "lede": "Normil installs C-60 aluminium systems that offer plain, durable and functional solutions for doors, windows, shopfronts and interior frames. Part of the non-insulated range, C-60 systems give an economical, modern option for commercial spaces, offices, shops and practical projects.",
+    "whatIsTitle": "What is the C-60 system?",
+    "whatIs": "C-60 systems are practical aluminium profiles used for doors, windows, shopfronts and interior partitions. Where thermal insulation expectations are low, they offer a plain, economical and easy-to-install option.",
+    "features": [
+      {
+        "title": "Functional use",
+        "text": "A plain, practical system for doors, windows, shopfronts and partitions."
+      },
+      {
+        "title": "Economical solution",
+        "text": "An aluminium option with a cost advantage where insulation needs are low."
+      },
+      {
+        "title": "Durable profiles",
+        "text": "Solid, light aluminium aims for long-lasting installations."
+      },
+      {
+        "title": "Clean appearance",
+        "text": "Plain profile lines give shops, offices and commercial spaces an orderly, corporate look."
+      }
+    ],
+    "usesTitle": "A strong aluminium solution for practical window needs.",
+    "uses": [
+      "Shops, showrooms and shopfront systems",
+      "Office partitions and interior frames",
+      "Doors and windows for commercial spaces",
+      "Warehouses, workshops and service areas",
+      "Economical aluminium window needs"
+    ],
+    "approachTitle": "The right system, accurate sizes, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The size of the door, window, shopfront or partition and how it will be used are assessed."
+      },
+      {
+        "title": "System selection",
+        "text": "Profiles, glass, hardware and opening details are chosen to suit the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, quick and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Opening, locks, surfaces, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

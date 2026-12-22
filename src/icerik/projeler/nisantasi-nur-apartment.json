@@ -1,0 +1,82 @@
+{
+  "anahtar": "nisantasi-nur-apartment",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "Nişantaşı Nur Apartmanı",
+    "en": "Nişantaşı Nur Apartment"
+  },
+  "adres": {
+    "tr": "nisantasi-nur-apartmani",
+    "en": "nisantasi-nur-apartment"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Şişli",
+  "baslangic": 2020,
+  "bitis": 2021,
+  "tur": "residential",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/nisantasi-nur-apartmani-1.webp",
+      "alt": {
+        "tr": "Nişantaşı Nur Apartmanı",
+        "en": "Nişantaşı Nur Apartment"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/nisantasi-nur-apartmani-2.webp",
+      "alt": {
+        "tr": "Nişantaşı Nur Apartmanı",
+        "en": "Nişantaşı Nur Apartment"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/nisantasi-nur-apartmani-3.webp",
+      "alt": {
+        "tr": "Nişantaşı Nur Apartmanı",
+        "en": "Nişantaşı Nur Apartment"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/nisantasi-nur-apartmani-4.webp",
+      "alt": {
+        "tr": "Nişantaşı Nur Apartmanı",
+        "en": "Nişantaşı Nur Apartment"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/nisantasi-nur-apartmani-5.webp",
+      "alt": {
+        "tr": "Nişantaşı Nur Apartmanı",
+        "en": "Nişantaşı Nur Apartment"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/nisantasi-nur-apartmani-6.webp",
+      "alt": {
+        "tr": "Nişantaşı Nur Apartmanı",
+        "en": "Nişantaşı Nur Apartment"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

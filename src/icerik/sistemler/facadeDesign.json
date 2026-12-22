@@ -1,0 +1,130 @@
+{
+  "anahtar": "facadeDesign",
+  "yayinda": true,
+  "grup": "services",
+  "sira": 26,
+  "adres": {
+    "tr": "mimari-cephe-tasarimlari",
+    "en": "architectural-facade-design"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/mimari-cephe-tasarimlari-1.webp",
+      "alt": {
+        "tr": "Mimari Cephe Tasarımları",
+        "en": "Architectural Facade Design"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/mimari-cephe-tasarimlari-2.webp",
+      "alt": {
+        "tr": "Mimari Cephe Tasarımları",
+        "en": "Architectural Facade Design"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Mimari Cephe Tasarımları",
+    "lede": "Normil, yapıların dış görünümünü güçlendiren, marka değerini artıran ve mimari kimliğini öne çıkaran cephe tasarım çözümleri sunar. Cephe sistemleri, kaplama malzemeleri, cam yüzeyler, alüminyum detaylar ve uygulama gerçekliği birlikte değerlendirilerek projeye özel modern cephe yaklaşımları geliştirilir.",
+    "whatIsTitle": "Mimari cephe tasarımı nedir?",
+    "whatIs": "Mimari cephe tasarımı, bir yapının dış kabuğunu estetik, teknik ve fonksiyonel açıdan ele alan tasarım sürecidir. Cephe; yapının ilk algısını oluşturan, mimari kimliğini yansıtan ve kullanıcı deneyimini doğrudan etkileyen en önemli alanlardan biridir.",
+    "features": [
+      {
+        "title": "Güçlü Mimari Kimlik",
+        "text": "Yapının karakterini öne çıkaran, modern ve kurumsal cephe tasarım yaklaşımları geliştirilir."
+      },
+      {
+        "title": "Malzeme Uyumu",
+        "text": "Cam, alüminyum, kompozit, seramik, doğal taş ve farklı kaplama seçenekleri proje bütünlüğüne göre değerlendirilir."
+      },
+      {
+        "title": "Uygulanabilir Tasarım",
+        "text": "Tasarım dili, sahada uygulanabilir sistem detayları ve teknik çözümlerle birlikte planlanır."
+      },
+      {
+        "title": "Estetik ve Performans",
+        "text": "Cephe görünümü, kullanım konforu, dayanıklılık ve uzun ömürlü performans hedefiyle ele alınır."
+      }
+    ],
+    "usesTitle": "Yapının dış kimliğini güçlendiren tasarım yaklaşımı.",
+    "uses": [
+      "Modern cephe konsepti oluşturma",
+      "Cephe malzemesi ve sistem önerileri",
+      "Cam, alüminyum ve kaplama yüzey uyumu",
+      "Kurumsal ve prestijli cephe görünümü",
+      "Uygulamaya uygun tasarım ve detay yaklaşımı"
+    ],
+    "approachTitle": "Görsel etki, teknik gerçeklik ve kaliteli uygulama.",
+    "steps": [
+      {
+        "title": "Yapı Analizi",
+        "text": "Yapının kullanım amacı, mimari dili, cephe beklentisi ve saha koşulları değerlendirilir."
+      },
+      {
+        "title": "Konsept Yaklaşımı",
+        "text": "Cephe görünümü, malzeme dili, renk, doku ve sistem alternatifleri proje özelinde belirlenir."
+      },
+      {
+        "title": "Sistem Uyumu",
+        "text": "Tasarım kararları uygulanabilir cephe sistemleri ve teknik detaylarla birlikte planlanır."
+      },
+      {
+        "title": "Uygulama Hazırlığı",
+        "text": "Cephe tasarımı, saha uygulamasına uygun detay ve sistem yaklaşımıyla netleştirilir."
+      }
+    ]
+  },
+  "en": {
+    "name": "Architectural Facade Design",
+    "lede": "Normil offers facade design that strengthens a building’s exterior, adds to its brand value and brings out its architectural identity. Facade systems, cladding materials, glass, aluminium details and buildability are weighed together to develop a modern facade approach for each project.",
+    "whatIsTitle": "What is architectural facade design?",
+    "whatIs": "Architectural facade design is the process of shaping a building’s envelope aesthetically, technically and functionally. The facade creates the first impression of a building, reflects its architectural identity and directly affects how people experience it.",
+    "features": [
+      {
+        "title": "Strong architectural identity",
+        "text": "Modern, corporate facade approaches that bring out the building’s character."
+      },
+      {
+        "title": "Material harmony",
+        "text": "Glass, aluminium, composite, ceramic, natural stone and other claddings are weighed for the whole project."
+      },
+      {
+        "title": "Buildable design",
+        "text": "The design language is planned together with system details and technical solutions that work on site."
+      },
+      {
+        "title": "Aesthetics and performance",
+        "text": "Appearance, comfort, durability and long-term performance are considered together."
+      }
+    ],
+    "usesTitle": "A design approach that strengthens a building’s exterior identity.",
+    "uses": [
+      "Developing a modern facade concept",
+      "Facade material and system recommendations",
+      "Matching glass, aluminium and cladding surfaces",
+      "A corporate, prestigious facade appearance",
+      "Design and detailing that can be built"
+    ],
+    "approachTitle": "Visual impact, technical reality and quality installation.",
+    "steps": [
+      {
+        "title": "Building analysis",
+        "text": "The building’s use, architectural language, facade expectations and site conditions are assessed."
+      },
+      {
+        "title": "Concept",
+        "text": "Facade appearance, materials, colour, texture and system options are set for the project."
+      },
+      {
+        "title": "System fit",
+        "text": "Design decisions are planned together with buildable facade systems and technical details."
+      },
+      {
+        "title": "Preparing for installation",
+        "text": "The facade design is finalised with details and systems that suit the work on site."
+      }
+    ]
+  }
+}

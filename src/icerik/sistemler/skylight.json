@@ -1,0 +1,130 @@
+{
+  "anahtar": "skylight",
+  "yayinda": true,
+  "grup": "facade",
+  "sira": 12,
+  "adres": {
+    "tr": "skylight-cephe-sistemleri",
+    "en": "skylight-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/skylight-cephe-sistemleri-1.webp",
+      "alt": {
+        "tr": "Skylight Cephe Sistemleri",
+        "en": "Skylight Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/skylight-cephe-sistemleri-2.webp",
+      "alt": {
+        "tr": "Skylight Cephe Sistemleri",
+        "en": "Skylight Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Skylight Cephe Sistemleri",
+    "lede": "Normil, yapıların doğal ışık ihtiyacını karşılayan, iç mekânlarda ferah ve aydınlık alanlar oluşturan skylight cephe sistemleri uygular. Cam çatı ve ışıklık çözümleri; mimari estetik, güvenli taşıyıcı sistem, sızdırmazlık detayı ve uzun ömürlü kullanım hedefiyle proje bazlı olarak planlanır.",
+    "whatIsTitle": "Skylight cephe sistemi nedir?",
+    "whatIs": "Skylight cephe sistemleri, yapılarda doğal ışığın iç mekâna kontrollü şekilde alınmasını sağlayan cam çatı, ışıklık ve üst örtü sistemleridir. Özellikle atrium, galeri boşluğu, giriş alanı, alışveriş merkezi, eğitim yapısı ve kurumsal projelerde iç mekân kalitesini artıran güçlü mimari çözümler sunar.",
+    "features": [
+      {
+        "title": "Doğal Işık Kullanımı",
+        "text": "İç mekânlarda gün ışığından daha fazla yararlanılmasına yardımcı olarak ferah ve aydınlık alanlar oluşturur."
+      },
+      {
+        "title": "Güvenli Taşıyıcı Sistem",
+        "text": "Cam yüzeyler ve alüminyum taşıyıcı altyapı, yapının ihtiyaçlarına göre teknik olarak detaylandırılır."
+      },
+      {
+        "title": "Sızdırmazlık Detayı",
+        "text": "Su tahliye, eğim, birleşim ve derz detayları doğru planlanarak uzun ömürlü kullanım hedeflenir."
+      },
+      {
+        "title": "Mimari Değer",
+        "text": "Cam çatı ve ışıklık çözümleriyle yapıya modern, prestijli ve etkileyici bir mimari karakter kazandırır."
+      }
+    ],
+    "usesTitle": "Aydınlık, ferah ve prestijli iç mekânlar.",
+    "uses": [
+      "Atrium ve galeri boşluğu üst örtüleri",
+      "Alışveriş merkezi ve ticari yapı ışıklıkları",
+      "Otel, ofis ve kurumsal yapı cam çatıları",
+      "Kamu, eğitim ve sosyal tesis projeleri",
+      "Konut ve karma kullanım projeleri"
+    ],
+    "approachTitle": "Işık, güvenlik ve detay kontrolü bir arada.",
+    "steps": [
+      {
+        "title": "Keşif ve Analiz",
+        "text": "Uygulama alanı, açıklık ölçüleri, eğim ihtiyacı ve doğal ışık beklentisi değerlendirilir."
+      },
+      {
+        "title": "Sistem Planlama",
+        "text": "Cam tipi, taşıyıcı alüminyum sistem, su tahliye ve sızdırmazlık detayları hazırlanır."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, güvenli ve proje detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Cam yüzey, bağlantı, sızdırmazlık ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Skylight Systems",
+    "lede": "Normil installs skylight systems that bring daylight into buildings and create bright, airy interiors. Glass roofs and rooflights are planned for each project with attention to architecture, a safe supporting structure, watertight detailing and a long service life.",
+    "whatIsTitle": "What is a skylight system?",
+    "whatIs": "Skylight systems are glass roofs, rooflights and overhead glazing that let daylight into a building in a controlled way. They raise the quality of interiors, especially in atriums, galleries, entrances, shopping centres, schools and corporate buildings.",
+    "features": [
+      {
+        "title": "Daylight",
+        "text": "Helps interiors make more use of daylight and feel bright and spacious."
+      },
+      {
+        "title": "Safe supporting structure",
+        "text": "Glass and the aluminium substructure are detailed technically for the building."
+      },
+      {
+        "title": "Watertight detailing",
+        "text": "Drainage, falls, connections and joints are planned carefully for long use."
+      },
+      {
+        "title": "Architectural value",
+        "text": "Glass roofs and rooflights give the building a modern, prestigious and striking character."
+      }
+    ],
+    "usesTitle": "Bright, airy and prestigious interiors.",
+    "uses": [
+      "Atrium and gallery roofs",
+      "Rooflights for shopping centres and commercial buildings",
+      "Glass roofs for hotels, offices and corporate buildings",
+      "Public, educational and social facilities",
+      "Residential and mixed-use projects"
+    ],
+    "approachTitle": "Light, safety and detail control together.",
+    "steps": [
+      {
+        "title": "Survey and analysis",
+        "text": "The area, span, required pitch and daylight expectations are assessed."
+      },
+      {
+        "title": "System planning",
+        "text": "Glass type, aluminium supporting system, drainage and sealing details are prepared."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, safe and true to the project details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Glass, fixings, sealing and overall workmanship are checked."
+      }
+    ]
+  }
+}

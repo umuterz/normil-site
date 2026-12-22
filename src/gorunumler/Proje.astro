@@ -1,0 +1,30 @@
+---
+import { getImage } from 'astro:assets';
+import Foto from '../parcalar/Foto.astro'; import SayfaBasi from '../parcalar/SayfaBasi.astro'; import Cagri from '../parcalar/Cagri.astro';
+import { gorsel, kapak, projeler, sayfalar, sayfaYolu, sistemler, u, yer, yillar } from '../lib/veri.js'; import { M, TURLER } from '../lib/metin.js';
+const { dil, p } = Astro.props, m = M[dil], s = sayfalar.project[dil], k = kapak(p);
+const foto = [k, ...p.fotograflar.filter((f) => f !== k)], buyuk = await Promise.all(foto.map((f) => { const g = gorsel(f.gorsel); return getImage({ src: g, width: Math.min(g.width, 1920) }); }));
+const kul = sistemler.filter((x) => p.sistemler?.includes(x.anahtar)), sonra = projeler[(projeler.indexOf(p) + 1) % projeler.length];
+const bilgi = [[m.lokasyon, yer(p, dil)], [m.yil, yillar(p)], [m.tur, TURLER[p.tur]?.[dil]], [m.isveren, p.isveren], [m.alan, p.alan_m2 && `${p.alan_m2.toLocaleString(dil)} m²`]].filter(([, d]) => d);
+---
+<SayfaBasi dil={dil} baslik={p.ad[dil]} metin={p.aciklama?.[dil]} ust={{ yol: sayfaYolu(dil, 'projects'), ad: m.projeler }} />
+<section class="bolum dar-ust"><div class="sar">
+  <div class="proje-ust">
+    <button class="foto-dugme" type="button" data-src={buyuk[0].src} data-ad={foto[0].alt[dil]} aria-label={`${m.buyut}: 1`}><Foto foto={foto[0]} dil={dil} oncelik sizes="(max-width:960px) 100vw, 820px" />{foto[0].gorsellestirme && <span class="etiket">{m.gorsellestirme}</span>}</button>
+    <aside><h2 class="kucuk">{m.kunye}</h2><dl class="bilgi">{bilgi.map(([a, d]) => <div><dt>{a}</dt><dd>{d}</dd></div>)}</dl>
+      {kul.length > 0 && <><h2 class="kucuk">{m.kullanilan}</h2><ul class="satirlar">{kul.map((x) => <li><a href={u(sayfaYolu(dil, 'systems', x.adres[dil]))}>{x[dil].name}</a></li>)}</ul></>}
+      {p.kapsam?.[dil]?.length > 0 && <><h2 class="kucuk">{m.kapsam}</h2><ul class="liste">{p.kapsam[dil].map((x) => <li>{x}</li>)}</ul></>}
+      <a class="btn" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a></aside>
+  </div>
+  {foto.length > 1 && <ul class="galeri">{foto.slice(1).map((f, i) => <li><button class="foto-dugme" type="button" data-src={buyuk[i + 1].src} data-ad={f.alt[dil]} aria-label={`${m.buyut}: ${i + 2}`}><Foto foto={f} dil={dil} sizes="(max-width:640px) 100vw, (max-width:960px) 50vw, 400px" />{f.gorsellestirme && <span class="etiket">{m.gorsellestirme}</span>}</button></li>)}</ul>}
+  <a class="sonraki" href={u(sayfaYolu(dil, 'projects', sonra.adres[dil]))}><small>{m.sonraki}</small><strong>{sonra.ad[dil]}</strong></a>
+</div></section>
+<dialog class="buyutec" aria-label={s.galleryTitle}><img alt="" /><div><button type="button" data-yon="-1">{m.onceki}</button><span></span><button type="button" data-yon="1">{m.sonrakiF}</button><button type="button" data-kapat autofocus>{m.kapat}</button></div></dialog>
+<Cagri dil={dil} cta={s.cta} />
+<script>
+  const d = document.querySelector('.buyutec'), l = [...document.querySelectorAll('.foto-dugme')], img = d.querySelector('img'), n = d.querySelector('span'); let i = 0;
+  const goster = (y) => { i = (y + l.length) % l.length; img.src = l[i].dataset.src; img.alt = l[i].dataset.ad; n.textContent = `${i + 1} / ${l.length}`; };
+  l.forEach((b, j) => b.addEventListener('click', () => { goster(j); d.showModal(); }));
+  d.addEventListener('click', (e) => { const b = e.target.closest('button'); if (e.target === d || b?.hasAttribute('data-kapat')) d.close(); else if (b) goster(i + Number(b.dataset.yon)); });
+  d.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') goster(i - 1); if (e.key === 'ArrowRight') goster(i + 1); });
+</script>

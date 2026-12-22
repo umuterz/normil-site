@@ -1,0 +1,23 @@
+{
+  "fotograflar": {},
+  "tr": {
+    "definition": "Tanım",
+    "uses": "Uygulama alanları",
+    "approach": "Normil yaklaşımı",
+    "othersTitle": "Aynı gruptaki diğer sistemler",
+    "cta": {
+      "title": "Bu sistem için teklif alın",
+      "body": "Çizimlerinizi gönderin; ölçü ve fiyat için size dönelim."
+    }
+  },
+  "en": {
+    "definition": "Definition",
+    "uses": "Where it is used",
+    "approach": "The Normil approach",
+    "othersTitle": "Other systems in this group",
+    "cta": {
+      "title": "Get a quote for this system",
+      "body": "Send us your drawings and we will come back with sizes and a price."
+    }
+  }
+}

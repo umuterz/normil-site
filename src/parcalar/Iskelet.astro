@@ -1,0 +1,65 @@
+---
+import '@fontsource-variable/schibsted-grotesk';
+import '../stil/site.css';
+import { getImage } from 'astro:assets';
+import { ayarlar, gorsel, harita, kisalt, sayfalar, sayfaYolu, sistemler, tel, u, waLink } from '../lib/veri.js';
+import { GRUPLAR, M } from '../lib/metin.js';
+const { dil, meta, yollar, aktif, foto, sema = [], bulunamadi = false } = Astro.props;
+const m = M[dil], diger = dil === 'tr' ? 'en' : 'tr';
+const mutlak = (y) => new URL(u(y), Astro.site).href;
+const og = await getImage({ src: gorsel((foto ?? sayfalar.home.fotograflar.hero[0]).gorsel), width: 1200, height: 630, fit: 'cover', format: 'jpg' });
+const baslik = `${meta.title} · NORMİL`, aciklama = kisalt(meta.description);
+const indeks = ayarlar.yayinda && !bulunamadi;
+const menu = ['systems', 'projects', 'about', 'contact'], ad = { systems: m.sistemler, projects: m.projeler, about: m.hakkimizda, contact: m.iletisim };
+const wa = waLink(sayfalar.contact[dil].whatsappText);
+const gruplar = Object.keys(GRUPLAR).filter((g) => sistemler.some((s) => s.grup === g));
+const semalar = aktif === 'home' ? [{ '@context': 'https://schema.org', '@type': 'Organization', name: 'Normil Yapı Sistemleri', url: mutlak(''), logo: mutlak('apple-touch-icon.png'), telephone: tel(ayarlar.telefonlar[0]), email: ayarlar.eposta, address: { '@type': 'PostalAddress', streetAddress: ayarlar.adres, addressCountry: 'TR' } }, ...sema] : sema;
+---
+<!doctype html>
+<html lang={dil}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{baslik}</title>
+  <meta name="description" content={aciklama} />
+  {!indeks && <meta name="robots" content="noindex, nofollow" />}
+  {!bulunamadi && <><link rel="canonical" href={mutlak(yollar[dil])} /><link rel="alternate" hreflang="tr" href={mutlak(yollar.tr)} /><link rel="alternate" hreflang="en" href={mutlak(yollar.en)} /><link rel="alternate" hreflang="x-default" href={mutlak(yollar.tr)} /></>}
+  <meta name="theme-color" content="#f7f8fb" />
+  <link rel="icon" type="image/png" href={u('favicon.png')} /><link rel="apple-touch-icon" href={u('apple-touch-icon.png')} />
+  <meta property="og:type" content="website" /><meta property="og:site_name" content="NORMİL" /><meta property="og:locale" content={dil === 'tr' ? 'tr_TR' : 'en_GB'} />
+  <meta property="og:title" content={baslik} /><meta property="og:description" content={aciklama} /><meta property="og:image" content={new URL(og.src, Astro.site).href} /><meta name="twitter:card" content="summary_large_image" />
+  {semalar.map((s) => <script type="application/ld+json" is:inline set:html={JSON.stringify(s).replace(/</g, '\\u003c')} />)}
+</head>
+<body class={`s-${aktif}`}>
+  <a class="atla" href="#icerik">{m.atla}</a>
+  {!ayarlar.yayinda && <p class="deneme">{m.test}</p>}
+  <header class="ust"><div class="sar">
+    <a class="marka" href={u(sayfaYolu(dil, 'home'))} aria-label="Normil Yapı Sistemleri"><img src={u('normil-logo.webp')} alt="" width="53" height="44" /><span><b>NORMİL</b><small>Yapı Sistemleri</small></span></a>
+    <nav id="menu" aria-label={m.menu}>
+      <ul>{menu.map((x) => <li><a href={u(sayfaYolu(dil, x))} aria-current={aktif === x ? 'page' : undefined}>{ad[x]}</a></li>)}</ul>
+      <a class="ust-tel" href={`tel:${tel(ayarlar.telefonlar[0])}`}>{ayarlar.telefonlar[0]}</a>
+      <a class="dil" href={u(yollar[diger])} hreflang={diger} lang={diger}>{m.digerDil}</a>
+      <a class="btn" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a>
+    </nav>
+    <button class="menu-ac" type="button" aria-expanded="false" aria-controls="menu" data-kapat={m.kapat} data-ac={m.menu}>{m.menu}</button>
+  </div></header>
+  <main id="icerik"><slot /></main>
+  <footer class="alt"><div class="sar">
+    <div class="alt-ust"><p>{sayfalar.general[dil].tagline}</p><a class="btn acik" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a></div>
+    <div class="alt-sutun">
+      <div><h2>{m.iletisim}</h2><ul>{ayarlar.telefonlar.map((t) => <li><a href={`tel:${tel(t)}`}>{t}</a></li>)}<li><a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a></li><li><a href={`mailto:${ayarlar.eposta}`}>{ayarlar.eposta}</a></li><li><a href={harita} target="_blank" rel="noopener noreferrer">{ayarlar.adres}</a></li>{ayarlar.calisma_saatleri[dil] && <li>{ayarlar.calisma_saatleri[dil]}</li>}</ul></div>
+      <div><h2>{m.sistemler}</h2><ul>{gruplar.map((g) => <li><a href={u(sayfaYolu(dil, 'systems')) + `#${g}`}>{GRUPLAR[g][dil]}</a></li>)}</ul></div>
+      <div><h2>{m.kurumsal}</h2><ul>{['about', 'projects', 'contact'].map((x) => <li><a href={u(sayfaYolu(dil, x))}>{ad[x]}</a></li>)}{ayarlar.belgeler.length > 0 && <li><a href={u(sayfaYolu(dil, 'quality'))}>{m.belgeler}</a></li>}<li><a href={u(sayfaYolu(dil, 'home')) + '#kariyer'}>{m.kariyer}</a></li><li><a href={u(sayfaYolu(dil, 'privacy'))}>{m.kvkk}</a></li>{ayarlar.sosyal.map((s) => <li><a href={s.adres} target="_blank" rel="noopener noreferrer">{s.ad}</a></li>)}</ul></div>
+    </div>
+    <p class="hak">© {new Date().getFullYear()} {ayarlar.ticari_unvan || 'Normil Yapı Sistemleri'}</p>
+  </div></footer>
+  <nav class="mobil-cubuk" aria-label={m.iletisim}><a href={`tel:${tel(ayarlar.telefonlar[0])}`}>{m.ara}</a><a href={wa} target="_blank" rel="noopener noreferrer">WhatsApp</a><a class="ana" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a></nav>
+  <script>
+    const d = document.querySelector('.menu-ac');
+    const ayar = (acik) => { document.documentElement.classList.toggle('menu-acik', acik); d.setAttribute('aria-expanded', String(acik)); d.textContent = acik ? d.dataset.kapat : d.dataset.ac; };
+    d.addEventListener('click', () => ayar(d.getAttribute('aria-expanded') !== 'true'));
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && d.getAttribute('aria-expanded') === 'true') { ayar(false); d.focus(); } });
+    document.querySelector('#menu').addEventListener('click', (e) => { if (e.target.closest('a')) ayar(false); });
+  </script>
+</body>
+</html>

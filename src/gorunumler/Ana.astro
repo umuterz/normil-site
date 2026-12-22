@@ -1,0 +1,42 @@
+---
+import Foto from '../parcalar/Foto.astro'; import ProjeKarti from '../parcalar/ProjeKarti.astro'; import Cagri from '../parcalar/Cagri.astro';
+import { ayarlar, gorsel, kapak, projeler, sayfalar, sayfaYolu, sistemler, u, yer, yillar } from '../lib/veri.js';
+import { GRUPLAR, M, TURLER } from '../lib/metin.js';
+const { dil } = Astro.props, m = M[dil], s = sayfalar.home[dil], f = sayfalar.home.fotograflar;
+const one = projeler.find((p) => p.one_cikan) ?? projeler[0], digerleri = projeler.filter((p) => p !== one).slice(0, 3);
+const sehir = new Set(projeler.map((p) => p.sehir.tr)).size;
+const gruplar = Object.keys(GRUPLAR).map((g) => ({ g, l: sistemler.filter((x) => x.grup === g) })).filter((x) => x.l.length);
+---
+<section class="acilis">
+  <div class="acilis-foto">{f.hero.map((x, i) => <div class={i ? 'kare' : 'kare acik'} data-ad={x.alt[dil]}><Foto foto={x} dil={dil} oncelik={i === 0} alt={i ? '' : x.alt[dil]} /></div>)}</div>
+  <div class="sar">
+    <h1>{s.hero.title}</h1><p>{m.acilis}</p>
+    <div class="butonlar"><a class="btn acik" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a><a class="btn cizgi" href={u(sayfaYolu(dil, 'projects'))}>{m.projeGor}</a></div>
+    <p class="acilis-ad" aria-hidden="true">{f.hero[0].alt[dil]}</p>
+  </div>
+</section>
+<section class="sayilar"><div class="sar"><dl>
+  <div><dt>{s.hero.since}</dt><dd>{ayarlar.sektor_yili}</dd></div><div><dt>{s.hero.systems}</dt><dd>{sistemler.length}</dd></div><div><dt>{s.hero.projects}</dt><dd>{projeler.length}</dd></div><div><dt>{dil === 'tr' ? 'şehirde uygulama' : 'cities with completed work'}</dt><dd>{sehir}</dd></div>
+</dl></div></section>
+<section class="bolum"><div class="sar iki">
+  <div class="yazi"><h2>{s.intro.title}</h2><p>{s.intro.body}</p><a class="ok" href={u(sayfaYolu(dil, 'about'))}>{m.hakkimizda}</a></div>
+  <figure><Foto foto={f.intro} dil={dil} sizes="(max-width:960px) 100vw, 620px" /><figcaption>{f.intro.alt[dil]}</figcaption></figure>
+</div></section>
+<section class="bolum beyaz"><div class="sar">
+  <div class="baslik"><div><h2>{s.systems.title}</h2><p>{s.systems.body}</p></div><a class="ok" href={u(sayfaYolu(dil, 'systems'))}>{s.systems.all}</a></div>
+  <ul class="gruplar">{gruplar.map(({ g, l }) => <li><a href={u(sayfaYolu(dil, 'systems')) + `#${g}`}><span class="cerceve"><Foto foto={l[0].fotograflar[0]} dil={dil} alt="" sizes="(max-width:640px) 100vw, (max-width:960px) 50vw, 400px" /></span><h3>{GRUPLAR[g][dil]}</h3><p>{l.slice(0, 3).map((x) => x[dil].name).join(', ')}{l.length > 3 && (dil === 'tr' ? ` ve ${l.length - 3} sistem daha` : ` and ${l.length - 3} more`)}</p></a></li>)}</ul>
+</div></section>
+<section class="bolum lacivert"><div class="sar"><div class="baslik"><div><h2>{s.process.title}</h2><p>{s.steps.body}</p></div></div><ol class="adimlar">{s.process.items.map((x) => <li><h3>{x.title}</h3><p>{x.text}</p></li>)}</ol></div></section>
+<section class="bolum"><div class="sar">
+  <a class="one-cikan" href={u(sayfaYolu(dil, 'projects', one.adres[dil]))}><Foto foto={kapak(one)} dil={dil} alt="" sizes="(max-width:1300px) 100vw, 1240px" /><span><small>{m.oneCikan}</small><strong>{one.ad[dil]}</strong><span>{[yer(one, dil), yillar(one), TURLER[one.tur]?.[dil]].filter(Boolean).join(' · ')}</span></span></a>
+  <div class="baslik ara"><div><h2>{s.projects.title}</h2><p>{s.projects.body}</p></div><a class="ok" href={u(sayfaYolu(dil, 'projects'))}>{m.tumProjeler}</a></div>
+  <ul class="kartlar">{digerleri.map((p) => <ProjeKarti p={p} dil={dil} />)}</ul>
+</div></section>
+{ayarlar.musteriler.length > 0 && <section class="bolum beyaz"><div class="sar"><h2 class="kucuk">{m.musteriler}</h2><ul class="logolar">{ayarlar.musteriler.map((x) => <li>{x.logo ? <img src={gorsel(x.logo).src} alt={x.ad} loading="lazy" /> : x.ad}</li>)}</ul></div></section>}
+{ayarlar.yorumlar.length > 0 && <section class="bolum"><div class="sar"><h2 class="kucuk">{m.yorumlar}</h2><ul class="yorumlar">{ayarlar.yorumlar.map((x) => <li><blockquote>{x.metin[dil]}</blockquote><p>{x.kisi}</p></li>)}</ul></div></section>}
+<section class="bolum beyaz" id="kariyer"><div class="sar iki"><figure><Foto foto={f.careers} dil={dil} sizes="(max-width:960px) 100vw, 620px" /></figure><div class="yazi"><h2>{s.careers.title}</h2><p>{s.careers.body}</p><a class="ok" href={`mailto:${ayarlar.eposta}?subject=${encodeURIComponent(m.kariyer)}`}>{s.careers.action}</a></div></div></section>
+<Cagri dil={dil} cta={sayfalar.projects[dil].cta} />
+<script>
+  const k = [...document.querySelectorAll('.kare')], ad = document.querySelector('.acilis-ad');
+  if (k.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) { let i = 0; setInterval(() => { if (document.hidden) return; k[i].classList.remove('acik'); i = (i + 1) % k.length; k[i].classList.add('acik'); ad.textContent = k[i].dataset.ad; }, 7000); }
+</script>

@@ -1,0 +1,82 @@
+{
+  "anahtar": "antalya-airport-vip-and-dke-buildings",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "Antalya Havalimanı Genişletme ve İyileştirme İşi, VIP ve DKE Binaları",
+    "en": "Antalya Airport Expansion and Improvement Works, VIP & DKE Buildings"
+  },
+  "adres": {
+    "tr": "antalya-havalimani-vip-ve-dke-binalari",
+    "en": "antalya-airport-vip-and-dke-buildings"
+  },
+  "sehir": {
+    "tr": "Antalya",
+    "en": "Antalya"
+  },
+  "ilce": "",
+  "baslangic": 2023,
+  "bitis": 2023,
+  "tur": "public",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/antalya-havalimani-genisletme-ve-iyilestirme-isi-vip-ve-dke--1.webp",
+      "alt": {
+        "tr": "Antalya Havalimanı Genişletme ve İyileştirme İşi, VIP ve DKE Binaları",
+        "en": "Antalya Airport Expansion and Improvement Works, VIP & DKE Buildings"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/antalya-havalimani-genisletme-ve-iyilestirme-isi-vip-ve-dke--2.webp",
+      "alt": {
+        "tr": "Antalya Havalimanı Genişletme ve İyileştirme İşi, VIP ve DKE Binaları",
+        "en": "Antalya Airport Expansion and Improvement Works, VIP & DKE Buildings"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/antalya-havalimani-genisletme-ve-iyilestirme-isi-vip-ve-dke--3.webp",
+      "alt": {
+        "tr": "Antalya Havalimanı Genişletme ve İyileştirme İşi, VIP ve DKE Binaları",
+        "en": "Antalya Airport Expansion and Improvement Works, VIP & DKE Buildings"
+      },
+      "gorsellestirme": true
+    },
+    {
+      "gorsel": "/src/gorseller/antalya-havalimani-genisletme-ve-iyilestirme-isi-vip-ve-dke--4.webp",
+      "alt": {
+        "tr": "Antalya Havalimanı Genişletme ve İyileştirme İşi, VIP ve DKE Binaları",
+        "en": "Antalya Airport Expansion and Improvement Works, VIP & DKE Buildings"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/antalya-havalimani-genisletme-ve-iyilestirme-isi-vip-ve-dke--5.webp",
+      "alt": {
+        "tr": "Antalya Havalimanı Genişletme ve İyileştirme İşi, VIP ve DKE Binaları",
+        "en": "Antalya Airport Expansion and Improvement Works, VIP & DKE Buildings"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/antalya-havalimani-genisletme-ve-iyilestirme-isi-vip-ve-dke--6.webp",
+      "alt": {
+        "tr": "Antalya Havalimanı Genişletme ve İyileştirme İşi, VIP ve DKE Binaları",
+        "en": "Antalya Airport Expansion and Improvement Works, VIP & DKE Buildings"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "anahtar": "folding",
+  "yayinda": true,
+  "grup": "sliding",
+  "sira": 15,
+  "adres": {
+    "tr": "katlanir-sistemler",
+    "en": "folding-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/katlanir-sistemler-1.webp",
+      "alt": {
+        "tr": "Katlanır Sistemler",
+        "en": "Folding Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/katlanir-sistemler-2.webp",
+      "alt": {
+        "tr": "Katlanır Sistemler",
+        "en": "Folding Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Katlanır Sistemler",
+    "lede": "Normil, geniş açıklıklarda iç ve dış mekân bütünlüğü sağlayan, kullanışlı ve modern katlanır sistem çözümleri sunar. Alüminyum katlanır kapı ve cam sistemleri; teras, bahçe, restoran, kafe, showroom, konut ve ticari alanlarda ferah, esnek ve estetik kullanım avantajı sağlar.",
+    "whatIsTitle": "Katlanır sistem nedir?",
+    "whatIs": "Katlanır sistemler, kapı veya cam panellerin yana doğru katlanarak açılmasını sağlayan, geniş açıklıklarda maksimum kullanım alanı sunan modern alüminyum sistemlerdir. Bu sistemler, açık ve kapalı alanlar arasında esnek geçiş sağlayarak mekân kullanımını daha verimli hale getirir.",
+    "features": [
+      {
+        "title": "Geniş Açıklık Kullanımı",
+        "text": "Katlanır panel yapısı sayesinde geniş geçiş alanları oluşturur ve mekânların daha ferah kullanılmasına yardımcı olur."
+      },
+      {
+        "title": "İç-Dış Mekân Bütünlüğü",
+        "text": "Teras, bahçe, balkon ve ticari alanlarda iç ve dış mekân arasında kesintisiz kullanım hissi sağlar."
+      },
+      {
+        "title": "Modern Alüminyum Yapı",
+        "text": "Alüminyum profil sistemiyle estetik, dayanıklı ve uzun ömürlü bir kullanım performansı hedeflenir."
+      },
+      {
+        "title": "Proje Bazlı Çözüm",
+        "text": "Panel sayısı, açılım yönü, cam tipi, eşik ve ray detayları mekânın ihtiyacına göre planlanır."
+      }
+    ],
+    "usesTitle": "Geniş açıklıklarda ferah ve esnek kullanım.",
+    "uses": [
+      "Villa, konut, teras ve bahçe geçişleri",
+      "Kafe, restoran ve otel alanları",
+      "Showroom, mağaza ve ticari kullanım alanları",
+      "Balkon, kış bahçesi ve sosyal tesis uygulamaları",
+      "Geniş açıklık gerektiren modern mimari projeler"
+    ],
+    "approachTitle": "Doğru ölçü, güçlü mekanizma, temiz uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Uygulama alanı, açıklık ölçüsü, zemin durumu ve kullanım ihtiyacı değerlendirilir."
+      },
+      {
+        "title": "Sistem Planlama",
+        "text": "Panel sayısı, açılım yönü, cam tipi, ray ve eşik detayları projeye göre hazırlanır."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Panel hareketi, kilit sistemi, sızdırmazlık ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Folding Systems",
+    "lede": "Normil offers practical, modern folding systems that join inside and outside across wide openings. Aluminium folding doors and glass systems give spacious, flexible and aesthetic use on terraces, in gardens, restaurants, cafés, showrooms, homes and commercial spaces.",
+    "whatIsTitle": "What is a folding system?",
+    "whatIs": "Folding systems are modern aluminium systems in which door or glass panels fold to the side as they open, giving the widest possible clear opening. They create a flexible transition between open and closed spaces and make better use of the room.",
+    "features": [
+      {
+        "title": "Wide clear openings",
+        "text": "Folding panels create wide passages and help spaces feel more open."
+      },
+      {
+        "title": "Inside and outside as one",
+        "text": "On terraces, gardens, balconies and commercial spaces, inside and outside feel continuous."
+      },
+      {
+        "title": "Modern aluminium build",
+        "text": "The aluminium profile system aims for an aesthetic, durable and long-lasting performance."
+      },
+      {
+        "title": "Project-based solution",
+        "text": "Number of panels, opening direction, glass type, threshold and track are planned around the space."
+      }
+    ],
+    "usesTitle": "Spacious, flexible use across wide openings.",
+    "uses": [
+      "Villa, home, terrace and garden openings",
+      "Cafés, restaurants and hotels",
+      "Showrooms, shops and commercial spaces",
+      "Balconies, winter gardens and social facilities",
+      "Modern architecture that calls for wide openings"
+    ],
+    "approachTitle": "The right size, a strong mechanism, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The area, opening sizes, floor conditions and intended use are assessed."
+      },
+      {
+        "title": "System planning",
+        "text": "Number of panels, opening direction, glass type, track and threshold details are prepared for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Panel movement, locking, sealing and overall workmanship are checked."
+      }
+    ]
+  }
+}

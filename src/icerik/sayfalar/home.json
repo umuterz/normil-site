@@ -1,0 +1,212 @@
+{
+  "fotograflar": {
+    "hero": [
+      {
+        "gorsel": "/src/gorseller/antalya-havalimani-genisletme-ve-iyilestirme-isi-vip-ve-dke--2.webp",
+        "alt": {
+          "tr": "Antalya Havalimanı Genişletme ve İyileştirme İşi, VIP ve DKE Binaları",
+          "en": "Antalya Airport Expansion and Improvement Works, VIP & DKE Buildings"
+        }
+      },
+      {
+        "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-2.webp",
+        "alt": {
+          "tr": "Sirena Marine Yat Fabrikası",
+          "en": "Sirena Marine Yachts Factory"
+        }
+      },
+      {
+        "gorsel": "/src/gorseller/emlak-konut-koy-zekeriya-1.webp",
+        "alt": {
+          "tr": "Emlak Konut Köy Zekeriya",
+          "en": "Emlak Konut Köy Zekeriya"
+        }
+      }
+    ],
+    "intro": {
+      "gorsel": "/src/gorseller/nisantasi-nur-apartmani-4.webp",
+      "alt": {
+        "tr": "Nişantaşı Nur Apartmanı",
+        "en": "Nişantaşı Nur Apartment"
+      }
+    },
+    "featured": {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-3.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+        "en": "Sarıtaş Office and Production Building, Gebze"
+      }
+    },
+    "careers": {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-5.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+        "en": "Sarıtaş Office and Production Building, Gebze"
+      }
+    }
+  },
+  "tr": {
+    "meta": {
+      "title": "Alüminyum Cephe Sistemleri ve Cephe Kaplama",
+      "description": "Normil; alüminyum cephe sistemleri, kompozit kaplama, silikon cephe, doğrama ve mimari projelendirme çözümleriyle modern yapılara değer katar."
+    },
+    "hero": {
+      "title": "Binanın şehre bakan yüzü.",
+      "since": "yılından bu yana sektörde",
+      "systems": "sistem ve hizmet",
+      "projects": "referans proje",
+      "badge": "Normil · Yapı Sistemleri ·"
+    },
+    "intro": {
+      "title": "Projeden montaja, tek elden.",
+      "body": "Normil Yapı Sistemleri, 2015 yılından bu yana edinilen sektör tecrübesi ve mühendislik birikimiyle; alüminyum cephe sistemleri, mimari yapı çözümleri, projelendirme, imalat ve uygulama alanlarında 2025 yılından itibaren faaliyet göstermektedir."
+    },
+    "systems": {
+      "title": "Sistemlerimiz",
+      "body": "Her binanın ihtiyacı farklı. Sistemi binaya göre seçiyoruz.",
+      "all": "Tüm sistemler"
+    },
+    "steps": {
+      "title": "Tek elden",
+      "body": "Mimari tasarımdan teknik detaylandırmaya, imalattan montaja kadar her aşamayı biz yürütürüz.",
+      "items": [
+        {
+          "title": "Keşif ve proje",
+          "text": "İhale öncesi hazırlık, bütçe ve keşif mimari kadromuzla değerlendirilir; detaylar ofisimizde çizilir.",
+          "drawing": "Çizim: betonarme iskelet ve ölçü çizgileri"
+        },
+        {
+          "title": "Üretim",
+          "text": "İmalatlar fabrikamızdaki makine parkurunda işlenir ve kalite kontrolden geçer.",
+          "drawing": "Çizim: alt katları kaplanmış bina ve vinçle taşınan cephe modülü"
+        },
+        {
+          "title": "Montaj",
+          "text": "Uzman mühendis ve teknik kadromuz montajı proje detaylarına uygun tamamlar.",
+          "drawing": "Çizim: cephesi tamamlanmış bina"
+        }
+      ]
+    },
+    "process": {
+      "title": "Fabrikadan şantiyeye",
+      "body": "Her işi aynı sırayla yürütüyoruz.",
+      "items": [
+        {
+          "title": "Detay çizimi",
+          "text": "Her proje için tasarım süreci, teknik detaylar ve imalat çözümleri ofisimizde planlanır.",
+          "note": "A ankraj · B dikme · C yalıtım camı",
+          "drawing": "Çizim: döşeme kenarında ankraj, dikme ve cam"
+        },
+        {
+          "title": "Fabrikada üretim",
+          "text": "İmalatlar, son teknolojiye sahip makine parkurumuzda kalite standartlarına uygun şekilde işlenir.",
+          "note": "Gönye kesim, iki kafalı testere",
+          "drawing": "Çizim: fabrikada iki kafalı testereyle profil kesimi"
+        },
+        {
+          "title": "Kalite kontrol ve sevkiyat",
+          "text": "Ürünler kalite kontrol aşamalarından geçirilerek sahaya sevk edilir.",
+          "note": "Camlar A sehpada taşınır",
+          "drawing": "Çizim: A sehpa üzerinde cam taşıyan kamyon"
+        },
+        {
+          "title": "Şantiyede montaj",
+          "text": "Uzman mühendis ve teknik kadro, montajı mimari sisteme, teknik şartnamelere ve proje detaylarına uygun tamamlar.",
+          "note": "Vakumlu taşıyıcıyla cam montajı",
+          "drawing": "Çizim: vakumlu taşıyıcıyla yerine indirilen cam"
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projeler",
+      "body": "Uygulama alanlarımızdan seçili projeler."
+    },
+    "careers": {
+      "title": "Cepheyi birlikte kuruyoruz",
+      "body": "Alüminyum cephe, kapı, pencere, sürme ve mimari sistem uygulamalarında kaliteyi, teknik disiplini ve estetik bakış açısını önemseyen çalışma arkadaşları arıyoruz.",
+      "action": "Bize yazın"
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Aluminium Facade Systems and Cladding",
+      "description": "Normil adds value to modern buildings with aluminium facade systems, composite cladding, structural silicone facades, windows and architectural design."
+    },
+    "hero": {
+      "title": "The face a building turns to the city.",
+      "since": "in the sector since",
+      "systems": "systems and services",
+      "projects": "reference projects",
+      "badge": "Normil · Building Systems ·"
+    },
+    "intro": {
+      "title": "From design to installation, one team.",
+      "body": "Drawing on sector experience gained since 2015 and its engineering expertise, Normil Yapı Sistemleri has worked since 2025 in aluminium facade systems, architectural building solutions, project design, fabrication and installation."
+    },
+    "systems": {
+      "title": "Our systems",
+      "body": "Every building needs something different. We choose the system to suit it.",
+      "all": "All systems"
+    },
+    "steps": {
+      "title": "One team",
+      "body": "From architectural design and technical detailing to fabrication and installation, we carry out every stage.",
+      "items": [
+        {
+          "title": "Survey and design",
+          "text": "Pre-tender preparation, budget and survey are assessed by our architects; details are drawn in our office.",
+          "drawing": "Drawing: a concrete frame with dimension lines"
+        },
+        {
+          "title": "Production",
+          "text": "Parts are machined in our factory’s machine park and pass quality control.",
+          "drawing": "Drawing: a building with its lower floors clad and a facade unit lifted by crane"
+        },
+        {
+          "title": "Installation",
+          "text": "Our engineers and technical team complete installation to the project details.",
+          "drawing": "Drawing: a building with its facade complete"
+        }
+      ]
+    },
+    "process": {
+      "title": "From factory to site",
+      "body": "Every job follows the same order.",
+      "items": [
+        {
+          "title": "Detail drawings",
+          "text": "For each project, the design process, technical details and fabrication solutions are planned in our office.",
+          "note": "A anchor · B mullion · C insulating glass",
+          "drawing": "Drawing: anchor, mullion and glass at the slab edge"
+        },
+        {
+          "title": "Factory production",
+          "text": "Parts are machined in our up-to-date machine park to high quality standards.",
+          "note": "Mitre cut, double-head saw",
+          "drawing": "Drawing: cutting a profile with a double-head saw in the factory"
+        },
+        {
+          "title": "Quality control and delivery",
+          "text": "Products pass quality control before they are sent to site.",
+          "note": "Glass carried on A-frames",
+          "drawing": "Drawing: a truck carrying glass on an A-frame"
+        },
+        {
+          "title": "Installation on site",
+          "text": "Our engineers and technical team complete installation in line with the architectural system, the specifications and the project details.",
+          "note": "Setting glass with a vacuum lifter",
+          "drawing": "Drawing: glass lowered into place with a vacuum lifter"
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects",
+      "body": "Selected projects from our work."
+    },
+    "careers": {
+      "title": "We build facades together",
+      "body": "We are looking for colleagues who care about quality, technical discipline and a sense of design in aluminium facade, door, window, sliding and architectural systems.",
+      "action": "Write to us"
+    }
+  }
+}

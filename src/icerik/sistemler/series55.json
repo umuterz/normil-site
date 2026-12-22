@@ -1,0 +1,130 @@
+{
+  "anahtar": "series55",
+  "yayinda": true,
+  "grup": "windows",
+  "sira": 22,
+  "adres": {
+    "tr": "55-seri",
+    "en": "55-series"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/55-seri-1.webp",
+      "alt": {
+        "tr": "55 Seri",
+        "en": "55 Series"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/55-seri-2.webp",
+      "alt": {
+        "tr": "55 Seri",
+        "en": "55 Series"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "55 Seri",
+    "lede": "55 Seri, iç mekân bölme ve doğrama uygulamalarında kullanılan bir alüminyum profil çözüm ailesidir. Normil’in iç mekân çözüm alanında bu sistemin seçimi, projenin kullanım biçimi ve yapının teknik koşullarına göre değerlendirilir. Düzenli modül görünümü ve farklı iç mekân gereksinimlerine uyarlanabilen açıklık düzeni oluşturabilir.",
+    "whatIsTitle": "Alüminyum iç mekân sistemleri",
+    "whatIs": "55 Seri; özellikle ofis iç bölmeleri, iç kapı ve pencere çözümleri ve kurumsal mekânlar için gündeme gelir. Doğru sistem kararı yalnız görünüşe göre değil; profil detayları, cam kalınlığı uyumu, aksesuar, birleşim ve proje ölçüsü birlikte ele alınarak verilir. Projenin beklentileri netleştirildiğinde tasarım, imalat ve montaj adımlarında daha tutarlı karar alınabilir.",
+    "features": [
+      {
+        "title": "İç Mekân Odaklı",
+        "text": "Ofis iç bölmeleri, iç kapı ve pencere çözümleri ve kurumsal mekânlar için değerlendirilen bir profil çözüm ailesidir."
+      },
+      {
+        "title": "Profil ve Cam Uyumu",
+        "text": "Profil detayları ile cam kalınlığı uyumu, aksesuar seçimi ve kullanım biçimi birlikte incelenir."
+      },
+      {
+        "title": "Birleşim ve Ölçü",
+        "text": "Birleşim detayları, açıklık ölçüsü ve taşıyıcı altyapı doğru sistem kararının temel girdileridir."
+      },
+      {
+        "title": "Bakım ve Kullanım",
+        "text": "Bağlantı detayları, olası parça değişimi, temizlik erişimi ve bakım aralıkları uzun dönem kullanım için değerlendirilir."
+      }
+    ],
+    "usesTitle": "55 Seri nerelerde kullanılır?",
+    "uses": [
+      "Ofis iç bölmeleri",
+      "İç kapı ve pencere çözümleri",
+      "Kurumsal mekân uygulamaları",
+      "Mevcut altyapı ve birleşim detaylarının kontrolü",
+      "Bakım erişimi planlanan iç mekân çözümleri"
+    ],
+    "approachTitle": "55 Seri seçiminde dikkat edilmesi gerekenler",
+    "steps": [
+      {
+        "title": "Teknik performans ve malzeme uyumu",
+        "text": "Mimari açıklığın veya kaplanacak yüzeyin işlevi, kullanım biçimi ve proje ölçüleri değerlendirilir."
+      },
+      {
+        "title": "Profil ve Cam Uyumu",
+        "text": "Profil detayları, cam kalınlığı, aksesuar ve açıklık düzeni projenin teknik koşullarına göre belirlenir."
+      },
+      {
+        "title": "Birleşim ve Aksesuar",
+        "text": "İç bölme kapılarında menteşe, kilit ve cam birleşiminin seri profilleriyle uyumu kontrol edilir."
+      },
+      {
+        "title": "Uygulama, bakım ve toplam kullanım",
+        "text": "Montaj koşulları, temizlik erişimi, olası parça değişimi ve bakım aralıkları uzun dönem kullanım için planlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "55 Series",
+    "lede": "55 Series is a family of aluminium profiles used for interior partitions and frames. Within Normil’s interior range, the choice of this system depends on how the project will be used and the building’s technical conditions. It can create an orderly modular look and an opening layout that adapts to different interior needs.",
+    "whatIsTitle": "Aluminium interior systems",
+    "whatIs": "55 Series is considered especially for office partitions, interior doors and windows and corporate interiors. The right decision is not made on looks alone; profile details, glass thickness, hardware, connections and project sizes are weighed together. Once the project’s expectations are clear, design, fabrication and installation decisions become more consistent.",
+    "features": [
+      {
+        "title": "Interior focus",
+        "text": "A profile family considered for office partitions, interior doors and windows and corporate interiors."
+      },
+      {
+        "title": "Profile and glass fit",
+        "text": "Profile details are reviewed together with glass thickness, hardware and how the space is used."
+      },
+      {
+        "title": "Connections and sizes",
+        "text": "Connection details, opening sizes and substructure are the basic inputs for the right system choice."
+      },
+      {
+        "title": "Maintenance and use",
+        "text": "Fixings, possible part replacement, cleaning access and maintenance intervals are assessed for long-term use."
+      }
+    ],
+    "usesTitle": "Where is 55 Series used?",
+    "uses": [
+      "Office partitions",
+      "Interior doors and windows",
+      "Corporate interiors",
+      "Checks of existing substructure and connections",
+      "Interiors with planned maintenance access"
+    ],
+    "approachTitle": "What to consider when choosing 55 Series",
+    "steps": [
+      {
+        "title": "Technical performance and material fit",
+        "text": "The function of the opening or surface, how it is used and the project sizes are assessed."
+      },
+      {
+        "title": "Profile and glass fit",
+        "text": "Profile details, glass thickness, hardware and opening layout are set for the project’s technical conditions."
+      },
+      {
+        "title": "Connections and hardware",
+        "text": "For partition doors, hinges, locks and glass connections are checked against the series profiles."
+      },
+      {
+        "title": "Installation, maintenance and whole-life use",
+        "text": "Installation conditions, cleaning access, part replacement and maintenance intervals are planned for long-term use."
+      }
+    ]
+  }
+}

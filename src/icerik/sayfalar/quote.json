@@ -1,0 +1,33 @@
+{
+  "fotograflar": {},
+  "tr": {
+    "meta": {
+      "title": "Teklif Al",
+      "description": "Proje bilgilerinizi ve çizimlerinizi gönderin; cephe sistemi ve fiyat için Normil ekibi size dönsün."
+    },
+    "lede": "Birkaç bilgi ve elinizdeki çizimler yeter. İnceleyip size dönelim.",
+    "asideTitle": "Teklif için ne gerekir?",
+    "needs": [
+      "Mimari proje ya da cephe görünüşleri",
+      "Binanın yeri ve kat sayısı",
+      "İstenen sistem ya da beklentiniz",
+      "Yaklaşık iş takvimi"
+    ],
+    "asideNote": "Çiziminiz yoksa da yazın; keşif için görüşelim."
+  },
+  "en": {
+    "meta": {
+      "title": "Get a Quote",
+      "description": "Send your project details and drawings, and the Normil team will come back with a facade system and a price."
+    },
+    "lede": "A few details and the drawings you have are enough. We will review them and get back to you.",
+    "asideTitle": "What a quote needs",
+    "needs": [
+      "Architectural drawings or facade elevations",
+      "The building’s location and number of floors",
+      "The system you want, or what you expect",
+      "A rough schedule"
+    ],
+    "asideNote": "No drawings yet? Write to us anyway and we will arrange a survey."
+  }
+}

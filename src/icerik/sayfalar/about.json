@@ -1,0 +1,101 @@
+{
+  "fotograflar": {
+    "story": {
+      "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-orhangazi-bursa-1.webp",
+      "alt": {
+        "tr": "Sirena Marine Yat Fabrikası, Orhangazi, Bursa",
+        "en": "Sirena Marine Yachts Factory, Orhangazi, Bursa"
+      }
+    }
+  },
+  "tr": {
+    "meta": {
+      "title": "Hakkımızda",
+      "description": "Normil, modern yapıların ihtiyaç duyduğu cephe, kapı, pencere ve alüminyum sistem çözümlerini estetik, teknik performans ve uzun ömürlü kullanım anlayışıyla bir araya getirir."
+    },
+    "title": "Mimariye değer katan alüminyum sistemleri",
+    "lede": "Normil, modern yapıların ihtiyaç duyduğu cephe, kapı, pencere ve alüminyum sistem çözümlerini estetik görünüm, teknik performans ve uzun ömürlü kullanım anlayışıyla bir araya getirir.",
+    "storyTitle": "Modern yapılar için güçlü, estetik ve uzun ömürlü çözümler",
+    "story": [
+      "Normil Yapı Sistemleri, 2015 yılından bu yana edinilen sektör tecrübesi ve mühendislik birikimiyle; alüminyum cephe sistemleri, mimari yapı çözümleri, projelendirme, imalat ve uygulama alanlarında 2025 yılından itibaren faaliyet göstermektedir.",
+      "Modern mimarinin gereksinimlerini mühendislik disipliniyle birleştiren Normil, her projeyi estetik, fonksiyonellik, sürdürülebilirlik ve teknik performans açısından bütüncül bir yaklaşımla ele almaktadır.",
+      "İhale öncesi teknik değerlendirme, keşif, metraj, maliyet analizi ve bütçe planlamasıyla başlayan çalışmalarımız; sistem tasarımı, mühendislik hesapları, uygulama projeleri ve teknik detay çözümleriyle devam etmektedir. Uzman mimar ve mühendis kadromuzla her projenin mimari karakterine ve teknik gereksinimlerine uygun, optimum çözümler geliştirmekteyiz.",
+      "Teknolojik üretim altyapımız ve modern makine parkurumuzla, projeye özel imalatları yüksek kalite standartları doğrultusunda gerçekleştirmekteyiz. Malzeme seçiminden üretime, kalite kontrolden sevkiyata kadar tüm süreçleri titizlikle yönetmekte; saha uygulamalarını deneyimli teknik kadromuzla proje detaylarına, iş güvenliği kurallarına ve teknik şartnamelere uygun olarak tamamlamaktayız.",
+      "Kalite, güvenilirlik, iş disiplini ve zamanında teslim ilkelerini kurumsal anlayışımızın temelinde tutarak; konut, ticari, endüstriyel ve prestijli yapı projelerine değer katan, uzun ömürlü ve yenilikçi çözümler sunmaktayız.",
+      "Normil Yapı Sistemleri olarak hedefimiz, üstlendiğimiz her projede mühendislik ve uygulama kalitesini en üst seviyede tutarak, sektörümüzde güvenilir ve sürdürülebilir iş ortaklıkları oluşturmaktır."
+    ],
+    "principlesTitle": "Çalışma prensiplerimiz",
+    "principlesBody": "Her projede doğru sistem seçimi, ölçü, detay ve uygulama uyumunu ön planda tutarız.",
+    "principles": [
+      {
+        "title": "Teknik doğruluk",
+        "text": "Ölçü, detay, sistem seçimi ve uygulama uyumunu her projede titizlikle değerlendiririz."
+      },
+      {
+        "title": "Estetik uyum",
+        "text": "Alüminyum sistemleri yapının mimari karakteriyle bütünleşen güçlü bir tasarım diliyle ele alırız."
+      },
+      {
+        "title": "Uzun ömürlü kullanım",
+        "text": "Dayanıklı malzeme, doğru sistem ve kaliteli uygulama yaklaşımıyla kalıcı çözümler sunarız."
+      },
+      {
+        "title": "Proje odaklı çözüm",
+        "text": "Her yapının ihtiyacına uygun sistem, detay ve uygulama çözümünü proje özelinde geliştiririz."
+      }
+    ],
+    "missionTitle": "Misyonumuz",
+    "mission": "Modern yapıların ihtiyaç duyduğu cephe, kapı, pencere, sürme ve bölme sistemlerinde; estetik, dayanıklı ve teknik performansı yüksek alüminyum çözümler sunmak. Her projeye özel ihtiyaçları doğru analiz ederek, güvenilir ürün ve uygulama yaklaşımıyla mimari projelere değer katmak.",
+    "visionTitle": "Vizyonumuz",
+    "vision": "Alüminyum yapı sistemleri alanında, modern mimarinin değişen ihtiyaçlarına uyum sağlayan, güvenilir ve yenilikçi çözümler geliştiren güçlü bir marka olmak. Estetik görünümü teknik performansla birleştirerek konut, ticari yapı ve özel mimari projelerde tercih edilen çözüm ortağı haline gelmek.",
+    "cta": {
+      "title": "Projeniz için doğru alüminyum sistemi birlikte belirleyelim",
+      "body": "Cephe, kapı, pencere, sürme ve bölme sistemleri için Normil ekibiyle iletişime geçebilirsiniz."
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "About",
+      "description": "Normil brings together facade, door, window and aluminium system solutions for modern buildings with aesthetics, technical performance and long service life."
+    },
+    "title": "Aluminium systems that add value to architecture",
+    "lede": "Normil brings together the facade, door, window and aluminium system solutions modern buildings need, with an approach built on appearance, technical performance and long service life.",
+    "storyTitle": "Strong, aesthetic and long-lasting solutions for modern buildings",
+    "story": [
+      "Drawing on sector experience gained since 2015 and its engineering expertise, Normil Yapı Sistemleri has worked since 2025 in aluminium facade systems, architectural building solutions, project design, fabrication and installation.",
+      "Bringing the needs of modern architecture together with engineering discipline, Normil approaches every project as a whole: aesthetics, function, sustainability and technical performance.",
+      "Our work begins with pre-tender technical assessment, site survey, quantity take-off, cost analysis and budget planning, and continues with system design, engineering calculations, shop drawings and technical detailing. With our team of experienced architects and engineers, we develop the best solution for each project’s architectural character and technical requirements.",
+      "With our technological production facilities and modern machine park, we carry out project-specific fabrication to high quality standards. We manage every step with care, from material selection to production and from quality control to shipment, and our experienced technical team completes the site work in line with the project details, occupational safety rules and technical specifications.",
+      "Keeping quality, reliability, work discipline and on-time delivery at the heart of our approach, we offer long-lasting, innovative solutions that add value to residential, commercial, industrial and prestigious building projects.",
+      "As Normil Yapı Sistemleri, our goal is to keep engineering and workmanship quality at the highest level in every project we take on, and to build reliable, sustainable partnerships in our sector."
+    ],
+    "principlesTitle": "How we work",
+    "principlesBody": "In every project, we prioritise the right system, sizes, details and installation fit.",
+    "principles": [
+      {
+        "title": "Technical accuracy",
+        "text": "We carefully evaluate measurement, detail, system selection and application compatibility in every project."
+      },
+      {
+        "title": "Aesthetic harmony",
+        "text": "We approach aluminium systems with a strong design language that integrates with the architectural character of the building."
+      },
+      {
+        "title": "Long-lasting use",
+        "text": "We provide permanent solutions with durable materials, the right system and a quality application approach."
+      },
+      {
+        "title": "Project-oriented solution",
+        "text": "We develop system, detail and application solutions suitable for the needs of each building on a project basis."
+      }
+    ],
+    "missionTitle": "Our mission",
+    "mission": "To offer aesthetic, durable and high technical performance aluminium solutions in facade, door, window, sliding and partition systems needed by modern buildings. To add value to architectural projects by accurately analysing the specific needs of each project with a reliable product and application approach.",
+    "visionTitle": "Our vision",
+    "vision": "To be a strong brand that develops reliable and innovative solutions adapting to the changing needs of modern architecture in the field of aluminium building systems. To become the preferred solution partner in residential, commercial and special architectural projects by combining aesthetic appearance with technical performance.",
+    "cta": {
+      "title": "Let’s choose the right aluminium system for your project together",
+      "body": "Contact the Normil team about facade, door, window, sliding and partition systems."
+    }
+  }
+}

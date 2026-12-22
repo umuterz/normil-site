@@ -1,0 +1,74 @@
+{
+  "anahtar": "kagithane-office",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "Kağıthane Ofis",
+    "en": "Kağıthane Office"
+  },
+  "adres": {
+    "tr": "kagithane-ofis",
+    "en": "kagithane-office"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Kağıthane",
+  "baslangic": 2014,
+  "bitis": 2016,
+  "tur": "office",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/kagithane-ofis-1.webp",
+      "alt": {
+        "tr": "Kağıthane Ofis",
+        "en": "Kağıthane Office"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/kagithane-ofis-2.webp",
+      "alt": {
+        "tr": "Kağıthane Ofis",
+        "en": "Kağıthane Office"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/kagithane-ofis-3.webp",
+      "alt": {
+        "tr": "Kağıthane Ofis",
+        "en": "Kağıthane Office"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/kagithane-ofis-4.webp",
+      "alt": {
+        "tr": "Kağıthane Ofis",
+        "en": "Kağıthane Office"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/kagithane-ofis-5.webp",
+      "alt": {
+        "tr": "Kağıthane Ofis",
+        "en": "Kağıthane Office"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

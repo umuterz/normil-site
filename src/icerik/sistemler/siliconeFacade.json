@@ -1,0 +1,130 @@
+{
+  "anahtar": "siliconeFacade",
+  "yayinda": true,
+  "grup": "facade",
+  "sira": 8,
+  "adres": {
+    "tr": "silikon-cephe-sistemleri",
+    "en": "structural-silicone-facade"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/silikon-cephe-sistemleri-1.webp",
+      "alt": {
+        "tr": "Silikon Cephe Sistemleri",
+        "en": "Structural Silicone Facade Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/silikon-cephe-sistemleri-2.webp",
+      "alt": {
+        "tr": "Silikon Cephe Sistemleri",
+        "en": "Structural Silicone Facade Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Silikon Cephe Sistemleri",
+    "lede": "Normil, modern yapı projelerinde kesintisiz cam yüzey görünümü, güçlü dış cephe performansı ve estetik mimari çizgi sunan silikon cephe sistemleri uygular. Proje ihtiyaçlarına göre detaylandırılan bu sistemler; alüminyum taşıyıcı yapı, cam yüzeyler ve profesyonel montaj kalitesiyle uzun ömürlü cephe çözümleri oluşturur.",
+    "whatIsTitle": "Silikon cephe sistemi nedir?",
+    "whatIs": "Silikon cephe sistemleri, cam yüzeylerin dışarıdan daha kesintisiz, sade ve modern görünmesini sağlayan alüminyum cephe sistemleridir. Dış cephede kapak profili görünümünü minimuma indirerek yapıya temiz, prestijli ve çağdaş bir mimari karakter kazandırır.",
+    "features": [
+      {
+        "title": "Kesintisiz Cam Görünümü",
+        "text": "Dış cephede daha sade, modern ve bütüncül bir cam yüzey etkisi oluşturarak yapının mimari değerini güçlendirir."
+      },
+      {
+        "title": "Yüksek Mimari Estetik",
+        "text": "Kurumsal yapılarda, ofis projelerinde ve prestijli cephe uygulamalarında modern bir dış görünüm sağlar."
+      },
+      {
+        "title": "Teknik Performans",
+        "text": "Doğru detaylandırma ve profesyonel uygulama ile dış ortam koşullarına karşı güçlü bir cephe performansı hedeflenir."
+      },
+      {
+        "title": "Proje Bazlı Uygulama",
+        "text": "Her silikon cephe uygulaması; yapı formu, cam ölçüleri, taşıyıcı sistem ve mimari beklentiye göre özel olarak planlanır."
+      }
+    ],
+    "usesTitle": "Prestijli yapılarda modern dış cephe çözümü.",
+    "uses": [
+      "Ofis ve iş merkezi cepheleri",
+      "Kamu, eğitim ve kurumsal yapı projeleri",
+      "Showroom, mağaza ve ticari cephe uygulamaları",
+      "Modern konut ve karma kullanım projeleri",
+      "Mevcut cephe yenileme ve renovasyon çalışmaları"
+    ],
+    "approachTitle": "Detaylı planlama, kontrollü montaj, temiz cephe sonucu.",
+    "steps": [
+      {
+        "title": "Keşif ve Analiz",
+        "text": "Yapı cephesi, ölçüler, mimari beklenti ve uygulama alanı teknik olarak değerlendirilir."
+      },
+      {
+        "title": "Sistem Detayı",
+        "text": "Taşıyıcı alüminyum sistem, cam yüzey, derz ve birleşim detayları projeye göre planlanır."
+      },
+      {
+        "title": "Profesyonel Montaj",
+        "text": "Saha uygulaması kontrollü, temiz ve proje detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Uygulama sonrası yüzey, birleşim, sızdırmazlık ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Structural Silicone Facade Systems",
+    "lede": "Normil installs structural silicone facade systems that give modern buildings a seamless glass surface, strong exterior performance and a refined architectural line. Detailed for each project, they create long-lasting facades with an aluminium supporting structure, glass and professional installation.",
+    "whatIsTitle": "What is a structural silicone facade?",
+    "whatIs": "Structural silicone facade systems are aluminium facade systems that make the glass look more continuous, plain and modern from outside. By keeping visible cap profiles to a minimum, they give the building a clean, prestigious and contemporary character.",
+    "features": [
+      {
+        "title": "Seamless glass appearance",
+        "text": "A plainer, more unified glass surface that strengthens the building’s architectural value."
+      },
+      {
+        "title": "High architectural quality",
+        "text": "A modern exterior for corporate buildings, offices and prestige facades."
+      },
+      {
+        "title": "Technical performance",
+        "text": "Careful detailing and professional installation aim for strong performance against outdoor conditions."
+      },
+      {
+        "title": "Project-based installation",
+        "text": "Each facade is planned around the building’s form, glass sizes, supporting system and architectural brief."
+      }
+    ],
+    "usesTitle": "A modern facade for prestigious buildings.",
+    "uses": [
+      "Office and business centre facades",
+      "Public, educational and corporate projects",
+      "Showroom, shop and commercial facades",
+      "Modern residential and mixed-use projects",
+      "Renewal and renovation of existing facades"
+    ],
+    "approachTitle": "Detailed planning, controlled installation, a clean facade.",
+    "steps": [
+      {
+        "title": "Survey and analysis",
+        "text": "The facade, its dimensions, the architectural brief and the area are assessed technically."
+      },
+      {
+        "title": "System detailing",
+        "text": "Aluminium supporting system, glass, joints and connections are planned for the project."
+      },
+      {
+        "title": "Professional installation",
+        "text": "Work on site is controlled, clean and true to the project details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Surfaces, connections, sealing and overall workmanship are checked after installation."
+      }
+    ]
+  }
+}

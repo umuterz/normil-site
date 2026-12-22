@@ -1,0 +1,130 @@
+{
+  "anahtar": "cassetteSilicone",
+  "yayinda": true,
+  "grup": "facade",
+  "sira": 10,
+  "adres": {
+    "tr": "kasetli-silikon-cephe",
+    "en": "cassette-silicone-facade"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/kasetli-silikon-cephe-sistemleri-1.webp",
+      "alt": {
+        "tr": "Kasetli Silikon Cephe Sistemleri",
+        "en": "Cassette Silicone Facade Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/kasetli-silikon-cephe-sistemleri-2.webp",
+      "alt": {
+        "tr": "Kasetli Silikon Cephe Sistemleri",
+        "en": "Cassette Silicone Facade Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Kasetli Silikon Cephe Sistemleri",
+    "lede": "Normil, modern yapı projelerinde kesintisiz cam yüzey görünümü, güçlü teknik performans ve kontrollü montaj avantajı sunan kasetli silikon cephe sistemleri uygular. Cam panellerin kasetli taşıyıcı yapı ile desteklendiği bu sistemler; prestijli ofis, ticari yapı, kamu yapısı, showroom ve modern mimari projelerde estetik ve güvenilir cephe çözümleri sağlar.",
+    "whatIsTitle": "Kasetli silikon cephe sistemi nedir?",
+    "whatIs": "Kasetli silikon cephe sistemleri, cam panellerin özel kaset profiller ve alüminyum taşıyıcı sistemler aracılığıyla cepheye bağlandığı modern cam cephe çözümleridir. Dış yüzeyde daha sade, kesintisiz ve estetik bir cam görünümü elde edilirken, sistemin arka tarafında güçlü bir taşıyıcı kurgu oluşturulur.",
+    "features": [
+      {
+        "title": "Kesintisiz Cam Görünümü",
+        "text": "Dış cephede daha sade, modern ve bütünleşik cam yüzey etkisi oluşturarak yapıya prestijli bir görünüm kazandırır."
+      },
+      {
+        "title": "Kasetli Taşıyıcı Yapı",
+        "text": "Cam panellerin özel kaset profillerle desteklenmesi sayesinde sistemli, kontrollü ve güvenilir bir cephe kurgusu oluşturulur."
+      },
+      {
+        "title": "Teknik Performans",
+        "text": "Doğru cam, profil, bağlantı ve sızdırmazlık detaylarıyla hava, su ve rüzgâr etkilerine karşı güçlü performans hedeflenir."
+      },
+      {
+        "title": "Modern Mimari Etki",
+        "text": "Ofis, ticari yapı ve kurumsal projelerde çağdaş cephe algısı oluşturan güçlü bir mimari sistem çözümü sunar."
+      }
+    ],
+    "usesTitle": "Prestijli yapılarda modern ve güvenilir cam cephe çözümü.",
+    "uses": [
+      "Ofis, iş merkezi ve kurumsal yapı cepheleri",
+      "Kamu, eğitim ve sosyal tesis projeleri",
+      "Showroom, mağaza ve ticari yapı uygulamaları",
+      "Otel, konut ve karma kullanım projeleri",
+      "Kesintisiz cam görünümü istenen modern cepheler"
+    ],
+    "approachTitle": "Doğru detay, kontrollü montaj, uzun ömürlü cephe performansı.",
+    "steps": [
+      {
+        "title": "Proje Analizi",
+        "text": "Yapının cephe ölçüleri, cam yüzey oranı, mimari beklentisi ve teknik ihtiyaçları değerlendirilir."
+      },
+      {
+        "title": "Sistem Planlama",
+        "text": "Cam tipi, kaset profili, taşıyıcı sistem, bağlantı ve sızdırmazlık detayları projeye göre belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Kasetli cam paneller ve alüminyum taşıyıcı sistemler kontrollü şekilde cepheye uygulanır."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Cam hizası, bağlantılar, silikon detayları, sızdırmazlık ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Cassette Silicone Facade Systems",
+    "lede": "Normil installs cassette silicone facade systems that offer a seamless glass appearance, strong technical performance and controlled installation. With glass panels supported by a cassette frame, they give reliable, aesthetic facades for prestigious offices, commercial and public buildings, showrooms and modern architecture.",
+    "whatIsTitle": "What is a cassette silicone facade?",
+    "whatIs": "Cassette silicone facade systems are modern glass facades in which glass panels are fixed to the building through special cassette profiles and an aluminium supporting system. The outside reads as plain, seamless glass while a strong supporting frame works behind it.",
+    "features": [
+      {
+        "title": "Seamless glass appearance",
+        "text": "A plainer, more unified glass surface that gives the building a prestigious look."
+      },
+      {
+        "title": "Cassette supporting frame",
+        "text": "Glass panels held in cassette profiles create a systematic, controlled and reliable facade."
+      },
+      {
+        "title": "Technical performance",
+        "text": "The right glass, profiles, fixings and seals aim for strong resistance to air, water and wind."
+      },
+      {
+        "title": "Modern architectural effect",
+        "text": "A strong system that gives offices, commercial and corporate buildings a contemporary facade."
+      }
+    ],
+    "usesTitle": "A modern, reliable glass facade for prestigious buildings.",
+    "uses": [
+      "Office, business centre and corporate facades",
+      "Public, educational and social facilities",
+      "Showroom, shop and commercial buildings",
+      "Hotel, residential and mixed-use projects",
+      "Modern facades that call for seamless glass"
+    ],
+    "approachTitle": "The right detail, controlled installation, lasting facade performance.",
+    "steps": [
+      {
+        "title": "Project analysis",
+        "text": "Facade dimensions, glazing ratio, architectural brief and technical needs are assessed."
+      },
+      {
+        "title": "System planning",
+        "text": "Glass type, cassette profile, supporting system, fixings and seals are decided for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Cassette glass panels and the aluminium supporting system are installed in a controlled way."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Glass alignment, fixings, silicone, sealing and overall workmanship are checked."
+      }
+    ]
+  }
+}

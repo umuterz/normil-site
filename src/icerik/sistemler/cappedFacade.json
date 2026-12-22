@@ -1,0 +1,130 @@
+{
+  "anahtar": "cappedFacade",
+  "yayinda": true,
+  "grup": "facade",
+  "sira": 9,
+  "adres": {
+    "tr": "kapakli-cephe-sistemleri",
+    "en": "capped-curtain-wall"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/kapakli-cephe-sistemleri-1.webp",
+      "alt": {
+        "tr": "Kapaklı Cephe Sistemleri",
+        "en": "Capped Curtain Wall Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/kapakli-cephe-sistemleri-2.webp",
+      "alt": {
+        "tr": "Kapaklı Cephe Sistemleri",
+        "en": "Capped Curtain Wall Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Kapaklı Cephe Sistemleri",
+    "lede": "Normil, modern yapı projelerinde güçlü taşıyıcı yapısı, net cephe çizgileri ve uzun ömürlü kullanım avantajı sunan kapaklı cephe sistemleri uygular. Alüminyum profil yapısı, cam yüzeyler ve proje bazlı detay çözümleriyle kapaklı cephe sistemleri; estetik, dayanım ve fonksiyonelliği bir araya getirir.",
+    "whatIsTitle": "Kapaklı cephe sistemi nedir?",
+    "whatIs": "Kapaklı cephe sistemleri, alüminyum taşıyıcı profiller ve cam yüzeylerin birlikte kullanıldığı, dış cephede kapak profillerinin belirgin bir ritim oluşturduğu cephe sistemleridir. Bu sistemler; dikey ve yatay cephe çizgilerini vurgulayarak yapıya düzenli, güçlü ve kurumsal bir görünüm kazandırır.",
+    "features": [
+      {
+        "title": "Güçlü Taşıyıcı Yapı",
+        "text": "Alüminyum profil sistemiyle geniş cam yüzeylerde güvenli ve kontrollü bir cephe çözümü sağlar."
+      },
+      {
+        "title": "Net Cephe Çizgileri",
+        "text": "Dış cephede yatay ve dikey kapak profilleriyle düzenli, güçlü ve mimari açıdan temiz bir görünüm oluşturur."
+      },
+      {
+        "title": "Uzun Ömürlü Kullanım",
+        "text": "Doğru detaylandırma ve kaliteli uygulama ile dış ortam koşullarına karşı dayanıklı cephe performansı hedeflenir."
+      },
+      {
+        "title": "Proje Bazlı Detay",
+        "text": "Her kapaklı cephe uygulaması; yapı formu, açıklıklar, cam özellikleri ve mimari beklentilere göre planlanır."
+      }
+    ],
+    "usesTitle": "Kurumsal yapılarda güvenilir dış cephe sistemi.",
+    "uses": [
+      "İş merkezi ve ofis cepheleri",
+      "Kamu, eğitim ve kurumsal yapı projeleri",
+      "Showroom, mağaza ve ticari cephe uygulamaları",
+      "Sanayi tesisleri ve yönetim binaları",
+      "Modern konut ve karma kullanım projeleri"
+    ],
+    "approachTitle": "Teknik planlama, doğru sistem seçimi ve temiz uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçülendirme",
+        "text": "Yapı cephesi, açıklıklar, ölçüler ve uygulama alanı teknik olarak değerlendirilir."
+      },
+      {
+        "title": "Sistem Detaylandırma",
+        "text": "Taşıyıcı profil, cam yüzey, kapak profili ve birleşim detayları projeye göre planlanır."
+      },
+      {
+        "title": "Saha Uygulaması",
+        "text": "Montaj süreci, proje detaylarına ve uygulama standartlarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Uygulama sonrası yüzey, birleşim, sızdırmazlık ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Capped Curtain Wall Systems",
+    "lede": "Normil installs capped curtain wall systems with a strong supporting structure, crisp facade lines and a long service life. With aluminium profiles, glass and project-specific details, capped curtain walls combine aesthetics, durability and function.",
+    "whatIsTitle": "What is a capped curtain wall?",
+    "whatIs": "Capped curtain wall systems combine aluminium supporting profiles with glass, and their cover caps create a distinct rhythm on the facade. By emphasising vertical and horizontal lines, they give a building an orderly, strong and corporate look.",
+    "features": [
+      {
+        "title": "Strong supporting structure",
+        "text": "The aluminium profile system gives a safe, controlled facade for large glazed areas."
+      },
+      {
+        "title": "Crisp facade lines",
+        "text": "Horizontal and vertical caps create an orderly, strong and architecturally clean appearance."
+      },
+      {
+        "title": "Long service life",
+        "text": "Careful detailing and quality installation aim for durable performance outdoors."
+      },
+      {
+        "title": "Project-based detailing",
+        "text": "Each facade is planned around the building form, openings, glass and architectural brief."
+      }
+    ],
+    "usesTitle": "A reliable facade system for corporate buildings.",
+    "uses": [
+      "Business centre and office facades",
+      "Public, educational and corporate projects",
+      "Showroom, shop and commercial facades",
+      "Industrial plants and administrative buildings",
+      "Modern residential and mixed-use projects"
+    ],
+    "approachTitle": "Technical planning, the right system and clean installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The facade, openings, dimensions and area are assessed technically."
+      },
+      {
+        "title": "System detailing",
+        "text": "Supporting profiles, glass, cover caps and connections are planned for the project."
+      },
+      {
+        "title": "Installation on site",
+        "text": "Installation follows the project details and application standards."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Surfaces, connections, sealing and overall workmanship are checked after installation."
+      }
+    ]
+  }
+}

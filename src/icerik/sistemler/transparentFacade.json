@@ -1,0 +1,130 @@
+{
+  "anahtar": "transparentFacade",
+  "yayinda": true,
+  "grup": "facade",
+  "sira": 11,
+  "adres": {
+    "tr": "transparan-cephe-sistemleri",
+    "en": "transparent-facade"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/transparan-cephe-sistemleri-1.webp",
+      "alt": {
+        "tr": "Transparan Cephe Sistemleri",
+        "en": "Transparent Facade Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/transparan-cephe-sistemleri-2.webp",
+      "alt": {
+        "tr": "Transparan Cephe Sistemleri",
+        "en": "Transparent Facade Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Transparan Cephe Sistemleri",
+    "lede": "Normil, modern yapı projelerinde maksimum şeffaflık, geniş görüş alanı ve güçlü mimari etki sunan transparan cephe sistemleri uygular. Cam yüzey ağırlıklı bu cephe çözümleri; estetik görünüm, doğal ışık kullanımı ve proje bazlı teknik detaylandırma ile yapılara prestijli bir dış cephe kimliği kazandırır.",
+    "whatIsTitle": "Transparan cephe sistemi nedir?",
+    "whatIs": "Transparan cephe sistemleri, yapı dış kabuğunda cam yüzeylerin ön planda olduğu, iç mekân ile dış çevre arasında güçlü bir görsel ilişki kuran cephe çözümleridir. Bu sistemler, özellikle doğal ışığın yoğun kullanılması istenen modern yapılarda estetik ve fonksiyonel bir dış cephe yaklaşımı sunar.",
+    "features": [
+      {
+        "title": "Maksimum Şeffaflık",
+        "text": "Geniş cam yüzeylerle iç ve dış mekân arasında güçlü bir görsel bütünlük oluşturarak yapıya ferah bir karakter kazandırır."
+      },
+      {
+        "title": "Doğal Işık Kullanımı",
+        "text": "Cam ağırlıklı cephe yapısı sayesinde iç mekânlarda daha aydınlık ve konforlu alanlar oluşturulmasına katkı sağlar."
+      },
+      {
+        "title": "Modern Mimari Etki",
+        "text": "Prestijli ve çağdaş bir dış görünüm sunarak özellikle kurumsal, ticari ve kamusal yapılarda güçlü bir algı oluşturur."
+      },
+      {
+        "title": "Proje Bazlı Detay",
+        "text": "Cam ölçüsü, taşıyıcı sistem, bağlantı noktaları ve cephe detayları yapının ihtiyaçlarına göre özel olarak planlanır."
+      }
+    ],
+    "usesTitle": "Şeffaf, ferah ve prestijli cephe çözümü.",
+    "uses": [
+      "Showroom ve mağaza cepheleri",
+      "Ofis, iş merkezi ve ticari yapı projeleri",
+      "Kamu, eğitim ve kurumsal yapılar",
+      "Otel, sosyal tesis ve prestij yapıları",
+      "Modern konut ve karma kullanım projeleri"
+    ],
+    "approachTitle": "Şeffaf görünüm, güvenli detay, profesyonel uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Analiz",
+        "text": "Yapının cephe açıklıkları, kullanım amacı, cam yüzey ihtiyaçları ve mimari beklentileri değerlendirilir."
+      },
+      {
+        "title": "Sistem Planlama",
+        "text": "Cam ölçüleri, taşıyıcı alüminyum sistem, bağlantı ve sızdırmazlık detayları projeye göre hazırlanır."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve proje detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Cam yüzey, birleşim, taşıyıcı sistem ve genel uygulama kalitesi kontrol edilerek teslim süreci tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Transparent Facade Systems",
+    "lede": "Normil installs transparent facade systems that offer maximum transparency, wide views and a strong architectural presence. These glass-led facades give buildings a prestigious exterior through their appearance, use of daylight and project-specific detailing.",
+    "whatIsTitle": "What is a transparent facade?",
+    "whatIs": "Transparent facade systems are facades in which glass leads the building envelope and creates a strong visual link between inside and outside. They offer an aesthetic and functional approach for modern buildings that want to make the most of daylight.",
+    "features": [
+      {
+        "title": "Maximum transparency",
+        "text": "Large glass surfaces join inside and outside visually and give the building an airy character."
+      },
+      {
+        "title": "Daylight",
+        "text": "The glass-led facade helps create brighter, more comfortable interiors."
+      },
+      {
+        "title": "Modern architectural effect",
+        "text": "A prestigious, contemporary exterior with strong presence on corporate, commercial and public buildings."
+      },
+      {
+        "title": "Project-based detailing",
+        "text": "Glass sizes, supporting system, fixing points and facade details are planned for the building."
+      }
+    ],
+    "usesTitle": "A transparent, airy and prestigious facade.",
+    "uses": [
+      "Showroom and shop facades",
+      "Office, business centre and commercial projects",
+      "Public, educational and corporate buildings",
+      "Hotels, social facilities and prestige buildings",
+      "Modern residential and mixed-use projects"
+    ],
+    "approachTitle": "A transparent look, safe detailing, professional installation.",
+    "steps": [
+      {
+        "title": "Survey and analysis",
+        "text": "Facade openings, intended use, glazing needs and architectural expectations are assessed."
+      },
+      {
+        "title": "System planning",
+        "text": "Glass sizes, aluminium supporting system, fixings and seals are prepared for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the project details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Glass, connections, supporting system and overall quality are checked before handover."
+      }
+    ]
+  }
+}

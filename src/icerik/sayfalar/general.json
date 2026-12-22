@@ -1,0 +1,17 @@
+{
+  "fotograflar": {
+    "footer": {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-4.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+        "en": "Sarıtaş Office and Production Building, Gebze"
+      }
+    }
+  },
+  "tr": {
+    "tagline": "Projeden montaja, tek elden."
+  },
+  "en": {
+    "tagline": "From design to installation, one team."
+  }
+}

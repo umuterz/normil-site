@@ -1,0 +1,11 @@
+---
+import { sayfaYolu, u } from '../lib/veri.js';
+import { M } from '../lib/metin.js';
+const { dil, baslik, metin, ust } = Astro.props;
+---
+<section class="sayfa-basi"><div class="sar">
+  <nav aria-label="Breadcrumb"><ol class="konum"><li><a href={u(sayfaYolu(dil, 'home'))}>{M[dil].anaSayfa}</a></li>{ust && <li><a href={u(ust.yol)}>{ust.ad}</a></li>}<li aria-current="page">{baslik}</li></ol></nav>
+  <h1>{baslik}</h1>
+  {metin && <p class="giris">{metin}</p>}
+  <slot />
+</div></section>

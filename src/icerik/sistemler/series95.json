@@ -1,0 +1,130 @@
+{
+  "anahtar": "series95",
+  "yayinda": true,
+  "grup": "windows",
+  "sira": 20,
+  "adres": {
+    "tr": "95lik-seri",
+    "en": "95-series-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/95lik-sistemler-1.webp",
+      "alt": {
+        "tr": "95’lik Sistemler",
+        "en": "95 Series Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/95lik-sistemler-2.webp",
+      "alt": {
+        "tr": "95’lik Sistemler",
+        "en": "95 Series Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "95’lik Sistemler",
+    "lede": "Normil, geniş açıklıklarda güçlü profil yapısı, katlanır kullanım konforu ve modern cam yüzey etkisi sunan 95’lik katlanır serileri uygular. Bu sistemler; villa, konut, teras, bahçe, kafe, restoran, showroom ve ticari alanlarda iç-dış mekân bütünlüğü sağlayan prestijli çözümler sunar.",
+    "whatIsTitle": "95’lik Katlanır Serileri nedir?",
+    "whatIs": "95’lik katlanır serileri, geniş açıklıklarda panel kanatların katlanarak açılmasını sağlayan güçlü alüminyum sistem çözümleridir. Profil yapısı, panel ölçüsü, ray detayı ve cam kombinasyonu projenin kullanım ihtiyacına göre planlanır.",
+    "features": [
+      {
+        "title": "Geniş Açıklık Çözümü",
+        "text": "Büyük geçişlerde katlanır panel yapısıyla ferah ve kullanışlı alanlar oluşturur."
+      },
+      {
+        "title": "Güçlü Profil Serisi",
+        "text": "80’lik profil yapısı sayesinde geniş panel ve cam uygulamalarında güvenli kullanım hedeflenir."
+      },
+      {
+        "title": "İç-Dış Mekân Bütünlüğü",
+        "text": "Teras, bahçe ve ticari alanlarda açık-kapalı mekân geçişini daha konforlu hale getirir."
+      },
+      {
+        "title": "Prestijli Görünüm",
+        "text": "Geniş cam yüzeyler ve modern alüminyum çizgilerle mimari değeri artırır."
+      }
+    ],
+    "usesTitle": "Geniş açıklıklarda güçlü ve şık katlanır çözüm.",
+    "uses": [
+      "Villa, konut, teras ve bahçe geçişleri",
+      "Kafe, restoran ve otel alanları",
+      "Showroom, mağaza ve ticari mekânlar",
+      "Kış bahçesi ve sosyal tesis uygulamaları",
+      "Geniş açıklık gerektiren modern projeler"
+    ],
+    "approachTitle": "Güçlü sistem, rahat hareket, temiz montaj.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Uygulama alanı, açıklık ölçüleri, kullanım ihtiyacı ve mimari beklenti değerlendirilir."
+      },
+      {
+        "title": "Sistem Seçimi",
+        "text": "Profil, cam, aksesuar, açılım ve bağlantı detayları projeye göre belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Açılım, yüzey, bağlantı, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "95 Series Systems",
+    "lede": "Normil installs 95 series folding systems that bring a strong profile, folding comfort and a modern glass surface to wide openings. They give prestigious solutions that join inside and outside in villas, homes, terraces, gardens, cafés, restaurants, showrooms and commercial spaces.",
+    "whatIsTitle": "What are 95 series folding systems?",
+    "whatIs": "95 series folding systems are strong aluminium systems in which panels fold to open across wide spans. Profile build, panel size, track detail and glass are planned around how the project will be used.",
+    "features": [
+      {
+        "title": "Wide openings",
+        "text": "Folding panels create spacious, practical areas across large openings."
+      },
+      {
+        "title": "Strong profile series",
+        "text": "The strong profile build aims for safe use with large panels and glass."
+      },
+      {
+        "title": "Inside and outside as one",
+        "text": "Makes the move between open and closed space more comfortable on terraces, in gardens and commercial spaces."
+      },
+      {
+        "title": "Prestigious appearance",
+        "text": "Large glass surfaces and modern aluminium lines add architectural value."
+      }
+    ],
+    "usesTitle": "A strong, stylish folding solution for wide openings.",
+    "uses": [
+      "Villa, home, terrace and garden openings",
+      "Cafés, restaurants and hotels",
+      "Showrooms, shops and commercial spaces",
+      "Winter gardens and social facilities",
+      "Modern projects that call for wide openings"
+    ],
+    "approachTitle": "A strong system, smooth movement, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The area, opening sizes, intended use and architectural brief are assessed."
+      },
+      {
+        "title": "System selection",
+        "text": "Profiles, glass, hardware, opening type and fixings are chosen for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Opening, surfaces, fixings, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

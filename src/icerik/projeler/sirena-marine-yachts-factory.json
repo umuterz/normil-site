@@ -1,0 +1,90 @@
+{
+  "anahtar": "sirena-marine-yachts-factory",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "Sirena Marine Yat Fabrikası",
+    "en": "Sirena Marine Yachts Factory"
+  },
+  "adres": {
+    "tr": "sirena-marine-yat-fabrikasi",
+    "en": "sirena-marine-yachts-factory"
+  },
+  "sehir": {
+    "tr": "Bursa",
+    "en": "Bursa"
+  },
+  "ilce": "Orhangazi",
+  "baslangic": 2024,
+  "bitis": 2024,
+  "tur": "industrial",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-1.webp",
+      "alt": {
+        "tr": "Sirena Marine Yat Fabrikası",
+        "en": "Sirena Marine Yachts Factory"
+      },
+      "gorsellestirme": true
+    },
+    {
+      "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-2.webp",
+      "alt": {
+        "tr": "Sirena Marine Yat Fabrikası",
+        "en": "Sirena Marine Yachts Factory"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-3.webp",
+      "alt": {
+        "tr": "Sirena Marine Yat Fabrikası",
+        "en": "Sirena Marine Yachts Factory"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-4.webp",
+      "alt": {
+        "tr": "Sirena Marine Yat Fabrikası",
+        "en": "Sirena Marine Yachts Factory"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-orhangazi-bursa-1.webp",
+      "alt": {
+        "tr": "Sirena Marine Yat Fabrikası, Orhangazi, Bursa",
+        "en": "Sirena Marine Yachts Factory, Orhangazi, Bursa"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-5.webp",
+      "alt": {
+        "tr": "Sirena Marine Yat Fabrikası",
+        "en": "Sirena Marine Yachts Factory"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-6.webp",
+      "alt": {
+        "tr": "Sirena Marine Yat Fabrikası",
+        "en": "Sirena Marine Yachts Factory"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

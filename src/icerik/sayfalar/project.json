@@ -1,0 +1,19 @@
+{
+  "fotograflar": {},
+  "tr": {
+    "metaDescription": "{name}: {location}, {years}. Normil Yapı Sistemleri referans projesi ve fotoğrafları.",
+    "galleryTitle": "Fotoğraflar",
+    "cta": {
+      "title": "Benzer bir cephe mi planlıyorsunuz?",
+      "body": "Çizimlerinizi gönderin; sistemi ve fiyatı birlikte netleştirelim."
+    }
+  },
+  "en": {
+    "metaDescription": "{name}: {location}, {years}. A Normil Yapı Sistemleri reference project, with photos.",
+    "galleryTitle": "Photos",
+    "cta": {
+      "title": "Planning a similar facade?",
+      "body": "Send us your drawings and we will settle the system and the price together."
+    }
+  }
+}

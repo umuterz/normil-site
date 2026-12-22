@@ -1,0 +1,130 @@
+{
+  "anahtar": "sliding",
+  "yayinda": true,
+  "grup": "sliding",
+  "sira": 14,
+  "adres": {
+    "tr": "cek-sur-sistemleri",
+    "en": "sliding-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/cek-sur-sistemleri-1.webp",
+      "alt": {
+        "tr": "Çek-Sür Sistemleri",
+        "en": "Sliding Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/cek-sur-sistemleri-2.webp",
+      "alt": {
+        "tr": "Çek-Sür Sistemleri",
+        "en": "Sliding Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Çek-Sür Sistemleri",
+    "lede": "Normil, yaşam ve ticari alanlarda pratik kullanım, geniş görüş açıklığı ve modern mimari görünüm sunan çek-sür sistemleri uygular. Alüminyum çek-sür kapı ve pencere çözümleri; balkon, teras, bahçe, ofis, mağaza ve konut projelerinde alan tasarrufu sağlayan estetik ve fonksiyonel sistemlerdir.",
+    "whatIsTitle": "Çek-sür sistemi nedir?",
+    "whatIs": "Çek-sür sistemleri, kanatların ray üzerinde yatay hareket ederek açılıp kapanmasını sağlayan pratik alüminyum sürme sistemleridir. Açılır kanatlara göre daha az alan kaplaması sayesinde dar ve geniş açıklıklarda kullanışlı bir çözüm sunar.",
+    "features": [
+      {
+        "title": "Alan Tasarrufu",
+        "text": "Yatay sürme hareketi sayesinde açılır kanatlara göre daha az yer kaplar ve mekân kullanımını kolaylaştırır."
+      },
+      {
+        "title": "Pratik Kullanım",
+        "text": "Ray üzerinde hareket eden kanat yapısıyla günlük kullanımda kolay, sade ve işlevsel bir geçiş sunar."
+      },
+      {
+        "title": "Modern Cam Görünümü",
+        "text": "Geniş cam yüzeylerle iç ve dış mekân arasında ferah, aydınlık ve modern bir mimari etki oluşturur."
+      },
+      {
+        "title": "Proje Bazlı Çözüm",
+        "text": "Kanat sayısı, cam tipi, ray detayı, profil seçimi ve ölçülendirme mekân ihtiyacına göre planlanır."
+      }
+    ],
+    "usesTitle": "Pratik, ferah ve alan kazandıran geçiş çözümleri.",
+    "uses": [
+      "Balkon, teras ve bahçe geçişleri",
+      "Konut, villa ve modern yaşam alanları",
+      "Ofis, mağaza ve showroom uygulamaları",
+      "Kafe, restoran ve ticari kullanım alanları",
+      "Dar alanlarda pratik sürme sistem ihtiyaçları"
+    ],
+    "approachTitle": "Doğru ray detayı, rahat hareket, temiz montaj.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Uygulama alanı, açıklık ölçüsü, zemin durumu ve kullanım ihtiyacı değerlendirilir."
+      },
+      {
+        "title": "Sistem Planlama",
+        "text": "Kanat sayısı, cam tipi, profil yapısı, ray, eşik ve kilit detayları projeye göre hazırlanır."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Kanat hareketi, kilit sistemi, ray hizası, sızdırmazlık ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Sliding Systems",
+    "lede": "Normil installs sliding systems that offer practical use, wide views and a modern look in homes and commercial spaces. Aluminium sliding doors and windows are aesthetic, functional systems that save space on balconies, terraces, gardens, offices, shops and housing projects.",
+    "whatIsTitle": "What is a sliding system?",
+    "whatIs": "Sliding systems are practical aluminium systems in which the sashes open and close by moving horizontally along a track. Because they take up less space than hinged sashes, they suit both narrow and wide openings.",
+    "features": [
+      {
+        "title": "Space saving",
+        "text": "Horizontal sliding takes up less room than hinged sashes and makes the space easier to use."
+      },
+      {
+        "title": "Practical use",
+        "text": "Sashes running on a track give an easy, simple and functional opening for everyday use."
+      },
+      {
+        "title": "Modern glass appearance",
+        "text": "Large glass surfaces create a bright, airy and modern link between inside and outside."
+      },
+      {
+        "title": "Project-based solution",
+        "text": "Number of sashes, glass type, track detail, profiles and sizes are planned around the space."
+      }
+    ],
+    "usesTitle": "Practical, airy openings that save space.",
+    "uses": [
+      "Balcony, terrace and garden openings",
+      "Homes, villas and modern living spaces",
+      "Offices, shops and showrooms",
+      "Cafés, restaurants and commercial spaces",
+      "Practical sliding solutions for narrow spaces"
+    ],
+    "approachTitle": "The right track detail, smooth movement, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The area, opening sizes, floor conditions and intended use are assessed."
+      },
+      {
+        "title": "System planning",
+        "text": "Number of sashes, glass type, profiles, track, threshold and locking details are prepared for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Sash movement, locking, track alignment, sealing and overall workmanship are checked."
+      }
+    ]
+  }
+}

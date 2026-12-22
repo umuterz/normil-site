@@ -1,0 +1,130 @@
+{
+  "anahtar": "thermalWindows",
+  "yayinda": true,
+  "grup": "windows",
+  "sira": 16,
+  "adres": {
+    "tr": "aluminyum-dogramalar-yalitimli-sistemler",
+    "en": "thermally-broken-aluminium-windows"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/aluminyum-dogramalar-yalitimli-sistemler-1.webp",
+      "alt": {
+        "tr": "Alüminyum Doğramalar Yalıtımlı Sistemler",
+        "en": "Thermally Broken Aluminium Windows and Doors"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/aluminyum-dogramalar-yalitimli-sistemler-2.webp",
+      "alt": {
+        "tr": "Alüminyum Doğramalar Yalıtımlı Sistemler",
+        "en": "Thermally Broken Aluminium Windows and Doors"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Alüminyum Doğramalar Yalıtımlı Sistemler",
+    "lede": "Normil, modern yapılarda ısı, ses ve hava yalıtımı performansını güçlendiren yalıtımlı alüminyum doğrama sistemleri uygular. Pencere, kapı ve cephe açıklıklarında kullanılan bu sistemler; dayanıklı profil yapısı, estetik görünüm ve uzun ömürlü kullanım avantajıyla konut, ofis, ticari ve kurumsal projelerde tercih edilir.",
+    "whatIsTitle": "Yalıtımlı alüminyum doğrama nedir?",
+    "whatIs": "Yalıtımlı alüminyum doğrama sistemleri, alüminyum profillerde ısı bariyeri kullanılarak oluşturulan, enerji verimliliği ve iç mekân konforunu destekleyen kapı ve pencere çözümleridir. Isı, ses, hava ve su geçirimsizliği açısından daha güçlü performans hedefleyen projelerde tercih edilir.",
+    "features": [
+      {
+        "title": "Isı Yalıtımı",
+        "text": "Isı bariyerli profil yapısı sayesinde iç mekân konforunu artırmaya ve enerji kayıplarını azaltmaya yardımcı olur."
+      },
+      {
+        "title": "Ses Konforu",
+        "text": "Doğru cam ve profil kombinasyonu ile dış ortam seslerinin azaltılmasına katkı sağlayan çözümler sunar."
+      },
+      {
+        "title": "Dayanıklı Profil Yapısı",
+        "text": "Alüminyum malzemenin güçlü yapısı sayesinde uzun ömürlü, sağlam ve modern doğrama uygulamaları oluşturur."
+      },
+      {
+        "title": "Estetik Görünüm",
+        "text": "Modern profil çizgileri ve geniş cam yüzeylerle yapının mimari karakterine uyumlu kapı-pencere çözümleri sağlar."
+      }
+    ],
+    "usesTitle": "Konfor, dayanım ve modern görünüm bir arada.",
+    "uses": [
+      "Konut, villa ve modern yaşam alanları",
+      "Ofis, otel ve kurumsal yapı projeleri",
+      "Kamu, eğitim ve sosyal tesis uygulamaları",
+      "Mağaza, showroom ve ticari alanlar",
+      "Isı ve ses konforu istenen tüm yapı projeleri"
+    ],
+    "approachTitle": "Doğru profil, doğru cam, temiz montaj.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Kapı-pencere açıklıkları, kullanım ihtiyacı, yalıtım beklentisi ve mimari detaylar değerlendirilir."
+      },
+      {
+        "title": "Sistem Seçimi",
+        "text": "Profil serisi, cam tipi, aksesuar, conta ve açılım sistemi projeye göre belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve yalıtım detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Açılım, kilit, sızdırmazlık, yüzey ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Thermally Broken Aluminium Windows and Doors",
+    "lede": "Normil installs thermally broken aluminium window and door systems that improve thermal, acoustic and air-tightness performance in modern buildings. Used in windows, doors and facade openings, they are chosen for homes, offices, commercial and corporate projects for their durable profiles, appearance and long service life.",
+    "whatIsTitle": "What are thermally broken aluminium windows?",
+    "whatIs": "Thermally broken aluminium windows and doors use a thermal barrier in the aluminium profiles to support energy efficiency and indoor comfort. They are chosen for projects that aim for better thermal, acoustic, air and water tightness.",
+    "features": [
+      {
+        "title": "Thermal insulation",
+        "text": "Thermally broken profiles help raise indoor comfort and reduce energy loss."
+      },
+      {
+        "title": "Acoustic comfort",
+        "text": "The right glass and profile combination helps reduce outside noise."
+      },
+      {
+        "title": "Durable profiles",
+        "text": "The strength of aluminium gives long-lasting, solid and modern windows and doors."
+      },
+      {
+        "title": "Aesthetic appearance",
+        "text": "Modern profile lines and large glass give windows and doors that suit the building."
+      }
+    ],
+    "usesTitle": "Comfort, durability and a modern look together.",
+    "uses": [
+      "Homes, villas and modern living spaces",
+      "Offices, hotels and corporate projects",
+      "Public, educational and social facilities",
+      "Shops, showrooms and commercial spaces",
+      "Any building that needs thermal and acoustic comfort"
+    ],
+    "approachTitle": "The right profile, the right glass, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "Door and window openings, use, insulation expectations and architectural details are assessed."
+      },
+      {
+        "title": "System selection",
+        "text": "Profile series, glass type, hardware, gaskets and opening type are chosen for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the insulation details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Opening, locks, surfaces, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "anahtar": "aldoks",
+  "yayinda": true,
+  "grup": "windows",
+  "sira": 23,
+  "adres": {
+    "tr": "aldoks-sistemleri",
+    "en": "aldoks-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/aldoks-sistemleri-1.webp",
+      "alt": {
+        "tr": "Aldoks Sistemleri",
+        "en": "Aldoks Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/aldoks-sistemleri-2.webp",
+      "alt": {
+        "tr": "Aldoks Sistemleri",
+        "en": "Aldoks Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Aldoks Sistemleri",
+    "lede": "Normil, iç mekân, vitrin, kapı, pencere ve bölme uygulamalarında pratik, ekonomik ve dayanıklı çözümler sunan Aldoks alüminyum sistemleri uygular. Yalıtımsız alüminyum doğrama grubu içinde yer alan Aldoks sistemleri; hafif yapısı, kolay uygulanabilirliği ve sade görünümüyle ticari ve fonksiyonel alanlarda tercih edilir.",
+    "whatIsTitle": "Aldoks sistemi nedir?",
+    "whatIs": "Aldoks sistemleri, yalıtımsız alüminyum profil yapısıyla hazırlanan kapı, pencere, vitrin ve iç mekân bölme uygulamalarında kullanılan pratik doğrama çözümleridir. Isı yalıtımı beklentisinin ön planda olmadığı alanlarda ekonomik, hızlı ve kullanışlı bir sistem alternatifi sunar.",
+    "features": [
+      {
+        "title": "Pratik Uygulama",
+        "text": "Basit ve kullanışlı sistem yapısıyla kapı, pencere, vitrin ve bölme uygulamalarında hızlı çözüm sağlar."
+      },
+      {
+        "title": "Ekonomik Sistem Yapısı",
+        "text": "Yalıtım beklentisinin düşük olduğu alanlarda maliyet avantajı sağlayan alüminyum doğrama alternatifidir."
+      },
+      {
+        "title": "Hafif ve Dayanıklı Profil",
+        "text": "Alüminyum profil yapısı sayesinde hafif, sağlam ve uzun süre kullanılabilir doğrama çözümleri oluşturur."
+      },
+      {
+        "title": "Sade Mimari Görünüm",
+        "text": "Temiz profil çizgileriyle ticari, kurumsal ve iç mekân uygulamalarında düzenli bir görünüm sağlar."
+      }
+    ],
+    "usesTitle": "Ticari ve iç mekânlarda kullanışlı alüminyum çözüm.",
+    "uses": [
+      "Mağaza, showroom ve vitrin sistemleri",
+      "Ofis bölmeleri ve iç mekân doğramaları",
+      "Ticari alan kapı ve pencere uygulamaları",
+      "Depo, atölye ve servis alanları",
+      "Ekonomik alüminyum doğrama ihtiyaçları"
+    ],
+    "approachTitle": "Doğru ölçü, uygun profil, temiz montaj.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Kapı, pencere, vitrin veya bölme alanının ölçüsü ve kullanım ihtiyacı değerlendirilir."
+      },
+      {
+        "title": "Sistem Seçimi",
+        "text": "Profil, cam, aksesuar ve açılım detayları projeye uygun şekilde belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, hızlı ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Açılım, kilit, yüzey, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Aldoks Systems",
+    "lede": "Normil installs Aldoks aluminium systems that offer practical, economical and durable solutions for interiors, shopfronts, doors, windows and partitions. Part of the non-insulated range, Aldoks systems are chosen for commercial and functional spaces for their light build, easy installation and plain look.",
+    "whatIsTitle": "What is the Aldoks system?",
+    "whatIs": "Aldoks systems are practical non-insulated aluminium profiles used for doors, windows, shopfronts and interior partitions. Where thermal insulation is not the priority, they are an economical, fast and convenient option.",
+    "features": [
+      {
+        "title": "Practical installation",
+        "text": "A simple, convenient system that gives fast solutions for doors, windows, shopfronts and partitions."
+      },
+      {
+        "title": "Economical system",
+        "text": "An aluminium option with a cost advantage where insulation expectations are low."
+      },
+      {
+        "title": "Light, durable profiles",
+        "text": "Aluminium profiles give light, solid and long-lasting frames."
+      },
+      {
+        "title": "Plain architectural look",
+        "text": "Clean profile lines give commercial, corporate and interior spaces an orderly appearance."
+      }
+    ],
+    "usesTitle": "A practical aluminium solution for commercial spaces and interiors.",
+    "uses": [
+      "Shops, showrooms and shopfront systems",
+      "Office partitions and interior frames",
+      "Doors and windows for commercial spaces",
+      "Warehouses, workshops and service areas",
+      "Economical aluminium window needs"
+    ],
+    "approachTitle": "The right size, the right profile, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The size of the door, window, shopfront or partition and how it will be used are assessed."
+      },
+      {
+        "title": "System selection",
+        "text": "Profiles, glass, hardware and opening details are chosen to suit the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, quick and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Opening, locks, surfaces, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

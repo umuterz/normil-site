@@ -1,0 +1,130 @@
+{
+  "anahtar": "architecturalDesign",
+  "yayinda": true,
+  "grup": "services",
+  "sira": 27,
+  "adres": {
+    "tr": "mimari-projelendirme",
+    "en": "architectural-design-and-detailing"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/mimari-projelendirme-1.webp",
+      "alt": {
+        "tr": "Mimari Projelendirme",
+        "en": "Architectural Design and Detailing"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/mimari-projelendirme-2.webp",
+      "alt": {
+        "tr": "Mimari Projelendirme",
+        "en": "Architectural Design and Detailing"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Mimari Projelendirme",
+    "lede": "Normil, yapıların cephe ve alüminyum sistem ihtiyaçlarını doğru analiz ederek mimari projelendirme süreçlerine teknik, estetik ve uygulanabilir çözümler sunar. Proje başlangıcından uygulama detaylarına kadar; sistem seçimi, ölçülendirme, detay çözümü ve uygulama planlaması profesyonel bir yaklaşımla ele alınır.",
+    "whatIsTitle": "Mimari projelendirme nedir?",
+    "whatIs": "Mimari projelendirme, yapının ihtiyaçlarına, kullanım amacına, teknik gerekliliklerine ve estetik beklentilerine göre proje detaylarının planlanması sürecidir. Cephe sistemlerinde bu süreç; doğru sistem seçimi, ölçü kontrolü, malzeme uyumu, detay çözümleri ve uygulama adımlarının önceden netleştirilmesini kapsar.",
+    "features": [
+      {
+        "title": "Doğru Sistem Seçimi",
+        "text": "Yapının ihtiyaçlarına göre cephe, kaplama, doğrama ve alüminyum sistem alternatifleri değerlendirilir."
+      },
+      {
+        "title": "Teknik Detaylandırma",
+        "text": "Bağlantı, birleşim, derz, taşıyıcı altyapı ve uygulama detayları proje bazlı olarak planlanır."
+      },
+      {
+        "title": "Mimari Bütünlük",
+        "text": "Cephe sistemi, yapının tasarım diliyle uyumlu olacak şekilde estetik ve fonksiyonel açıdan değerlendirilir."
+      },
+      {
+        "title": "Uygulanabilir Çözüm",
+        "text": "Hazırlanan proje yaklaşımı, saha uygulamasına uygun, kontrollü ve sürdürülebilir şekilde kurgulanır."
+      }
+    ],
+    "usesTitle": "Projeden uygulamaya güçlü teknik hazırlık.",
+    "uses": [
+      "Cephe ve alüminyum sistem ihtiyaç analizi",
+      "Sistem seçimi ve uygulama önerileri",
+      "Detay, ölçü ve birleşim planlaması",
+      "Malzeme, yüzey ve kaplama alternatifleri",
+      "Uygulama sürecine uygun teknik yönlendirme"
+    ],
+    "approachTitle": "Estetik, teknik ve uygulama gerçekliği bir arada.",
+    "steps": [
+      {
+        "title": "İhtiyaç Analizi",
+        "text": "Yapının kullanım amacı, cephe beklentisi, mimari dil ve teknik gereklilikler değerlendirilir."
+      },
+      {
+        "title": "Sistem Belirleme",
+        "text": "Cephe, kaplama, doğrama ve alüminyum sistem alternatifleri proje özelinde analiz edilir."
+      },
+      {
+        "title": "Detay Planlama",
+        "text": "Ölçü, bağlantı, birleşim, taşıyıcı altyapı ve uygulama detayları netleştirilir."
+      },
+      {
+        "title": "Uygulama Hazırlığı",
+        "text": "Saha sürecine uygun teknik hazırlık yapılarak kontrollü uygulama zemini oluşturulur."
+      }
+    ]
+  },
+  "en": {
+    "name": "Architectural Design and Detailing",
+    "lede": "Normil analyses a building’s facade and aluminium system needs and brings technical, aesthetic and buildable solutions to the design process. From the start of the project to the installation details, system selection, sizing, detailing and installation planning are handled professionally.",
+    "whatIsTitle": "What is architectural design and detailing?",
+    "whatIs": "Architectural design and detailing is the planning of project details around a building’s needs, use, technical requirements and aesthetic expectations. For facade systems it covers choosing the right system, checking sizes, matching materials, solving details and settling the installation steps in advance.",
+    "features": [
+      {
+        "title": "The right system choice",
+        "text": "Facade, cladding, window and aluminium system options are weighed for the building’s needs."
+      },
+      {
+        "title": "Technical detailing",
+        "text": "Fixings, connections, joints, substructure and installation details are planned for the project."
+      },
+      {
+        "title": "Architectural coherence",
+        "text": "The facade system is assessed aesthetically and functionally so it matches the building’s design language."
+      },
+      {
+        "title": "Buildable solution",
+        "text": "The design approach is set up to suit the site and to be controlled and sustainable."
+      }
+    ],
+    "usesTitle": "Strong technical preparation from design to installation.",
+    "uses": [
+      "Facade and aluminium system needs analysis",
+      "System selection and installation advice",
+      "Detail, size and connection planning",
+      "Material, surface and cladding options",
+      "Technical guidance that suits the installation process"
+    ],
+    "approachTitle": "Aesthetics, technique and buildability together.",
+    "steps": [
+      {
+        "title": "Needs analysis",
+        "text": "The building’s use, facade expectations, architectural language and technical requirements are assessed."
+      },
+      {
+        "title": "System definition",
+        "text": "Facade, cladding, window and aluminium system options are analysed for the project."
+      },
+      {
+        "title": "Detail planning",
+        "text": "Sizes, fixings, connections, substructure and installation details are settled."
+      },
+      {
+        "title": "Preparing for installation",
+        "text": "Technical preparation for the site lays the ground for a controlled installation."
+      }
+    ]
+  }
+}

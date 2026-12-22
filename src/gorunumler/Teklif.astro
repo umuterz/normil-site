@@ -1,0 +1,37 @@
+---
+import SayfaBasi from '../parcalar/SayfaBasi.astro';
+import { ayarlar, sayfalar, sayfaYolu, tel, u } from '../lib/veri.js'; import { GRUPLAR, M, TURLER } from '../lib/metin.js';
+const { dil } = Astro.props, m = M[dil], f = m.form, s = sayfalar.quote[dil];
+---
+<SayfaBasi dil={dil} baslik={m.teklif} metin={s.lede} />
+<section class="bolum dar-ust"><div class="sar form-duzen">
+  <form id="teklif" data-wa={tel(ayarlar.whatsapp).slice(1)} data-eposta={ayarlar.eposta} data-konu={f.konu} data-giris={f.giris}>
+    <fieldset><legend>{f.proje}</legend>
+      <div class="cift"><label data-ad={f.yer}>{f.yer}<input name="yer" placeholder={f.yerO} autocomplete="address-level2" required /></label><label data-ad={f.bina}>{f.bina}<select name="bina" required><option value="">{f.secin}</option>{Object.values(TURLER).map((t) => <option>{t[dil]}</option>)}</select></label></div>
+      <fieldset class="secim" data-ad={f.asama}><legend>{f.asama}</legend>{f.asamalar.map((x) => <label><input type="radio" name="asama" value={x} required />{x}</label>)}</fieldset>
+      <fieldset class="secim" data-ad={f.sistem}><legend>{f.sistem} <small>({f.coklu})</small></legend>{Object.entries(GRUPLAR).map(([g, a]) => <label><input type="checkbox" name="sistem" value={a[dil]} data-grup={g} />{a[dil]}</label>)}<label><input type="checkbox" name="sistem" value={f.emin} />{f.emin}</label></fieldset>
+      <label data-ad={f.alan}><span>{f.alan} <small>({f.istege})</small></span><input name="alan" inputmode="decimal" aria-describedby="alan-i" /></label><p class="ipucu" id="alan-i">{f.alanI}</p>
+      <label data-ad={f.not}><span>{f.not} <small>({f.istege})</small></span><textarea name="not" rows="4" placeholder={f.notO}></textarea></label>
+    </fieldset>
+    <fieldset><legend>{f.kisi}</legend>
+      <div class="cift"><label data-ad={f.ad}>{f.ad}<input name="ad" autocomplete="name" required /></label><label data-ad={f.firma}><span>{f.firma} <small>({f.istege})</small></span><input name="firma" autocomplete="organization" /></label><label data-ad={m.telefon}>{m.telefon}<input type="tel" name="tel" autocomplete="tel" required /></label><label data-ad={m.eposta}><span>{m.eposta} <small>({f.istege})</small></span><input type="email" name="eposta" autocomplete="email" /></label></div>
+      <fieldset class="secim" data-ad={f.donus}><legend>{f.donus} <small>({f.istege})</small></legend>{[m.telefon, 'WhatsApp', m.eposta].map((x) => <label><input type="radio" name="donus" value={x} />{x}</label>)}</fieldset>
+    </fieldset>
+    <label class="onay"><input type="checkbox" name="onay" required /><span><a href={u(sayfaYolu(dil, 'privacy'))} target="_blank">{f.onay1}</a>{f.onay2}</span></label>
+    <p class="ipucu">{f.cizim}</p>
+    <div class="butonlar"><button class="btn" name="yol" value="wa">{f.wa}</button><button class="btn hayalet" name="yol" value="posta">{f.posta}</button></div>
+  </form>
+  <aside class="kutu"><h2>{s.asideTitle}</h2><ul class="liste">{s.needs.map((x) => <li>{x}</li>)}</ul><p>{s.asideNote}</p><a href={`tel:${tel(ayarlar.telefonlar[0])}`}>{ayarlar.telefonlar[0]}</a></aside>
+</div></section>
+<script>
+  const f = document.querySelector('#teklif'), g = new URLSearchParams(location.search).get('sistem');
+  const s = [...f.querySelectorAll('[data-grup]')].find((x) => x.dataset.grup === g); if (s) s.checked = true;
+  f.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const satir = [...f.querySelectorAll('[data-ad]')].flatMap((k) => { const d = [...k.querySelectorAll('input, select, textarea')].filter((x) => !['radio', 'checkbox'].includes(x.type) || x.checked).map((x) => x.value.trim()).filter(Boolean); return d.length ? [`${k.dataset.ad}: ${d.join(', ')}`] : []; });
+    const metin = [f.dataset.giris, '', ...satir], a = document.createElement('a');
+    if (e.submitter?.value === 'posta') a.href = `mailto:${f.dataset.eposta}?subject=${encodeURIComponent(`${f.dataset.konu} - ${f.elements.yer.value.trim()}`)}&body=${encodeURIComponent(metin.join('\r\n'))}`;
+    else { a.href = `https://wa.me/${f.dataset.wa}?text=${encodeURIComponent(metin.join('\n'))}`; a.target = '_blank'; a.rel = 'noopener'; }
+    document.body.append(a); a.click(); a.remove();
+  });
+</script>

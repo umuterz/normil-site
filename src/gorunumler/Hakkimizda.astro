@@ -1,0 +1,11 @@
+---
+import Foto from '../parcalar/Foto.astro'; import SayfaBasi from '../parcalar/SayfaBasi.astro'; import Cagri from '../parcalar/Cagri.astro';
+import { ayarlar, sayfalar } from '../lib/veri.js'; import { M } from '../lib/metin.js';
+const { dil } = Astro.props, s = sayfalar.about[dil], f = sayfalar.about.fotograflar.story;
+---
+<SayfaBasi dil={dil} baslik={s.title} metin={s.lede} />
+<section class="bolum"><div class="sar iki ust-hiza"><div class="yazi"><h2>{s.storyTitle}</h2>{s.story.map((p) => <p>{p}</p>)}</div><figure class="yapisik"><Foto foto={f} dil={dil} oncelik sizes="(max-width:960px) 100vw, 620px" /><figcaption>{f.alt[dil]}</figcaption></figure></div></section>
+<section class="bolum lacivert"><div class="sar"><div class="baslik"><div><h2>{s.principlesTitle}</h2><p>{s.principlesBody}</p></div></div><ul class="adimlar">{s.principles.map((x) => <li><h3>{x.title}</h3><p>{x.text}</p></li>)}</ul></div></section>
+{ayarlar.fabrika.length > 0 && <section class="bolum"><div class="sar"><h2>{M[dil].fabrika}</h2><ul class="galeri">{ayarlar.fabrika.map((x) => <li><Foto foto={x} dil={dil} sizes="(max-width:640px) 100vw, 400px" /></li>)}</ul></div></section>}
+<section class="bolum beyaz"><div class="sar iki ust-hiza"><div class="yazi"><h2>{s.missionTitle}</h2><p>{s.mission}</p></div><div class="yazi"><h2>{s.visionTitle}</h2><p>{s.vision}</p></div></div></section>
+<Cagri dil={dil} cta={s.cta} />

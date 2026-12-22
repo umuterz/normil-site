@@ -1,0 +1,21 @@
+{
+  "name": "normil-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node test/kontrol.mjs"
+  },
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "dependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@sveltia/cms": "^5.18.0",
+    "astro": "^7.5.3",
+    "sharp": "^0.35.6"
+  }
+}

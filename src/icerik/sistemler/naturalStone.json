@@ -1,0 +1,130 @@
+{
+  "anahtar": "naturalStone",
+  "yayinda": true,
+  "grup": "cladding",
+  "sira": 1,
+  "adres": {
+    "tr": "dogal-tas-kaplama-sistemleri",
+    "en": "natural-stone-cladding"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/dogal-tas-kaplama-sistemleri-1.webp",
+      "alt": {
+        "tr": "Doğal Taş Kaplama Sistemleri",
+        "en": "Natural Stone Cladding Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/dogal-tas-kaplama-sistemleri-2.webp",
+      "alt": {
+        "tr": "Doğal Taş Kaplama Sistemleri",
+        "en": "Natural Stone Cladding Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Doğal Taş Kaplama Sistemleri",
+    "lede": "Normil, yapıların dış cephelerinde doğal, prestijli ve uzun ömürlü bir görünüm sunan doğal taş kaplama sistemleri uygular. Doğal taş cephe kaplama; dayanıklı yüzey yapısı, zamansız mimari etkisi ve güçlü karakteriyle kamu, ticari, konut ve prestij projelerinde tercih edilen nitelikli cephe çözümlerindendir.",
+    "whatIsTitle": "Doğal taş kaplama nedir?",
+    "whatIs": "Doğal taş kaplama sistemleri, yapıların dış cephelerinde estetik, dayanım ve prestijli bir görünüm sağlamak için kullanılan cephe kaplama çözümlerindendir. Mermer, granit, traverten ve benzeri doğal taş yüzeyler; yapıya güçlü, kaliteli ve kalıcı bir mimari karakter kazandırır.",
+    "features": [
+      {
+        "title": "Zamansız Mimari Etki",
+        "text": "Doğal taş yüzeyler, yapıya prestijli, güçlü ve uzun yıllar değerini koruyan bir mimari görünüm kazandırır."
+      },
+      {
+        "title": "Dayanıklı Cephe Yüzeyi",
+        "text": "Dış ortam koşullarına karşı güçlü yüzey performansı hedefleyen sağlam bir cephe kaplama çözümü sunar."
+      },
+      {
+        "title": "Doğal Doku ve Renk",
+        "text": "Her taşın kendine özgü renk ve damar yapısı sayesinde cephede benzersiz ve karakterli bir görünüm oluşur."
+      },
+      {
+        "title": "Proje Bazlı Detay",
+        "text": "Taş ölçüsü, taşıyıcı sistem, bağlantı yöntemi ve derz düzeni yapının ihtiyaçlarına göre planlanır."
+      }
+    ],
+    "usesTitle": "Prestijli yapılarda doğal ve güçlü cephe çözümü.",
+    "uses": [
+      "Kamu, eğitim ve kurumsal yapı cepheleri",
+      "Otel, ofis ve ticari yapı projeleri",
+      "Konut ve karma kullanım projeleri",
+      "Showroom, mağaza ve prestij cepheleri",
+      "Cephe yenileme ve renovasyon çalışmaları"
+    ],
+    "approachTitle": "Doğal görünüm, sağlam altyapı, kaliteli uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Analiz",
+        "text": "Yapının cephe yüzeyi, ölçüleri, kullanım amacı ve mimari beklentileri değerlendirilir."
+      },
+      {
+        "title": "Malzeme ve Detay Seçimi",
+        "text": "Doğal taş türü, plaka ölçüsü, derz düzeni ve taşıyıcı altyapı projeye göre planlanır."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve proje detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Yüzey, bağlantı, derz ve genel uygulama kalitesi kontrol edilerek teslim süreci tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Natural Stone Cladding Systems",
+    "lede": "Normil installs natural stone cladding systems that give building facades a natural, prestigious and long-lasting appearance. With its durable surface, timeless architectural effect and strong character, natural stone cladding is a quality facade solution for public, commercial, residential and prestige projects.",
+    "whatIsTitle": "What is natural stone cladding?",
+    "whatIs": "Natural stone cladding systems are facade cladding solutions used to give building exteriors an aesthetic, durable and prestigious look. Marble, granite, travertine and similar natural stone surfaces give a building a strong, high-quality and lasting architectural character.",
+    "features": [
+      {
+        "title": "Timeless architectural effect",
+        "text": "Natural stone gives a building a prestigious, strong appearance that keeps its value for many years."
+      },
+      {
+        "title": "Durable facade surface",
+        "text": "A solid cladding solution aiming for strong surface performance against outdoor conditions."
+      },
+      {
+        "title": "Natural texture and colour",
+        "text": "The unique colour and veining of each stone gives the facade a distinctive character."
+      },
+      {
+        "title": "Project-based detailing",
+        "text": "Stone size, substructure, fixing method and joint layout are planned for the needs of the building."
+      }
+    ],
+    "usesTitle": "A natural, strong facade for prestigious buildings.",
+    "uses": [
+      "Public, educational and corporate facades",
+      "Hotel, office and commercial projects",
+      "Residential and mixed-use projects",
+      "Showroom, shop and prestige facades",
+      "Facade renewal and renovation"
+    ],
+    "approachTitle": "Natural appearance, solid substructure, quality installation.",
+    "steps": [
+      {
+        "title": "Survey and analysis",
+        "text": "The building’s facade, dimensions, intended use and architectural expectations are assessed."
+      },
+      {
+        "title": "Material and detail selection",
+        "text": "Stone type, panel size, joint layout and substructure are planned for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is carried out in a controlled, clean way that follows the project details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Surface, fixings, joints and overall workmanship are checked before handover."
+      }
+    ]
+  }
+}

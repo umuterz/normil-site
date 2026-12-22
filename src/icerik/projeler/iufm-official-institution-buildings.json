@@ -1,0 +1,82 @@
+{
+  "anahtar": "iufm-official-institution-buildings",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "IUFM Resmî Kurum Binaları",
+    "en": "IUFM Official Institution Buildings"
+  },
+  "adres": {
+    "tr": "iufm-resmi-kurum-binalari",
+    "en": "iufm-official-institution-buildings"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Ataşehir",
+  "baslangic": 2020,
+  "bitis": 2023,
+  "tur": "public",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/iufm-resmi-kurum-binalari-1.webp",
+      "alt": {
+        "tr": "IUFM Resmî Kurum Binaları",
+        "en": "IUFM Official Institution Buildings"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/iufm-resmi-kurum-binalari-2.webp",
+      "alt": {
+        "tr": "IUFM Resmî Kurum Binaları",
+        "en": "IUFM Official Institution Buildings"
+      },
+      "gorsellestirme": true
+    },
+    {
+      "gorsel": "/src/gorseller/iufm-resmi-kurum-binalari-3.webp",
+      "alt": {
+        "tr": "IUFM Resmî Kurum Binaları",
+        "en": "IUFM Official Institution Buildings"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/iufm-resmi-kurum-binalari-4.webp",
+      "alt": {
+        "tr": "IUFM Resmî Kurum Binaları",
+        "en": "IUFM Official Institution Buildings"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/iufm-resmi-kurum-binalari-5.webp",
+      "alt": {
+        "tr": "IUFM Resmî Kurum Binaları",
+        "en": "IUFM Official Institution Buildings"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/iufm-resmi-kurum-binalari-6.webp",
+      "alt": {
+        "tr": "IUFM Resmî Kurum Binaları",
+        "en": "IUFM Official Institution Buildings"
+      },
+      "gorsellestirme": true
+    }
+  ]
+}

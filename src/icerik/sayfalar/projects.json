@@ -1,0 +1,25 @@
+{
+  "fotograflar": {},
+  "tr": {
+    "meta": {
+      "title": "Projeler",
+      "description": "Normil’in İstanbul, Kocaeli, Bursa ve Antalya’da uyguladığı cephe ve alüminyum sistem projeleri."
+    },
+    "lede": "İstanbul, Kocaeli, Bursa ve Antalya’da uyguladığımız cephe ve alüminyum sistem projeleri, en yeniden eskiye. İle göre ayıklayabilirsiniz.",
+    "cta": {
+      "title": "Projenizi konuşalım",
+      "body": "Çizimlerinizi gönderin, inceleyip size dönelim."
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Projects",
+      "description": "Facade and aluminium system projects Normil has carried out in Istanbul, Kocaeli, Bursa and Antalya."
+    },
+    "lede": "Facade and aluminium system projects we have carried out in Istanbul, Kocaeli, Bursa and Antalya, newest first. You can filter them by city.",
+    "cta": {
+      "title": "Let’s talk about your project",
+      "body": "Send us your drawings and we will review them and get back to you."
+    }
+  }
+}

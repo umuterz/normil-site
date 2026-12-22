@@ -1,0 +1,130 @@
+{
+  "anahtar": "series55Thermal",
+  "yayinda": true,
+  "grup": "windows",
+  "sira": 17,
+  "adres": {
+    "tr": "55lik-sistemler",
+    "en": "55-series-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/55lik-sistemler-1.webp",
+      "alt": {
+        "tr": "55’lik Sistemler",
+        "en": "55 Series Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/55lik-sistemler-2.webp",
+      "alt": {
+        "tr": "55’lik Sistemler",
+        "en": "55 Series Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "55’lik Sistemler",
+    "lede": "Normil, kapı ve pencere uygulamalarında pratik, estetik ve ekonomik çözümler sunan 55’lik alüminyum sistemleri uygular. Yalıtımlı doğrama grubu içinde değerlendirilen 55’lik sistemler; konut, ofis, ticari alan ve kurumsal projelerde sade profil yapısı, kullanışlı detayları ve modern görünümüyle tercih edilir.",
+    "whatIsTitle": "55’lik Sistemler nedir?",
+    "whatIs": "55’lik sistemler, kapı ve pencere açıklıklarında kullanılan alüminyum profil yapısına sahip doğrama çözümleridir. Kullanım alanına göre cam, aksesuar, conta ve açılım detaylarıyla birlikte planlanarak yapıya uygun kapı-pencere sistemi oluşturur.",
+    "features": [
+      {
+        "title": "Ekonomik Çözüm",
+        "text": "Kapı ve pencere uygulamalarında pratik, sade ve maliyet avantajı sunan alüminyum sistem çözümü sağlar."
+      },
+      {
+        "title": "Modern Profil Yapısı",
+        "text": "Temiz profil çizgileriyle konut, ofis ve ticari alanlarda modern bir görünüm oluşturur."
+      },
+      {
+        "title": "Kullanışlı Açılım",
+        "text": "Projeye göre farklı açılım seçenekleriyle günlük kullanım kolaylığı sağlayan çözümler sunar."
+      },
+      {
+        "title": "Proje Bazlı Uygulama",
+        "text": "Ölçü, cam tipi, aksesuar ve montaj detayları yapının ihtiyacına göre planlanır."
+      }
+    ],
+    "usesTitle": "Kapı ve pencere ihtiyaçlarında sade ve güçlü çözüm.",
+    "uses": [
+      "Konut, villa ve modern yaşam alanları",
+      "Ofis, mağaza ve ticari yapı uygulamaları",
+      "Kapı, pencere ve vitrin çözümleri",
+      "Kurumsal ve sosyal tesis projeleri",
+      "Ekonomik alüminyum doğrama ihtiyaçları"
+    ],
+    "approachTitle": "Doğru ölçü, uygun profil, temiz uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Uygulama alanı, açıklık ölçüleri, kullanım ihtiyacı ve mimari beklenti değerlendirilir."
+      },
+      {
+        "title": "Sistem Seçimi",
+        "text": "Profil, cam, aksesuar, açılım ve bağlantı detayları projeye göre belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Açılım, yüzey, bağlantı, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "55 Series Systems",
+    "lede": "Normil installs 55 series aluminium systems that offer practical, aesthetic and economical solutions for windows and doors. Part of the thermally broken range, 55 series systems are chosen for homes, offices, commercial and corporate projects for their simple profiles, practical details and modern look.",
+    "whatIsTitle": "What are 55 series systems?",
+    "whatIs": "55 series systems are aluminium window and door systems for door and window openings. They are planned together with the glass, hardware, gaskets and opening details to create a window and door system that suits the building.",
+    "features": [
+      {
+        "title": "Economical solution",
+        "text": "A practical, simple aluminium system with a cost advantage for windows and doors."
+      },
+      {
+        "title": "Modern profiles",
+        "text": "Clean profile lines give homes, offices and commercial spaces a modern look."
+      },
+      {
+        "title": "Practical opening",
+        "text": "Opening options chosen for the project make everyday use easy."
+      },
+      {
+        "title": "Project-based installation",
+        "text": "Sizes, glass type, hardware and installation details are planned around the building."
+      }
+    ],
+    "usesTitle": "A simple, strong solution for windows and doors.",
+    "uses": [
+      "Homes, villas and modern living spaces",
+      "Offices, shops and commercial buildings",
+      "Door, window and shopfront solutions",
+      "Corporate and social facilities",
+      "Economical aluminium window needs"
+    ],
+    "approachTitle": "The right size, the right profile, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The area, opening sizes, intended use and architectural brief are assessed."
+      },
+      {
+        "title": "System selection",
+        "text": "Profiles, glass, hardware, opening type and fixings are chosen for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Opening, surfaces, fixings, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

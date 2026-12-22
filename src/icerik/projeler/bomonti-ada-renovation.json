@@ -1,0 +1,82 @@
+{
+  "anahtar": "bomonti-ada-renovation",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "Bomonti Ada Yenileme",
+    "en": "Bomonti Ada Renovation"
+  },
+  "adres": {
+    "tr": "bomonti-ada-yenileme",
+    "en": "bomonti-ada-renovation"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Şişli",
+  "baslangic": 2015,
+  "bitis": 2016,
+  "tur": "",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/bomonti-ada-yenileme-1.webp",
+      "alt": {
+        "tr": "Bomonti Ada Yenileme",
+        "en": "Bomonti Ada Renovation"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/bomonti-ada-yenileme-2.webp",
+      "alt": {
+        "tr": "Bomonti Ada Yenileme",
+        "en": "Bomonti Ada Renovation"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/bomonti-ada-yenileme-3.webp",
+      "alt": {
+        "tr": "Bomonti Ada Yenileme",
+        "en": "Bomonti Ada Renovation"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/bomonti-ada-yenileme-4.webp",
+      "alt": {
+        "tr": "Bomonti Ada Yenileme",
+        "en": "Bomonti Ada Renovation"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/bomonti-ada-yenileme-5.webp",
+      "alt": {
+        "tr": "Bomonti Ada Yenileme",
+        "en": "Bomonti Ada Renovation"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/bomonti-ada-yenileme-6.webp",
+      "alt": {
+        "tr": "Bomonti Ada Yenileme",
+        "en": "Bomonti Ada Renovation"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

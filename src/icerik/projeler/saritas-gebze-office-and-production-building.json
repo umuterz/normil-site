@@ -1,0 +1,74 @@
+{
+  "anahtar": "saritas-gebze-office-and-production-building",
+  "yayinda": true,
+  "one_cikan": true,
+  "ad": {
+    "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+    "en": "Sarıtaş Office and Production Building, Gebze"
+  },
+  "adres": {
+    "tr": "saritas-ofis-ve-uretim-binasi-gebze",
+    "en": "saritas-office-and-production-building-gebze"
+  },
+  "sehir": {
+    "tr": "Kocaeli",
+    "en": "Kocaeli"
+  },
+  "ilce": "Gebze",
+  "baslangic": 2022,
+  "bitis": 2023,
+  "tur": "industrial",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-1.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+        "en": "Sarıtaş Office and Production Building, Gebze"
+      },
+      "gorsellestirme": true
+    },
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-2.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+        "en": "Sarıtaş Office and Production Building, Gebze"
+      },
+      "gorsellestirme": true
+    },
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-3.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+        "en": "Sarıtaş Office and Production Building, Gebze"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-4.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+        "en": "Sarıtaş Office and Production Building, Gebze"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-5.webp",
+      "alt": {
+        "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+        "en": "Sarıtaş Office and Production Building, Gebze"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+---
+import Iskelet from '../parcalar/Iskelet.astro'; import SayfaBasi from '../parcalar/SayfaBasi.astro'; import { sayfalar, sayfaYolu, u } from '../lib/veri.js'; import { M } from '../lib/metin.js';
+const s = sayfalar.notFound.tr;
+---
+<Iskelet dil="tr" meta={s.meta} yollar={{ tr: '', en: 'en' }} aktif="404" bulunamadi><SayfaBasi dil="tr" baslik={s.meta.title} metin={s.lede}><div class="butonlar"><a class="btn" href={u()}>{M.tr.anaSayfa}</a><a class="btn hayalet" href={u(sayfaYolu('en', 'home'))} lang="en">English home page</a></div></SayfaBasi></Iskelet>

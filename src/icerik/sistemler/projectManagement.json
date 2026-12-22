@@ -1,0 +1,130 @@
+{
+  "anahtar": "projectManagement",
+  "yayinda": true,
+  "grup": "services",
+  "sira": 28,
+  "adres": {
+    "tr": "proje-yonetimi",
+    "en": "project-management"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/proje-yonetimi-1.webp",
+      "alt": {
+        "tr": "Proje Yönetimi",
+        "en": "Project Management"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/proje-yonetimi-2.webp",
+      "alt": {
+        "tr": "Proje Yönetimi",
+        "en": "Project Management"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Proje Yönetimi",
+    "lede": "Normil, cephe ve alüminyum sistem uygulamalarında sürecin başından teslim aşamasına kadar kontrollü, planlı ve profesyonel proje yönetimi yaklaşımı sunar. Doğru planlama, teknik koordinasyon, saha takibi ve kalite kontrol adımlarıyla projelerin daha düzenli, verimli ve güvenilir şekilde ilerlemesi hedeflenir.",
+    "whatIsTitle": "Proje yönetimi nedir?",
+    "whatIs": "Proje yönetimi, bir yapının cephe ve alüminyum sistem uygulamalarında keşif, planlama, malzeme, üretim, saha uygulaması ve teslim süreçlerinin kontrollü şekilde yönetilmesidir. Bu süreç; zaman, kalite, maliyet ve uygulama detaylarının birlikte takip edilmesini sağlar.",
+    "features": [
+      {
+        "title": "Planlı Süreç Yönetimi",
+        "text": "Keşif, ölçülendirme, malzeme hazırlığı, uygulama ve teslim adımları proje planına göre takip edilir."
+      },
+      {
+        "title": "Teknik Koordinasyon",
+        "text": "Cephe sistemi, kaplama detayları, alüminyum doğrama ve saha ihtiyaçları birlikte değerlendirilir."
+      },
+      {
+        "title": "Saha Takibi",
+        "text": "Uygulama süreci, saha koşulları ve iş ilerleyişi kontrollü şekilde takip edilerek düzenli ilerleme hedeflenir."
+      },
+      {
+        "title": "Kalite Kontrol",
+        "text": "Yüzey, bağlantı, birleşim, montaj ve genel işçilik detayları teslim öncesi kontrol edilir."
+      }
+    ],
+    "usesTitle": "Cephe uygulamalarında kontrollü ve düzenli ilerleme.",
+    "uses": [
+      "Keşif, ölçülendirme ve ihtiyaç analizi",
+      "Malzeme, sistem ve uygulama planlaması",
+      "Saha koordinasyonu ve iş akışı takibi",
+      "Uygulama detaylarının kontrol edilmesi",
+      "Teslim öncesi kalite ve işçilik kontrolleri"
+    ],
+    "approachTitle": "Doğru planlama, güçlü koordinasyon, temiz teslim.",
+    "steps": [
+      {
+        "title": "Ön Hazırlık",
+        "text": "Projenin kapsamı, sistem ihtiyaçları, ölçüler ve teknik gereklilikler değerlendirilir."
+      },
+      {
+        "title": "Planlama",
+        "text": "Malzeme, uygulama sırası, saha takvimi ve koordinasyon süreci netleştirilir."
+      },
+      {
+        "title": "Saha Yönetimi",
+        "text": "Uygulama süreci, iş akışı ve saha ihtiyaçları düzenli olarak takip edilir."
+      },
+      {
+        "title": "Teslim Kontrolü",
+        "text": "Uygulama kalitesi, birleşimler, yüzeyler ve genel işçilik teslim öncesi kontrol edilir."
+      }
+    ]
+  },
+  "en": {
+    "name": "Project Management",
+    "lede": "Normil offers controlled, planned and professional project management for facade and aluminium system work, from the start of the job to handover. Planning, technical coordination, site supervision and quality control aim to keep projects orderly, efficient and reliable.",
+    "whatIsTitle": "What is project management?",
+    "whatIs": "Project management is the controlled running of survey, planning, materials, production, installation and handover for a building’s facade and aluminium systems. It keeps time, quality, cost and installation details under watch together.",
+    "features": [
+      {
+        "title": "Planned process",
+        "text": "Survey, measuring, material preparation, installation and handover are tracked against the project plan."
+      },
+      {
+        "title": "Technical coordination",
+        "text": "Facade systems, cladding details, aluminium windows and site needs are weighed together."
+      },
+      {
+        "title": "Site supervision",
+        "text": "Installation, site conditions and progress are followed closely to keep the work moving steadily."
+      },
+      {
+        "title": "Quality control",
+        "text": "Surfaces, fixings, connections, installation and workmanship are checked before handover."
+      }
+    ],
+    "usesTitle": "Controlled, orderly progress on facade work.",
+    "uses": [
+      "Survey, measuring and needs analysis",
+      "Material, system and installation planning",
+      "Site coordination and workflow tracking",
+      "Checking installation details",
+      "Quality and workmanship checks before handover"
+    ],
+    "approachTitle": "Good planning, strong coordination, a clean handover.",
+    "steps": [
+      {
+        "title": "Preparation",
+        "text": "The project scope, system needs, sizes and technical requirements are assessed."
+      },
+      {
+        "title": "Planning",
+        "text": "Materials, installation order, site schedule and coordination are settled."
+      },
+      {
+        "title": "Site management",
+        "text": "Installation, workflow and site needs are followed regularly."
+      },
+      {
+        "title": "Handover check",
+        "text": "Installation quality, connections, surfaces and workmanship are checked before handover."
+      }
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "anahtar": "series75",
+  "yayinda": true,
+  "grup": "windows",
+  "sira": 19,
+  "adres": {
+    "tr": "75lik-seri",
+    "en": "75-series-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/75lik-sistemler-1.webp",
+      "alt": {
+        "tr": "75’lik Sistemler",
+        "en": "75 Series Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/75lik-sistemler-2.webp",
+      "alt": {
+        "tr": "75’lik Sistemler",
+        "en": "75 Series Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "75’lik Sistemler",
+    "lede": "Normil, kapı ve pencere uygulamalarında güçlü profil derinliği, gelişmiş performans beklentisi ve modern görünüm sunan 75’lik alüminyum sistemleri uygular. 75’lik sistemler; konfor, dayanıklılık ve estetik görünümün ön planda olduğu konut, ofis, otel ve kurumsal projelerde tercih edilir.",
+    "whatIsTitle": "75’lik Sistemler nedir?",
+    "whatIs": "75’lik sistemler, daha güçlü profil yapısı ve geniş cam uygulamalarına uygun detaylarıyla öne çıkan alüminyum doğrama çözümleridir. Yapının ihtiyaçlarına göre ısı, ses, hava-su geçirimsizliği ve kullanım konforu açısından değerlendirilir.",
+    "features": [
+      {
+        "title": "Yüksek Performans",
+        "text": "Profil yapısı ve doğru cam kombinasyonu ile daha güçlü kapı-pencere performansı hedeflenir."
+      },
+      {
+        "title": "Geniş Cam Kullanımı",
+        "text": "Modern yapılarda geniş cam yüzeylerle ferah ve prestijli mekânlar oluşturur."
+      },
+      {
+        "title": "Konfor Odaklı Çözüm",
+        "text": "Isı, ses ve kullanım konforu beklentisi olan projelerde güçlü sistem alternatifi sunar."
+      },
+      {
+        "title": "Uzun Ömürlü Uygulama",
+        "text": "Kaliteli montaj ve doğru detaylarla dayanıklı doğrama çözümleri oluşturulur."
+      }
+    ],
+    "usesTitle": "Konfor beklentisi yüksek projelerde güçlü doğrama sistemi.",
+    "uses": [
+      "Villa, konut ve prestijli yaşam alanları",
+      "Otel, ofis ve kurumsal yapı projeleri",
+      "Geniş cam açıklıklı kapı-pencere uygulamaları",
+      "Ticari alan ve showroom çözümleri",
+      "Performans beklentisi yüksek projeler"
+    ],
+    "approachTitle": "Güçlü profil, doğru cam, yüksek uygulama kalitesi.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Uygulama alanı, açıklık ölçüleri, kullanım ihtiyacı ve mimari beklenti değerlendirilir."
+      },
+      {
+        "title": "Sistem Seçimi",
+        "text": "Profil, cam, aksesuar, açılım ve bağlantı detayları projeye göre belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Açılım, yüzey, bağlantı, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "75 Series Systems",
+    "lede": "Normil installs 75 series aluminium systems that offer a deep profile, higher performance and a modern look for windows and doors. 75 series systems are chosen for homes, offices, hotels and corporate projects where comfort, durability and appearance come first.",
+    "whatIsTitle": "What are 75 series systems?",
+    "whatIs": "75 series systems are aluminium window systems with a stronger profile and details suited to large glazing. They are assessed for each building’s needs in terms of thermal and acoustic performance, air and water tightness and ease of use.",
+    "features": [
+      {
+        "title": "High performance",
+        "text": "The profile build and the right glass combination aim for stronger window and door performance."
+      },
+      {
+        "title": "Large glazing",
+        "text": "Wide glass surfaces create spacious, prestigious rooms in modern buildings."
+      },
+      {
+        "title": "Comfort-led solution",
+        "text": "A strong option for projects that expect thermal, acoustic and everyday comfort."
+      },
+      {
+        "title": "Long-lasting installation",
+        "text": "Quality installation and the right details give durable windows and doors."
+      }
+    ],
+    "usesTitle": "A strong window system for projects with high comfort expectations.",
+    "uses": [
+      "Villas, homes and prestigious living spaces",
+      "Hotels, offices and corporate projects",
+      "Doors and windows with large glazed openings",
+      "Commercial spaces and showrooms",
+      "Projects with high performance expectations"
+    ],
+    "approachTitle": "A strong profile, the right glass, high-quality installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The area, opening sizes, intended use and architectural brief are assessed."
+      },
+      {
+        "title": "System selection",
+        "text": "Profiles, glass, hardware, opening type and fixings are chosen for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Opening, surfaces, fixings, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

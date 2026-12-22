@@ -1,0 +1,27 @@
+{
+  "fotograflar": {},
+  "tr": {
+    "meta": {
+      "title": "Ürün Sistemleri",
+      "description": "Cephe kaplama, cephe sistemleri, sürme ve katlanır seriler, kapı ve pencere sistemleri, ofis bölme ve mimari hizmetler."
+    },
+    "title": "Ürün sistemleri",
+    "lede": "Cephe kaplamadan kapı ve pencereye, sürme sistemlerden ofis bölmeye: her binanın ihtiyacına göre doğru sistemi birlikte seçiyoruz.",
+    "cta": {
+      "title": "Hangi sistem uygun, emin değil misiniz?",
+      "body": "Çizimlerinizi gönderin; sistemi binaya göre birlikte seçelim."
+    }
+  },
+  "en": {
+    "meta": {
+      "title": "Product Systems",
+      "description": "Facade cladding, facade systems, sliding and folding series, door and window systems, office partitions and architectural services."
+    },
+    "title": "Product systems",
+    "lede": "From facade cladding to doors and windows, from sliding systems to office partitions: we choose the right system for each building together.",
+    "cta": {
+      "title": "Not sure which system fits?",
+      "body": "Send us your drawings and we will choose the system for the building together."
+    }
+  }
+}

@@ -1,0 +1,8 @@
+---
+import { Image } from 'astro:assets';
+import { gorsel } from '../lib/veri.js';
+const { foto, dil, sizes = '100vw', oncelik = false, alt = foto.alt?.[dil] ?? '', class: sinif } = Astro.props;
+const src = gorsel(foto.gorsel);
+const widths = [...new Set([480, 800, 1200, 1600].filter((w) => w < src.width).concat(Math.min(src.width, 1920)))];
+---
+<Image src={src} alt={alt} widths={widths} sizes={sizes} loading={oncelik ? 'eager' : 'lazy'} fetchpriority={oncelik ? 'high' : undefined} class={sinif} />

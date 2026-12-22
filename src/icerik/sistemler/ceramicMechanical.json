@@ -1,0 +1,130 @@
+{
+  "anahtar": "ceramicMechanical",
+  "yayinda": true,
+  "grup": "cladding",
+  "sira": 7,
+  "adres": {
+    "tr": "seramik-mekanik-cephe-sistemleri",
+    "en": "mechanically-fixed-ceramic-facade"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/seramik-mekanik-cephe-sistemleri-1.webp",
+      "alt": {
+        "tr": "Seramik Mekanik Cephe Sistemleri",
+        "en": "Mechanically Fixed Ceramic Facade Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/seramik-mekanik-cephe-sistemleri-2.webp",
+      "alt": {
+        "tr": "Seramik Mekanik Cephe Sistemleri",
+        "en": "Mechanically Fixed Ceramic Facade Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Seramik Mekanik Cephe Sistemleri",
+    "lede": "Normil, modern yapıların dış cephelerinde dayanıklı, güvenli ve uzun ömürlü çözümler sunan seramik mekanik cephe sistemleri uygular. Mekanik taşıyıcı altyapı ile seramik levha yüzeylerin birlikte kullanıldığı bu sistem; estetik görünüm, teknik güvenlik ve proje bazlı detaylandırma açısından güçlü bir cephe çözümüdür.",
+    "whatIsTitle": "Seramik mekanik cephe nedir?",
+    "whatIs": "Seramik mekanik cephe sistemleri, seramik levhaların özel taşıyıcı profiller ve bağlantı elemanları ile yapı dış cephesine mekanik olarak sabitlenmesiyle oluşturulan modern dış cephe çözümleridir. Bu sistem, seramik yüzeyin estetik gücünü mekanik bağlantı güvenliğiyle bir araya getirir.",
+    "features": [
+      {
+        "title": "Mekanik Bağlantı Güvenliği",
+        "text": "Seramik levhalar, taşıyıcı sistem ve bağlantı elemanlarıyla kontrollü şekilde cepheye sabitlenir."
+      },
+      {
+        "title": "Dayanıklı Cephe Yüzeyi",
+        "text": "Dış ortam koşullarına karşı güçlü yüzey performansı hedefleyen uzun ömürlü bir cephe çözümü sunar."
+      },
+      {
+        "title": "Estetik Seramik Görünüm",
+        "text": "Farklı renk, doku ve ölçü seçenekleriyle yapının mimari karakterine uygun prestijli bir görünüm sağlar."
+      },
+      {
+        "title": "Havalandırmalı Sistem Yapısı",
+        "text": "Taşıyıcı altyapı ve cephe boşluğu sayesinde dış cephede teknik açıdan kontrollü bir sistem yaklaşımı oluşturur."
+      }
+    ],
+    "usesTitle": "Prestijli yapılarda güvenli ve estetik cephe sistemi.",
+    "uses": [
+      "Ofis, iş merkezi ve kurumsal yapı cepheleri",
+      "Kamu, eğitim ve sosyal tesis projeleri",
+      "Konut, otel ve karma kullanım projeleri",
+      "Showroom, mağaza ve ticari cephe uygulamaları",
+      "Cephe yenileme ve renovasyon çalışmaları"
+    ],
+    "approachTitle": "Doğru taşıyıcı sistem, güvenli bağlantı, temiz uygulama.",
+    "steps": [
+      {
+        "title": "Keşif ve Analiz",
+        "text": "Yapının cephe yüzeyi, ölçüleri, taşıyıcı altyapı ihtiyacı ve mimari beklentileri değerlendirilir."
+      },
+      {
+        "title": "Sistem Detaylandırma",
+        "text": "Seramik ölçüsü, ankraj, taşıyıcı profil, bağlantı ve derz detayları projeye göre hazırlanır."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, güvenli ve proje detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Yüzey, derz, bağlantı, taşıyıcı sistem ve genel uygulama kalitesi kontrol edilerek teslim tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "Mechanically Fixed Ceramic Facade Systems",
+    "lede": "Normil installs mechanically fixed ceramic facade systems that give modern buildings durable, safe and long-lasting facades. Combining a mechanical substructure with ceramic panels, the system is a strong facade solution in terms of appearance, technical safety and project-specific detailing.",
+    "whatIsTitle": "What is a mechanically fixed ceramic facade?",
+    "whatIs": "Mechanically fixed ceramic facade systems are modern exterior solutions in which ceramic panels are fixed to the building with special carrier profiles and fixing elements. The system combines the aesthetic strength of ceramic with the security of a mechanical fixing.",
+    "features": [
+      {
+        "title": "Secure mechanical fixing",
+        "text": "Ceramic panels are fixed to the facade in a controlled way with carrier profiles and fixings."
+      },
+      {
+        "title": "Durable facade surface",
+        "text": "A long-lasting facade aiming for strong surface performance against outdoor conditions."
+      },
+      {
+        "title": "Aesthetic ceramic finish",
+        "text": "Colour, texture and size options give a prestigious look that suits the building."
+      },
+      {
+        "title": "Ventilated system",
+        "text": "The substructure and cavity create a technically controlled facade build-up."
+      }
+    ],
+    "usesTitle": "A safe, aesthetic facade system for prestigious buildings.",
+    "uses": [
+      "Office, business centre and corporate facades",
+      "Public, educational and social facilities",
+      "Residential, hotel and mixed-use projects",
+      "Showroom, shop and commercial facades",
+      "Facade renewal and renovation"
+    ],
+    "approachTitle": "The right substructure, secure fixing, clean installation.",
+    "steps": [
+      {
+        "title": "Survey and analysis",
+        "text": "The facade, its dimensions, substructure needs and architectural expectations are assessed."
+      },
+      {
+        "title": "System detailing",
+        "text": "Panel size, anchors, carrier profiles, fixings and joints are prepared for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, safe and true to the project details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Surface, joints, fixings, substructure and overall workmanship are checked before handover."
+      }
+    ]
+  }
+}

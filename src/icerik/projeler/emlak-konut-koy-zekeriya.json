@@ -1,0 +1,90 @@
+{
+  "anahtar": "emlak-konut-koy-zekeriya",
+  "yayinda": true,
+  "one_cikan": false,
+  "ad": {
+    "tr": "Emlak Konut Köy Zekeriya",
+    "en": "Emlak Konut Köy Zekeriya"
+  },
+  "adres": {
+    "tr": "emlak-konut-koy-zekeriya",
+    "en": "emlak-konut-koy-zekeriya"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Zekeriyaköy",
+  "baslangic": 2021,
+  "bitis": 2022,
+  "tur": "residential",
+  "isveren": "",
+  "alan_m2": null,
+  "sistemler": [],
+  "aciklama": {
+    "tr": "",
+    "en": ""
+  },
+  "kapsam": {
+    "tr": [],
+    "en": []
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/emlak-konut-koy-zekeriya-1.webp",
+      "alt": {
+        "tr": "Emlak Konut Köy Zekeriya",
+        "en": "Emlak Konut Köy Zekeriya"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/emlak-konut-koy-zekeriya-2.webp",
+      "alt": {
+        "tr": "Emlak Konut Köy Zekeriya",
+        "en": "Emlak Konut Köy Zekeriya"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/emlak-konut-koy-zekeriya-3.webp",
+      "alt": {
+        "tr": "Emlak Konut Köy Zekeriya",
+        "en": "Emlak Konut Köy Zekeriya"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/emlak-konut-koy-zekeriya-4.webp",
+      "alt": {
+        "tr": "Emlak Konut Köy Zekeriya",
+        "en": "Emlak Konut Köy Zekeriya"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/emlak-konut-koy-zekeriya-5.webp",
+      "alt": {
+        "tr": "Emlak Konut Köy Zekeriya",
+        "en": "Emlak Konut Köy Zekeriya"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/emlak-konut-koy-zekeriya-6.webp",
+      "alt": {
+        "tr": "Emlak Konut Köy Zekeriya",
+        "en": "Emlak Konut Köy Zekeriya"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/emlak-konut-koy-zekeriya-7.webp",
+      "alt": {
+        "tr": "Emlak Konut Köy Zekeriya",
+        "en": "Emlak Konut Köy Zekeriya"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

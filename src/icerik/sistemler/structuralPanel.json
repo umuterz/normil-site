@@ -1,0 +1,130 @@
+{
+  "anahtar": "structuralPanel",
+  "yayinda": true,
+  "grup": "cladding",
+  "sira": 5,
+  "adres": {
+    "tr": "strukturel-panel-cephe",
+    "en": "structural-panel-facade"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/strukturel-panel-cephe-1.webp",
+      "alt": {
+        "tr": "Strüktürel Panel Cephe",
+        "en": "Structural Panel Facade"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/strukturel-panel-cephe-2.webp",
+      "alt": {
+        "tr": "Strüktürel Panel Cephe",
+        "en": "Structural Panel Facade"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "Strüktürel Panel Cephe",
+    "lede": "Normil, modern yapı projelerinde hızlı uygulanabilir, estetik ve teknik açıdan güçlü strüktürel strüktürel panel cephe sistemleri sunar. Strüktürel Panel Cephe çözümleri; yapı dış kabuğunda düzenli yüzey etkisi, kontrollü montaj süreci ve uzun ömürlü kullanım hedefiyle proje ihtiyaçlarına göre detaylandırılır.",
+    "whatIsTitle": "Strüktürel panel cephe sistemi nedir?",
+    "whatIs": "Strüktürel panel cephe sistemleri, yapıların dış cephelerinde önceden planlanan panel yüzeylerin belirli ölçü ve detaylara göre uygulanmasıyla oluşturulan modern cephe çözümleridir. Bu sistemler, cephede düzenli bir yüzey dili oluştururken uygulama sürecinde hız, kontrol ve teknik uyum avantajı sağlar.",
+    "features": [
+      {
+        "title": "Hızlı Uygulama",
+        "text": "Panel bazlı sistem yapısı sayesinde dış cephe uygulamalarında daha kontrollü ve planlı bir montaj süreci sağlar."
+      },
+      {
+        "title": "Düzenli Cephe Görünümü",
+        "text": "Modüler yüzey etkisiyle yapının dış cephesinde temiz, güçlü ve mimari açıdan bütüncül bir görünüm oluşturur."
+      },
+      {
+        "title": "Teknik Uyum",
+        "text": "Taşıyıcı sistem, panel ölçüsü, bağlantı detayı ve cephe yüzeyi proje ihtiyaçlarına göre birlikte planlanır."
+      },
+      {
+        "title": "Uzun Ömürlü Çözüm",
+        "text": "Doğru malzeme seçimi ve profesyonel uygulama ile dış cephede dayanıklı ve sürdürülebilir sonuç hedeflenir."
+      }
+    ],
+    "usesTitle": "Geniş yüzeylerde temiz ve güçlü cephe çözümü.",
+    "uses": [
+      "Ofis ve ticari yapı cepheleri",
+      "Kamu, eğitim ve kurumsal yapı projeleri",
+      "Sanayi tesisleri ve yönetim binaları",
+      "Showroom, mağaza ve hizmet yapıları",
+      "Konut ve karma kullanım projeleri"
+    ],
+    "approachTitle": "Planlı sistem, kontrollü detay, profesyonel uygulama.",
+    "steps": [
+      {
+        "title": "Proje Analizi",
+        "text": "Yapının cephe ölçüleri, kullanım amacı ve mimari beklentileri değerlendirilir."
+      },
+      {
+        "title": "Panel Planlama",
+        "text": "Panel ölçüleri, derz düzeni, bağlantı ve taşıyıcı sistem detayları hazırlanır."
+      },
+      {
+        "title": "Montaj Süreci",
+        "text": "Saha uygulaması kontrollü, düzenli ve proje detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Son Kontrol",
+        "text": "Yüzey düzgünlüğü, bağlantı detayları ve genel uygulama kalitesi kontrol edilir."
+      }
+    ]
+  },
+  "en": {
+    "name": "Structural Panel Facade",
+    "lede": "Normil offers structural panel facade systems that are quick to install and strong both aesthetically and technically. They are detailed for each project to give the building envelope an orderly surface, a controlled installation process and a long service life.",
+    "whatIsTitle": "What is a structural panel facade?",
+    "whatIs": "Structural panel facade systems are modern facade solutions made by installing pre-planned panels on the building exterior to set dimensions and details. They give the facade an orderly surface language while offering speed, control and technical consistency on site.",
+    "features": [
+      {
+        "title": "Fast installation",
+        "text": "The panel-based system makes installation on the facade more controlled and better planned."
+      },
+      {
+        "title": "Orderly facade appearance",
+        "text": "The modular surface gives the exterior a clean, strong and coherent look."
+      },
+      {
+        "title": "Technical consistency",
+        "text": "Substructure, panel size, fixings and surface are planned together for the project."
+      },
+      {
+        "title": "Long-lasting solution",
+        "text": "The right materials and professional installation aim for a durable, sustainable result."
+      }
+    ],
+    "usesTitle": "A clean, strong facade for large surfaces.",
+    "uses": [
+      "Office and commercial building facades",
+      "Public, educational and corporate projects",
+      "Industrial plants and administrative buildings",
+      "Showroom, shop and service buildings",
+      "Residential and mixed-use projects"
+    ],
+    "approachTitle": "A planned system, controlled detailing, professional installation.",
+    "steps": [
+      {
+        "title": "Project analysis",
+        "text": "The facade dimensions, intended use and architectural expectations are assessed."
+      },
+      {
+        "title": "Panel planning",
+        "text": "Panel sizes, joint layout, fixings and substructure details are prepared."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, orderly and true to the project details."
+      },
+      {
+        "title": "Final inspection",
+        "text": "Surface flatness, fixings and overall installation quality are checked."
+      }
+    ]
+  }
+}

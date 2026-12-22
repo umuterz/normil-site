@@ -1,0 +1,130 @@
+{
+  "anahtar": "series65",
+  "yayinda": true,
+  "grup": "windows",
+  "sira": 18,
+  "adres": {
+    "tr": "65lik-seri",
+    "en": "65-series-systems"
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/65lik-sistemler-1.webp",
+      "alt": {
+        "tr": "65’lik Sistemler",
+        "en": "65 Series Systems"
+      }
+    },
+    {
+      "gorsel": "/src/gorseller/65lik-sistemler-2.webp",
+      "alt": {
+        "tr": "65’lik Sistemler",
+        "en": "65 Series Systems"
+      }
+    }
+  ],
+  "katalog": "",
+  "teknik": [],
+  "tr": {
+    "name": "65’lik Sistemler",
+    "lede": "Normil, kapı ve pencere uygulamalarında daha güçlü profil yapısı, konforlu kullanım ve modern görünüm sağlayan 65’lik alüminyum sistemleri uygular. 65’lik sistemler; konut, ofis, ticari alan ve kurumsal yapılarda dayanım, estetik ve uygulama kolaylığını bir araya getiren etkili doğrama çözümlerindendir.",
+    "whatIsTitle": "65’lik Sistemler nedir?",
+    "whatIs": "65’lik sistemler, alüminyum kapı ve pencere uygulamalarında kullanılan, profil derinliği ve sistem yapısıyla daha dengeli performans sunan doğrama çözümleridir. Kullanım alanına göre cam, aksesuar, conta, açılım ve montaj detayları birlikte değerlendirilir.",
+    "features": [
+      {
+        "title": "Güçlü Profil Yapısı",
+        "text": "Kapı ve pencere açıklıklarında sağlam, dengeli ve uzun ömürlü bir alüminyum sistem çözümü sunar."
+      },
+      {
+        "title": "Konforlu Kullanım",
+        "text": "Doğru aksesuar ve açılım detaylarıyla günlük kullanımda rahat ve güvenilir performans hedeflenir."
+      },
+      {
+        "title": "Estetik Görünüm",
+        "text": "Modern profil çizgileriyle yapının mimari diline uyumlu kapı-pencere çözümleri oluşturur."
+      },
+      {
+        "title": "Proje Bazlı Detay",
+        "text": "Profil, cam, aksesuar, ölçü ve montaj detayları projeye özel olarak planlanır."
+      }
+    ],
+    "usesTitle": "Konut ve ticari yapılarda dengeli sistem çözümü.",
+    "uses": [
+      "Konut, villa ve modern yaşam alanları",
+      "Ofis, otel ve kurumsal yapı projeleri",
+      "Mağaza, showroom ve ticari alanlar",
+      "Kapı, pencere ve vitrin sistemleri",
+      "Dayanıklı alüminyum doğrama ihtiyaçları"
+    ],
+    "approachTitle": "Dengeli sistem, doğru detay, profesyonel montaj.",
+    "steps": [
+      {
+        "title": "Keşif ve Ölçü",
+        "text": "Uygulama alanı, açıklık ölçüleri, kullanım ihtiyacı ve mimari beklenti değerlendirilir."
+      },
+      {
+        "title": "Sistem Seçimi",
+        "text": "Profil, cam, aksesuar, açılım ve bağlantı detayları projeye göre belirlenir."
+      },
+      {
+        "title": "Montaj Uygulaması",
+        "text": "Saha uygulaması kontrollü, temiz ve sistem detaylarına uygun şekilde yürütülür."
+      },
+      {
+        "title": "Kontrol ve Teslim",
+        "text": "Açılım, yüzey, bağlantı, hizalama ve genel işçilik kontrolleri tamamlanır."
+      }
+    ]
+  },
+  "en": {
+    "name": "65 Series Systems",
+    "lede": "Normil installs 65 series aluminium systems that give windows and doors a stronger profile, comfortable use and a modern look. 65 series systems are effective window solutions that bring durability, aesthetics and ease of installation to homes, offices, commercial and corporate buildings.",
+    "whatIsTitle": "What are 65 series systems?",
+    "whatIs": "65 series systems are aluminium window and door systems whose profile depth and build give more balanced performance. Glass, hardware, gaskets, opening type and installation details are assessed together for each use.",
+    "features": [
+      {
+        "title": "Strong profiles",
+        "text": "A solid, balanced and long-lasting aluminium system for door and window openings."
+      },
+      {
+        "title": "Comfortable use",
+        "text": "The right hardware and opening details aim for easy, reliable everyday use."
+      },
+      {
+        "title": "Aesthetic appearance",
+        "text": "Modern profile lines give windows and doors that suit the building’s architecture."
+      },
+      {
+        "title": "Project-based detailing",
+        "text": "Profiles, glass, hardware, sizes and installation details are planned for the project."
+      }
+    ],
+    "usesTitle": "A balanced system for homes and commercial buildings.",
+    "uses": [
+      "Homes, villas and modern living spaces",
+      "Offices, hotels and corporate projects",
+      "Shops, showrooms and commercial spaces",
+      "Door, window and shopfront systems",
+      "Durable aluminium window needs"
+    ],
+    "approachTitle": "A balanced system, the right detail, professional installation.",
+    "steps": [
+      {
+        "title": "Survey and measurement",
+        "text": "The area, opening sizes, intended use and architectural brief are assessed."
+      },
+      {
+        "title": "System selection",
+        "text": "Profiles, glass, hardware, opening type and fixings are chosen for the project."
+      },
+      {
+        "title": "Installation",
+        "text": "Work on site is controlled, clean and true to the system details."
+      },
+      {
+        "title": "Inspection and handover",
+        "text": "Opening, surfaces, fixings, alignment and overall workmanship are checked."
+      }
+    ]
+  }
+}

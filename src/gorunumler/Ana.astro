@@ -119,10 +119,17 @@ const SUTUN = [0, 31, 54, 77, 100], SATIR = [0, 30, 78, 100];
     })));
   });
   // Süreç: çizim okunan adıma göre ilerler
-  const cizim = document.querySelector('.surec-cizim'), adimlar = [...document.querySelectorAll('.surec li')];
-  const adim = (n) => { if (cizim.dataset.adim === String(n) && adimlar[n - 1].classList.contains('secili')) return; cizim.dataset.adim = n; adimlar.forEach((x) => x.classList.toggle('secili', x.dataset.adim === String(n))); };
-  const dar = matchMedia('(max-width:960px)'); let bekle = 0;
-  const olc = () => { bekle = 0; const cizgi = innerHeight * (dar.matches ? 0.72 : 0.6); adim(Math.max(1, adimlar.filter((x) => x.getBoundingClientRect().top < cizgi).length)); };
+  const surec = document.querySelector('.surec'), sahne = surec.querySelector('.sar'), cizim = surec.querySelector('.surec-cizim'), adimlar = [...document.querySelectorAll('.surec li')];
+  const adim = (n) => { if (cizim.dataset.adim === String(n) && adimlar[n - 1].classList.contains('secili')) return; cizim.dataset.adim = n; surec.style.setProperty('--adim', n); adimlar.forEach((x) => x.classList.toggle('secili', x.dataset.adim === String(n))); };
+  // Bilgisayarda yazının yeri, telefonda sabit sahnenin ne kadar kaydırıldığı adımı belirler; yatay telefonda çizim bitmiş hâliyle durur
+  surec.classList.add('sahneli');
+  const dar = matchMedia('(max-width:960px)'), alcak = matchMedia('(max-height:499.98px)'); let bekle = 0;
+  const olc = () => {
+    bekle = 0;
+    if (!dar.matches) return adim(Math.max(1, adimlar.filter((x) => x.getBoundingClientRect().top < innerHeight * 0.6).length));
+    if (alcak.matches) return adim(4);
+    const k = surec.getBoundingClientRect(); adim(Math.min(4, Math.max(1, Math.floor((76 - k.top) / (k.height - sahne.offsetHeight) * 4) + 1)));
+  };
   addEventListener('scroll', () => { bekle ||= requestAnimationFrame(olc); }, { passive: true }); addEventListener('resize', olc); olc();
   // Proje şeridi
   const serit = document.querySelector('.serit');

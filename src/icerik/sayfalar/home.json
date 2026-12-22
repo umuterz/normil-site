@@ -2,17 +2,24 @@
   "fotograflar": {
     "hero": [
       {
-        "gorsel": "/src/gorseller/antalya-havalimani-genisletme-ve-iyilestirme-isi-vip-ve-dke--2.webp",
+        "gorsel": "/src/gorseller/nisantasi-nur-apartmani-1.webp",
         "alt": {
-          "tr": "Antalya Havalimanı Genişletme ve İyileştirme İşi, VIP ve DKE Binaları",
-          "en": "Antalya Airport Expansion and Improvement Works, VIP & DKE Buildings"
+          "tr": "Nişantaşı Nur Apartmanı",
+          "en": "Nişantaşı Nur Apartment"
         }
       },
       {
-        "gorsel": "/src/gorseller/sirena-marine-yat-fabrikasi-2.webp",
+        "gorsel": "/src/gorseller/balmumcu-ofis-2.webp",
         "alt": {
-          "tr": "Sirena Marine Yat Fabrikası",
-          "en": "Sirena Marine Yachts Factory"
+          "tr": "Balmumcu Ofis",
+          "en": "Balmumcu Office"
+        }
+      },
+      {
+        "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-4.webp",
+        "alt": {
+          "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
+          "en": "Sarıtaş Office and Production Building, Gebze"
         }
       },
       {

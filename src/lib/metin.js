@@ -21,7 +21,7 @@ export const M = {
   tr: {
     atla: 'İçeriğe geç', menu: 'Menü', kapat: 'Kapat', anaSayfa: 'Ana sayfa', sistemler: 'Sistemler', projeler: 'Projeler', hakkimizda: 'Hakkımızda', iletisim: 'İletişim',
     belgeler: 'Belgeler', kvkk: 'KVKK', kariyer: 'Kariyer', kurumsal: 'Kurumsal', teklif: 'Teklif al', ara: 'Ara', digerDil: 'English', test: 'Deneme sürümü. Site henüz yayında değil.',
-    acilis: 'Alüminyum cephe, kaplama ve doğrama sistemlerinde keşiften projelendirmeye, imalattan montaja tek ekip.', projeGor: 'Projeleri inceleyin', incele: 'İnceleyin',
+    acilis: 'Alüminyum cephe, kaplama ve doğrama sistemlerinde keşiften projelendirmeye, imalattan montaja tek ekip.', projeGor: 'Projeleri inceleyin', sehir: 'şehirde uygulama', cizim: 'Çizim: betonarme iskelete önce alüminyum profillerin, sonra camların takılmasıyla tamamlanan bina cephesi', incele: 'İnceleyin',
     tumProjeler: 'Tüm projeler', sistem: 'sistem', oneCikan: 'Öne çıkan proje', gorsellestirme: 'Mimari görselleştirme', tumu: 'Tümü', proje: 'proje',
     lokasyon: 'Lokasyon', yil: 'Yıl', tur: 'Proje türü', isveren: 'İşveren', alan: 'Cephe alanı', kullanilan: 'Kullanılan sistemler', kapsam: 'İşin kapsamı', kunye: 'Proje bilgileri', sonraki: 'Sonraki proje',
     teknik: 'Teknik bilgiler', katalog: 'Kataloğu indirin (PDF)', buSistemle: 'Bu sistemi kullandığımız projeler', projelerimizden: 'Projelerimizden', sistemTeklif: 'Bu sistem için teklif al',
@@ -32,7 +32,7 @@ export const M = {
   en: {
     atla: 'Skip to content', menu: 'Menu', kapat: 'Close', anaSayfa: 'Home', sistemler: 'Systems', projeler: 'Projects', hakkimizda: 'About', iletisim: 'Contact',
     belgeler: 'Documents', kvkk: 'Privacy', kariyer: 'Careers', kurumsal: 'Company', teklif: 'Get a quote', ara: 'Call', digerDil: 'Türkçe', test: 'Test version. The site is not live yet.',
-    acilis: 'One team for aluminium facade, cladding, window and door systems, from survey and design to fabrication and installation.', projeGor: 'View projects', incele: 'View',
+    acilis: 'One team for aluminium facade, cladding, window and door systems, from survey and design to fabrication and installation.', projeGor: 'View projects', sehir: 'cities with completed work', cizim: 'Drawing: a building facade completed by fixing aluminium profiles, then glass, to a concrete frame', incele: 'View',
     tumProjeler: 'All projects', sistem: 'systems', oneCikan: 'Featured project', gorsellestirme: 'Architectural visualisation', tumu: 'All', proje: 'projects',
     lokasyon: 'Location', yil: 'Year', tur: 'Project type', isveren: 'Client', alan: 'Facade area', kullanilan: 'Systems used', kapsam: 'Scope of work', kunye: 'Project details', sonraki: 'Next project',
     teknik: 'Technical data', katalog: 'Download the catalogue (PDF)', buSistemle: 'Projects where we used this system', projelerimizden: 'From our projects', sistemTeklif: 'Get a quote for this system',

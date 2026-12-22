@@ -1,42 +1,98 @@
 ---
-import Foto from '../parcalar/Foto.astro'; import ProjeKarti from '../parcalar/ProjeKarti.astro'; import Cagri from '../parcalar/Cagri.astro';
+import '../stil/ana.css';
+import { getImage } from 'astro:assets';
+import Foto from '../parcalar/Foto.astro'; import Cagri from '../parcalar/Cagri.astro'; import CepheCizimi from '../parcalar/CepheCizimi.astro';
 import { ayarlar, gorsel, kapak, projeler, sayfalar, sayfaYolu, sistemler, u, yer, yillar } from '../lib/veri.js';
-import { GRUPLAR, M, TURLER } from '../lib/metin.js';
+import { GRUPLAR, M } from '../lib/metin.js';
 const { dil } = Astro.props, m = M[dil], s = sayfalar.home[dil], f = sayfalar.home.fotograflar;
-const one = projeler.find((p) => p.one_cikan) ?? projeler[0], digerleri = projeler.filter((p) => p !== one).slice(0, 3);
-const sehir = new Set(projeler.map((p) => p.sehir.tr)).size;
+const vitrin = [...projeler.filter((p) => p.one_cikan), ...projeler.filter((p) => !p.one_cikan)].slice(0, 9);
+const sehirler = [...new Set(projeler.map((p) => p.sehir[dil]))];
 const gruplar = Object.keys(GRUPLAR).map((g) => ({ g, l: sistemler.filter((x) => x.grup === g) })).filter((x) => x.l.length);
+// Açılış fotoğrafı bir projeye aitse adı ve bağlantısı kendiliğinden gelir
+const kareler = await Promise.all(f.hero.map(async (x) => { const g = gorsel(x.gorsel), p = projeler.find((y) => y.fotograflar.some((z) => z.gorsel === x.gorsel)); return { src: (await getImage({ src: g, width: Math.min(g.width, 1600) })).src, alt: x.alt[dil], ad: p?.ad[dil] ?? x.alt[dil], yer: p ? `${yer(p, dil)}, ${yillar(p)}` : '', url: p ? u(sayfaYolu(dil, 'projects', p.adres[dil])) : u(sayfaYolu(dil, 'projects')) }; }));
+const SUTUN = [0, 31, 54, 77, 100], SATIR = [0, 30, 78, 100];
 ---
 <section class="acilis">
-  <div class="acilis-foto">{f.hero.map((x, i) => <div class={i ? 'kare' : 'kare acik'} data-ad={x.alt[dil]}><Foto foto={x} dil={dil} oncelik={i === 0} alt={i ? '' : x.alt[dil]} /></div>)}</div>
-  <div class="sar">
-    <h1>{s.hero.title}</h1><p>{m.acilis}</p>
-    <div class="butonlar"><a class="btn acik" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a><a class="btn cizgi" href={u(sayfaYolu(dil, 'projects'))}>{m.projeGor}</a></div>
-    <p class="acilis-ad" aria-hidden="true">{f.hero[0].alt[dil]}</p>
+  <div class="acilis-yazi"><h1>{s.hero.title}</h1><p>{m.acilis}</p><div class="butonlar"><a class="btn acik" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a><a class="btn cizgi" href={u(sayfaYolu(dil, 'projects'))}>{m.projeGor}</a></div></div>
+  <div class="duvar" data-kareler={JSON.stringify(kareler)} data-sutun={SUTUN.join()} data-satir={SATIR.join()}>
+    <div class="cam"><Foto foto={f.hero[0]} dil={dil} oncelik sizes="(max-width:960px) 100vw, 60vw" /><div class="yeni-cam" aria-hidden="true"></div>
+      {SUTUN.slice(1, -1).map((x) => <i class="dikey" style={`left:${x}%`} />)}{SATIR.slice(1, -1).map((y) => <i class="yatay" style={`top:${y}%`} />)}</div>
+    <div class="kunye"><a href={kareler[0].url}><strong>{kareler[0].ad}</strong><span>{kareler[0].yer}</span></a>{kareler.length > 1 && <div class="yon"><button type="button" data-yon="-1" aria-label={m.onceki}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" data-yon="1" aria-label={m.sonrakiF}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div>}</div>
   </div>
 </section>
-<section class="sayilar"><div class="sar"><dl>
-  <div><dt>{s.hero.since}</dt><dd>{ayarlar.sektor_yili}</dd></div><div><dt>{s.hero.systems}</dt><dd>{sistemler.length}</dd></div><div><dt>{s.hero.projects}</dt><dd>{projeler.length}</dd></div><div><dt>{dil === 'tr' ? 'şehirde uygulama' : 'cities with completed work'}</dt><dd>{sehir}</dd></div>
-</dl></div></section>
-<section class="bolum"><div class="sar iki">
-  <div class="yazi"><h2>{s.intro.title}</h2><p>{s.intro.body}</p><a class="ok" href={u(sayfaYolu(dil, 'about'))}>{m.hakkimizda}</a></div>
-  <figure><Foto foto={f.intro} dil={dil} sizes="(max-width:960px) 100vw, 620px" /><figcaption>{f.intro.alt[dil]}</figcaption></figure>
+
+<section class="bolum beyaz"><div class="sar tanitim">
+  <h2>{s.intro.title}</h2>
+  <div><p>{s.intro.body}</p><ul class="olgular">
+    <li><a href={u(sayfaYolu(dil, 'projects'))}><b>{projeler.length}</b><span>{s.hero.projects}</span></a></li>
+    <li><a href={u(sayfaYolu(dil, 'systems'))}><b>{sistemler.length}</b><span>{s.hero.systems}</span></a></li>
+    <li><b>{sehirler.length}</b><span>{m.sehir}<small>{sehirler.join(', ')}</small></span></li>
+  </ul></div>
 </div></section>
-<section class="bolum beyaz"><div class="sar">
-  <div class="baslik"><div><h2>{s.systems.title}</h2><p>{s.systems.body}</p></div><a class="ok" href={u(sayfaYolu(dil, 'systems'))}>{s.systems.all}</a></div>
-  <ul class="gruplar">{gruplar.map(({ g, l }) => <li><a href={u(sayfaYolu(dil, 'systems')) + `#${g}`}><span class="cerceve"><Foto foto={l[0].fotograflar[0]} dil={dil} alt="" sizes="(max-width:640px) 100vw, (max-width:960px) 50vw, 400px" /></span><h3>{GRUPLAR[g][dil]}</h3><p>{l.slice(0, 3).map((x) => x[dil].name).join(', ')}{l.length > 3 && (dil === 'tr' ? ` ve ${l.length - 3} sistem daha` : ` and ${l.length - 3} more`)}</p></a></li>)}</ul>
-</div></section>
-<section class="bolum lacivert"><div class="sar"><div class="baslik"><div><h2>{s.process.title}</h2><p>{s.steps.body}</p></div></div><ol class="adimlar">{s.process.items.map((x) => <li><h3>{x.title}</h3><p>{x.text}</p></li>)}</ol></div></section>
+
 <section class="bolum"><div class="sar">
-  <a class="one-cikan" href={u(sayfaYolu(dil, 'projects', one.adres[dil]))}><Foto foto={kapak(one)} dil={dil} alt="" sizes="(max-width:1300px) 100vw, 1240px" /><span><small>{m.oneCikan}</small><strong>{one.ad[dil]}</strong><span>{[yer(one, dil), yillar(one), TURLER[one.tur]?.[dil]].filter(Boolean).join(' · ')}</span></span></a>
-  <div class="baslik ara"><div><h2>{s.projects.title}</h2><p>{s.projects.body}</p></div><a class="ok" href={u(sayfaYolu(dil, 'projects'))}>{m.tumProjeler}</a></div>
-  <ul class="kartlar">{digerleri.map((p) => <ProjeKarti p={p} dil={dil} />)}</ul>
+  <div class="baslik"><div><h2>{s.systems.title}</h2><p>{s.systems.body}</p></div><a class="ok" href={u(sayfaYolu(dil, 'systems'))}>{s.systems.all}</a></div>
+  <div class="secici">
+    <ul>{gruplar.map(({ g, l }, i) => <li><a href={u(sayfaYolu(dil, 'systems')) + `#${g}`} class={i ? '' : 'secili'} data-i={i}><span class="mini"><Foto foto={l[0].fotograflar[0]} dil={dil} alt="" sizes="96px" /></span><span><strong>{GRUPLAR[g][dil]}</strong><small>{l.slice(0, 3).map((x) => x[dil].name).join(', ')}{l.length > 3 && (dil === 'tr' ? ` ve ${l.length - 3} sistem daha` : ` and ${l.length - 3} more`)}</small></span></a></li>)}</ul>
+    <div class="sahne" aria-hidden="true">{gruplar.map(({ l }, i) => <Foto foto={l[0].fotograflar[0]} dil={dil} alt="" sizes="(max-width:960px) 1px, 620px" class={i ? '' : 'secili'} />)}</div>
+  </div>
 </div></section>
-{ayarlar.musteriler.length > 0 && <section class="bolum beyaz"><div class="sar"><h2 class="kucuk">{m.musteriler}</h2><ul class="logolar">{ayarlar.musteriler.map((x) => <li>{x.logo ? <img src={gorsel(x.logo).src} alt={x.ad} loading="lazy" /> : x.ad}</li>)}</ul></div></section>}
+
+<section class="surec lacivert"><div class="sar">
+  <div class="surec-cizim" data-adim="4"><CepheCizimi aciklama={m.cizim} /></div>
+  <div class="surec-yazi"><div class="surec-bas"><h2>{s.process.title}</h2><p>{s.steps.body}</p></div><ol>{s.process.items.map((x, i) => <li data-adim={i + 1}><h3>{x.title}</h3><p>{x.text}</p></li>)}</ol></div>
+</div></section>
+
+<section class="bolum beyaz vitrin">
+  <div class="sar"><div class="baslik"><div><h2>{s.projects.title}</h2><p>{s.projects.body}</p></div><div class="vitrin-sag"><a class="ok" href={u(sayfaYolu(dil, 'projects'))}>{m.tumProjeler}</a><div class="yon koyu"><button type="button" data-kay="-1" aria-label={m.onceki}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" data-kay="1" aria-label={m.sonrakiF}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div></div></div></div>
+  <ul class="serit">{vitrin.map((p) => { const k = kapak(p), g = gorsel(k.gorsel); return <li class={g.width / g.height > 1.2 ? 'genis' : 'dar'}><a href={u(sayfaYolu(dil, 'projects', p.adres[dil]))}><span class="cerceve"><Foto foto={k} dil={dil} alt="" sizes="(max-width:640px) 84vw, 680px" /></span><h3>{p.ad[dil]}</h3><p>{yer(p, dil)}, {yillar(p)}</p></a></li>; })}</ul>
+</section>
+
+{ayarlar.musteriler.length > 0 && <section class="bolum"><div class="sar"><h2 class="kucuk">{m.musteriler}</h2><ul class="logolar">{ayarlar.musteriler.map((x) => <li>{x.logo ? <img src={gorsel(x.logo).src} alt={x.ad} loading="lazy" /> : x.ad}</li>)}</ul></div></section>}
 {ayarlar.yorumlar.length > 0 && <section class="bolum"><div class="sar"><h2 class="kucuk">{m.yorumlar}</h2><ul class="yorumlar">{ayarlar.yorumlar.map((x) => <li><blockquote>{x.metin[dil]}</blockquote><p>{x.kisi}</p></li>)}</ul></div></section>}
-<section class="bolum beyaz" id="kariyer"><div class="sar iki"><figure><Foto foto={f.careers} dil={dil} sizes="(max-width:960px) 100vw, 620px" /></figure><div class="yazi"><h2>{s.careers.title}</h2><p>{s.careers.body}</p><a class="ok" href={`mailto:${ayarlar.eposta}?subject=${encodeURIComponent(m.kariyer)}`}>{s.careers.action}</a></div></div></section>
+<section class="bolum" id="kariyer"><div class="sar iki"><figure><Foto foto={f.careers} dil={dil} sizes="(max-width:960px) 100vw, 620px" /></figure><div class="yazi"><h2>{s.careers.title}</h2><p>{s.careers.body}</p><a class="ok" href={`mailto:${ayarlar.eposta}?subject=${encodeURIComponent(m.kariyer)}`}>{s.careers.action}</a></div></div></section>
 <Cagri dil={dil} cta={sayfalar.projects[dil].cta} />
+
 <script>
-  const k = [...document.querySelectorAll('.kare')], ad = document.querySelector('.acilis-ad');
-  if (k.length > 1 && !matchMedia('(prefers-reduced-motion: reduce)').matches) { let i = 0; setInterval(() => { if (document.hidden) return; k[i].classList.remove('acik'); i = (i + 1) % k.length; k[i].classList.add('acik'); ad.textContent = k[i].dataset.ad; }, 7000); }
+  const sakin = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // Açılış: yeni fotoğraf duvara cam cam takılır
+  const duvar = document.querySelector('.duvar'), kareler = JSON.parse(duvar.dataset.kareler);
+  if (kareler.length > 1) {
+    const [sutun, satir] = [duvar.dataset.sutun, duvar.dataset.satir].map((x) => x.split(',').map(Number));
+    const cam = duvar.querySelector('.cam'), img = cam.querySelector('img'), kat = cam.querySelector('.yeni-cam'), link = duvar.querySelector('.kunye a');
+    let i = 0, mesgul = false, sayac = 0, fare = false;
+    const gec = async (yon) => {
+      if (mesgul) return; mesgul = true;
+      const j = (i + yon + kareler.length) % kareler.length, k = kareler[j], y = new Image(); y.src = k.src;
+      try { await y.decode(); } catch { mesgul = false; return; }
+      const { width: W, height: H } = cam.getBoundingClientRect(), o = Math.max(W / y.naturalWidth, H / y.naturalHeight), w = y.naturalWidth * o, h = y.naturalHeight * o;
+      const parca = [];
+      for (let a = 0; a < sutun.length - 1; a++) for (let b = 0; b < satir.length - 1; b++) {
+        const d = document.createElement('div'), x0 = sutun[a] / 100 * W, y0 = satir[b] / 100 * H;
+        d.style.cssText = `left:${x0}px;top:${y0}px;width:${(sutun[a + 1] - sutun[a]) / 100 * W + 1}px;height:${(satir[b + 1] - satir[b]) / 100 * H + 1}px;background:url("${k.src}") ${(W - w) / 2 - x0}px ${(H - h) / 2 - y0}px/${w}px ${h}px`;
+        const sira = (yon > 0 ? a : sutun.length - 2 - a) * 130 + b * 90; kat.append(d);
+        parca.push(d.animate(sakin ? [{ opacity: 0 }, { opacity: 1 }] : [{ opacity: 0, transform: 'scale(1.07)' }, { opacity: 1, transform: 'none' }], { duration: sakin ? 1 : 650, delay: sakin ? 0 : sira, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both' }).finished);
+      }
+      link.href = k.url; link.querySelector('strong').textContent = k.ad; link.querySelector('span').textContent = k.yer;
+      await Promise.all(parca); img.removeAttribute('srcset'); img.src = k.src; img.alt = k.alt; try { await img.decode(); } catch {}
+      kat.replaceChildren(); i = j; mesgul = false;
+    };
+    // Kendiliğinden bir tur döner; dokununca durur
+    const saat = sakin ? 0 : setInterval(() => { if (document.hidden || fare || duvar.contains(document.activeElement)) return; if (++sayac > kareler.length) return clearInterval(saat); gec(1); }, 6000);
+    duvar.addEventListener('pointerenter', () => { fare = true; }); duvar.addEventListener('pointerleave', () => { fare = false; });
+    duvar.querySelectorAll('[data-yon]').forEach((b) => b.addEventListener('click', () => { clearInterval(saat); gec(Number(b.dataset.yon)); }));
+  }
+  // Sistemler: üzerine gelinen satırın fotoğrafı
+  const satirlar = [...document.querySelectorAll('.secici a')], foto = [...document.querySelectorAll('.sahne img')];
+  const sec = (a) => { satirlar.forEach((x) => x.classList.toggle('secili', x === a)); foto.forEach((x, n) => x.classList.toggle('secili', n === Number(a.dataset.i))); };
+  satirlar.forEach((a) => { a.addEventListener('pointerenter', () => sec(a)); a.addEventListener('focus', () => sec(a)); });
+  // Süreç: çizim okunan adıma göre ilerler
+  const cizim = document.querySelector('.surec-cizim'), adimlar = [...document.querySelectorAll('.surec li')];
+  const adim = (n) => { if (cizim.dataset.adim === String(n) && adimlar[n - 1].classList.contains('secili')) return; cizim.dataset.adim = n; adimlar.forEach((x) => x.classList.toggle('secili', x.dataset.adim === String(n))); };
+  const dar = matchMedia('(max-width:960px)'); let bekle = 0;
+  const olc = () => { bekle = 0; const cizgi = innerHeight * (dar.matches ? 0.72 : 0.6); adim(Math.max(1, adimlar.filter((x) => x.getBoundingClientRect().top < cizgi).length)); };
+  addEventListener('scroll', () => { bekle ||= requestAnimationFrame(olc); }, { passive: true }); addEventListener('resize', olc); olc();
+  // Proje şeridi
+  const serit = document.querySelector('.serit');
+  document.querySelectorAll('[data-kay]').forEach((b) => b.addEventListener('click', () => serit.scrollBy({ left: Number(b.dataset.kay) * serit.clientWidth * 0.7, behavior: sakin ? 'auto' : 'smooth' })));
 </script>

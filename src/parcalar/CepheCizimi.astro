@@ -1,0 +1,25 @@
+---
+// Cephe çizimi: data-adim 1 iskelet, 2 profiller, 3 camlar sahada, 4 montaj bitti. Ölçüler aşağıdaki sayılarla değişir.
+const { aciklama } = Astro.props;
+const EN = 5, DERIN = 3, KAT = 7, B = 62, H = 50;
+const n = (x, y, z) => [(x - y) * B * 0.866, (x + y) * B * 0.5 - z * H].map((s) => +s.toFixed(1));
+const yol = (...p) => 'M' + p.map((q) => q.join(' ')).join('L');
+const dizi = (k) => Array.from({ length: k }, (_, i) => i);
+const kat = dizi(KAT + 1).map((z) => yol(n(0, DERIN, z), n(EN, DERIN, z), n(EN, 0, z)));
+const kolon = [...dizi(EN + 1).map((x) => yol(n(x, DERIN, 0), n(x, DERIN, KAT))), ...dizi(DERIN).map((y) => yol(n(EN, y, 0), n(EN, y, KAT)))];
+const cati = yol(n(0, DERIN, KAT), n(0, 0, KAT), n(EN, 0, KAT));
+const ara = (k) => dizi(k * 2 + 1).map((i) => i / 2);
+const profil = [...ara(EN).map((x) => [n(x, DERIN, 0), n(x, DERIN, KAT)]), ...ara(DERIN).slice(0, -1).map((y) => [n(EN, y, 0), n(EN, y, KAT)]), ...dizi(KAT).map((z) => [n(0, DERIN, z + 0.28), n(EN, DERIN, z + 0.28)]), ...dizi(KAT).map((z) => [n(EN, DERIN, z + 0.28), n(EN, 0, z + 0.28)]), ...dizi(KAT + 1).flatMap((z) => [[n(0, DERIN, z), n(EN, DERIN, z)], [n(EN, DERIN, z), n(EN, 0, z)]])].map((p) => yol(...p));
+// Her katta altta parapet camı, üstte görüş camı
+const pano = (k, nokta) => dizi(k * 2).flatMap((i) => dizi(KAT).flatMap((z) => [[z, z + 0.28, 'parapet'], [z + 0.28, z + 1, `t${(i * 7 + z * 5) % 4}`]].map(([a, b, t]) => ({ d: yol(nokta(i / 2, a), nokta(i / 2 + 0.5, a), nokta(i / 2 + 0.5, b), nokta(i / 2, b)) + 'Z', g: z * 70 + i * 28, t }))));
+const sol = pano(EN, (x, z) => n(x, DERIN, z)), sag = pano(DERIN, (y, z) => n(EN, DERIN - y, z));
+const olcu = [yol(n(0, DERIN + 0.7, 0), n(EN, DERIN + 0.7, 0)), yol(n(EN + 0.7, DERIN, 0), n(EN + 0.7, 0, 0)), ...dizi(EN + 1).map((x) => yol(n(x, DERIN + 0.5, 0), n(x, DERIN + 0.9, 0))), ...dizi(DERIN + 1).map((y) => yol(n(EN + 0.5, y, 0), n(EN + 0.9, y, 0)))];
+---
+<svg class="cephe" viewBox="-250 -360 610 660" role="img" aria-label={aciklama}>
+  <g class="c-olcu">{olcu.map((d) => <path d={d} />)}</g>
+  <g class="c-iskelet"><path d={cati} />{[...kat, ...kolon].map((d) => <path d={d} />)}</g>
+  <path class="c-cati" d={yol(n(0, DERIN, KAT), n(0, 0, KAT), n(EN, 0, KAT), n(EN, DERIN, KAT)) + 'Z'} />
+  <g class="c-cam sol">{sol.map((p) => <path d={p.d} class={p.t} style={`--g:${p.g}ms`} />)}</g>
+  <g class="c-cam sag">{sag.map((p) => <path d={p.d} class={p.t} style={`--g:${p.g + 200}ms`} />)}</g>
+  <g class="c-profil">{profil.map((d, i) => <path d={d} pathLength="1" style={`--g:${i * 25}ms`} />)}</g>
+</svg>

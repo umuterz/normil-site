@@ -9,17 +9,17 @@
   },
   "fotograflar": [
     {
-      "gorsel": "/src/gorseller/aluminyum-dogramalar-yalitimli-sistemler-1.webp",
+      "gorsel": "/src/gorseller/yalitimli-dograma-1.webp",
       "alt": {
-        "tr": "Alüminyum Doğramalar Yalıtımlı Sistemler",
-        "en": "Thermally Broken Aluminium Windows and Doors"
+        "tr": "Köşede antrasit alüminyum sürme kapı ve sabit pencereler, karlı göl manzarası",
+        "en": "Anthracite aluminium sliding door and fixed corner windows overlooking a snowy lake"
       }
     },
     {
-      "gorsel": "/src/gorseller/aluminyum-dogramalar-yalitimli-sistemler-2.webp",
+      "gorsel": "/src/gorseller/yalitimli-dograma-2.webp",
       "alt": {
-        "tr": "Alüminyum Doğramalar Yalıtımlı Sistemler",
-        "en": "Thermally Broken Aluminium Windows and Doors"
+        "tr": "Açık renkli dış cephede iki antrasit alüminyum pencere",
+        "en": "Two anthracite aluminium windows on a light exterior wall"
       }
     }
   ],

@@ -9,17 +9,17 @@
   },
   "fotograflar": [
     {
-      "gorsel": "/src/gorseller/aldoks-sistemleri-1.webp",
+      "gorsel": "/src/gorseller/aldoks-dograma-1.webp",
       "alt": {
-        "tr": "Aldoks Sistemleri",
-        "en": "Aldoks Systems"
+        "tr": "Yatay kayıtlı, çift kanatlı gri camlı kapı",
+        "en": "Grey double-leaf glazed door with horizontal rails"
       }
     },
     {
-      "gorsel": "/src/gorseller/aldoks-sistemleri-2.webp",
+      "gorsel": "/src/gorseller/aldoks-dograma-2.webp",
       "alt": {
-        "tr": "Aldoks Sistemleri",
-        "en": "Aldoks Systems"
+        "tr": "Koyu çerçeveli sürme cam iç mekân bölmesi",
+        "en": "Dark-framed sliding glass interior partition"
       }
     }
   ],

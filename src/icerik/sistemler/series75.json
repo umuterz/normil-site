@@ -9,17 +9,17 @@
   },
   "fotograflar": [
     {
-      "gorsel": "/src/gorseller/75lik-sistemler-1.webp",
+      "gorsel": "/src/gorseller/75lik-dograma-1.webp",
       "alt": {
-        "tr": "75’lik Sistemler",
-        "en": "75 Series Systems"
+        "tr": "Terasa açılan geniş, siyah çerçeveli sürme cam kapı",
+        "en": "Wide black-framed sliding glass door opening onto a terrace"
       }
     },
     {
-      "gorsel": "/src/gorseller/75lik-sistemler-2.webp",
+      "gorsel": "/src/gorseller/75lik-dograma-2.webp",
       "alt": {
-        "tr": "75’lik Sistemler",
-        "en": "75 Series Systems"
+        "tr": "Tavana kadar uzanan siyah çerçeveli köşe pencere",
+        "en": "Black-framed corner window reaching the ceiling"
       }
     }
   ],

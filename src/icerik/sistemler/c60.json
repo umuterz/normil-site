@@ -9,17 +9,17 @@
   },
   "fotograflar": [
     {
-      "gorsel": "/src/gorseller/c-60-sistemleri-1.webp",
+      "gorsel": "/src/gorseller/c-60-dograma-1.webp",
       "alt": {
-        "tr": "C-60 Sistemleri",
-        "en": "C-60 Systems"
+        "tr": "Terasa açılan siyah çerçeveli camlı kapı ve sabit camlar",
+        "en": "Black-framed glazed door and fixed panes opening onto a deck"
       }
     },
     {
-      "gorsel": "/src/gorseller/c-60-sistemleri-2.webp",
+      "gorsel": "/src/gorseller/c-60-dograma-2.webp",
       "alt": {
-        "tr": "C-60 Sistemleri",
-        "en": "C-60 Systems"
+        "tr": "Taş cephede koyu renk alüminyum çerçeveli camlı kapılar",
+        "en": "Dark aluminium-framed glazed doors in a stone wall"
       }
     }
   ],

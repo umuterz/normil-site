@@ -9,17 +9,17 @@
   },
   "fotograflar": [
     {
-      "gorsel": "/src/gorseller/55-seri-1.webp",
+      "gorsel": "/src/gorseller/55-seri-ic-bolme-1.webp",
       "alt": {
-        "tr": "55 Seri",
-        "en": "55 Series"
+        "tr": "Ofis koridoru boyunca siyah çerçeveli cam bölmeler ve kapılar",
+        "en": "Black-framed glass partitions and doors along an office corridor"
       }
     },
     {
-      "gorsel": "/src/gorseller/55-seri-2.webp",
+      "gorsel": "/src/gorseller/55-seri-ic-bolme-2.webp",
       "alt": {
-        "tr": "55 Seri",
-        "en": "55 Series"
+        "tr": "Ofiste yatay kayıtlı cam iç bölme ve cam kapı",
+        "en": "Glass office partition with horizontal rails and a glass door"
       }
     }
   ],

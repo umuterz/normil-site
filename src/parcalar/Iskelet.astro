@@ -37,7 +37,6 @@ const semalar = aktif === 'home' ? [{ '@context': 'https://schema.org', '@type':
     <a class="marka" href={u(sayfaYolu(dil, 'home'))} aria-label="Normil Yapı Sistemleri"><img src={u('normil-logo.webp')} alt="" width="53" height="44" /><span><b>NORMİL</b><small>Yapı Sistemleri</small></span></a>
     <nav id="menu" aria-label={m.menu}>
       <ul>{menu.map((x) => <li><a href={u(sayfaYolu(dil, x))} aria-current={aktif === x ? 'page' : undefined}>{ad[x]}</a></li>)}</ul>
-      <a class="ust-tel" href={`tel:${tel(ayarlar.telefonlar[0])}`}>{ayarlar.telefonlar[0]}</a>
       <a class="dil" href={u(yollar[diger])} hreflang={diger} lang={diger}>{m.digerDil}</a>
       <a class="btn" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a>
     </nav>

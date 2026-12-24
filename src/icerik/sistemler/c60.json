@@ -9,17 +9,17 @@
   },
   "fotograflar": [
     {
-      "gorsel": "/src/gorseller/c-60-dograma-1.webp",
+      "gorsel": "/src/gorseller/c-60-profil-kesiti.webp",
       "alt": {
-        "tr": "Terasa açılan siyah çerçeveli camlı kapı ve sabit camlar",
-        "en": "Black-framed glazed door and fixed panes opening onto a deck"
+        "tr": "C-60 profil köşe kesiti, temsilî görsel: 60 mm kasa ve kanat, cam çıtaları ve çift cam",
+        "en": "C-60 profile corner section, illustration: 60 mm frame and sash, glazing beads and double glazing"
       }
     },
     {
-      "gorsel": "/src/gorseller/c-60-dograma-2.webp",
+      "gorsel": "/src/gorseller/c-60-kapi-vitrin.webp",
       "alt": {
-        "tr": "Taş cephede koyu renk alüminyum çerçeveli camlı kapılar",
-        "en": "Dark aluminium-framed glazed doors in a stone wall"
+        "tr": "C-60 çift kanatlı mağaza kapısı ve sabit vitrin camları, temsilî görsel",
+        "en": "C-60 double-leaf shop door with fixed shopfront panes, illustration"
       }
     }
   ],

@@ -1,4 +1,5 @@
 ---
+import Markalar from '../parcalar/Markalar.astro'; import Konum from '../parcalar/Konum.astro';
 import '../stil/ana.css';
 import { getImage } from 'astro:assets';
 import Foto from '../parcalar/Foto.astro'; import Cagri from '../parcalar/Cagri.astro'; import CepheCizimi from '../parcalar/CepheCizimi.astro'; import CepheDene from '../parcalar/CepheDene.astro';
@@ -53,9 +54,10 @@ const SUTUN = [0, 31, 54, 77, 100], SATIR = [0, 30, 78, 100];
 
 <CepheDene dil={dil} />
 
-{ayarlar.musteriler.length > 0 && <section class="bolum"><div class="sar"><h2 class="kucuk">{m.musteriler}</h2><ul class="logolar">{ayarlar.musteriler.map((x) => <li>{x.logo ? <img src={gorsel(x.logo).src} alt={x.ad} loading="lazy" /> : x.ad}</li>)}</ul></div></section>}
+<Markalar dil={dil} />
 {ayarlar.yorumlar.length > 0 && <section class="bolum"><div class="sar"><h2 class="kucuk">{m.yorumlar}</h2><ul class="yorumlar">{ayarlar.yorumlar.map((x) => <li><blockquote>{x.metin[dil]}</blockquote><p>{x.kisi}</p></li>)}</ul></div></section>}
 <section class="bolum" id="kariyer"><div class="sar iki"><figure><Foto foto={f.careers} dil={dil} sizes="(max-width:960px) 100vw, 620px" /></figure><div class="yazi"><h2>{s.careers.title}</h2><p>{s.careers.body}</p><a class="ok" href={`mailto:${ayarlar.eposta}?subject=${encodeURIComponent(m.kariyer)}`}>{s.careers.action}</a></div></div></section>
+<Konum dil={dil} />
 <Cagri dil={dil} cta={sayfalar.projects[dil].cta} />
 
 <script>

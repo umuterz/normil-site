@@ -1,0 +1,33 @@
+---
+// Çalışılan markaların logoları: ters yönlere kayan iki sıra kutu.
+import { ayarlar, gorsel } from '../lib/veri.js'; import { M } from '../lib/metin.js';
+const { dil } = Astro.props, m = M[dil], l = ayarlar.markalar.filter((x) => x.logo), yari = Math.ceil(l.length / 2);
+const satirlar = l.length < 12 ? [l] : [l.slice(0, yari), l.slice(yari)];
+---
+{l.length > 0 && <section class="bolum beyaz markalar" id="markalar">
+  <div class="sar"><div class="baslik"><div><h2>{m.markalar}</h2><p>{m.markaMetin}</p></div><button class="ref-dur" type="button" aria-pressed="false" aria-label={m.durdur}><svg viewBox="0 0 24 24" aria-hidden="true"><path class="dur" d="M9 6v12M15 6v12" /><path class="oyna" d="M8 5l11 7-11 7z" /></svg></button></div></div>
+  <div class="ref-akan">{satirlar.map((s) => <div class="ref-satir" style={`--sure:${s.length * 5.5}s`}>{[false, true].map((kopya) => <ul aria-hidden={kopya ? 'true' : undefined}>{s.map((x, i) => { const g = gorsel(x.logo); return <li class="ref-kart" style={`--s:${i % 8}`}><img src={g.src} width={g.width} height={g.height} alt={kopya ? '' : x.ad} loading="lazy" draggable="false" /></li>; })}</ul>)}</div>)}</div>
+</section>}
+<script>
+  const kap = document.querySelector('.ref-akan');
+  if (kap && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const an = [...kap.querySelectorAll('.ref-satir')].map((x) => x.getAnimations()[0]).filter(Boolean), dur = document.querySelector('.ref-dur');
+    let hiz = 1, itme = 0, fare = false, durdu = false, tut = null, sonY = scrollY, kare = 0;
+    // Hız yumuşak değişir: fare üstündeyken yavaşça durur, sayfa kaydırılınca kısa süre hızlanır.
+    const adim = () => {
+      const hedef = tut || durdu || fare ? 0 : 1 + itme; itme *= 0.94; hiz += (hedef - hiz) * 0.08;
+      an.forEach((a) => a.updatePlaybackRate(Math.abs(hiz) < 0.004 ? 0 : hiz)); kare = requestAnimationFrame(adim);
+    };
+    new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) { kap.classList.add('gorundu'); if (!kare) { sonY = scrollY; kare = requestAnimationFrame(adim); } }
+      else if (kare) { cancelAnimationFrame(kare); kare = 0; }
+    }, { threshold: 0.08 }).observe(kap);
+    addEventListener('scroll', () => { itme = Math.min(3, itme + Math.abs(scrollY - sonY) / 260); sonY = scrollY; }, { passive: true });
+    kap.addEventListener('pointerenter', (e) => { fare = e.pointerType === 'mouse'; }); kap.addEventListener('pointerleave', () => { fare = false; });
+    // Parmakla ya da fareyle tutup kaydırma
+    kap.addEventListener('pointerdown', (e) => { const s = e.target.closest('.ref-satir'); if (!s) return; const a = s.getAnimations()[0]; tut = { a, x: e.clientX, t: a.currentTime, en: s.scrollWidth / 2, sure: a.effect.getTiming().duration, yon: s.matches(':nth-child(2)') ? 1 : -1 }; });
+    addEventListener('pointermove', (e) => { if (!tut) return; const d = tut.sure, t = tut.t + ((e.clientX - tut.x) / tut.en) * d * tut.yon; tut.a.currentTime = ((t % d) + d) % d; if (Math.abs(e.clientX - tut.x) > 4) kap.classList.add('tutuldu'); });
+    const birak = () => { tut = null; kap.classList.remove('tutuldu'); }; addEventListener('pointerup', birak); addEventListener('pointercancel', birak);
+    dur.addEventListener('click', () => { durdu = !durdu; dur.setAttribute('aria-pressed', String(durdu)); });
+  } else kap?.classList.add('gorundu');
+</script>

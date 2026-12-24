@@ -18,7 +18,10 @@ export const u = (yol = '') => { const y = String(yol).replace(/^\//, ''); retur
 export const sayfaYolu = (dil, ad, adres) => YOL[dil][ad] + (adres ? `/${adres}` : '');
 export const tel = (t) => { const r = t.replace(/\D/g, ''); return '+' + (r.startsWith('90') ? r : '90' + r.replace(/^0/, '')); };
 export const waLink = (metin) => `https://wa.me/${tel(ayarlar.whatsapp).slice(1)}?text=${encodeURIComponent(metin)}`;
-export const harita = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(ayarlar.adres)}`;
+// Google açık adresi bulamadığı için koordinat kullanılır; boşsa adresle aranır.
+const nokta = ayarlar.harita_konumu || ayarlar.adres;
+export const harita = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(nokta)}`;
+export const haritaGomme = (dil) => `https://www.google.com/maps?q=${encodeURIComponent(ayarlar.harita_konumu ? `${nokta} (Normil Yapı Sistemleri)` : nokta)}&hl=${dil}&z=16&output=embed`;
 export const yillar = (p) => (p.baslangic === p.bitis ? `${p.bitis}` : `${p.baslangic}–${p.bitis}`);
 export const yer = (p, dil) => [p.ilce, p.sehir[dil]].filter(Boolean).join(', ');
 // Kapak: varsa gerçek fotoğraf, yoksa ilk görsel

@@ -1,0 +1,13 @@
+---
+// Adres, e-posta, telefon ve harita. sadeHarita: iletişim sayfasında bilgiler zaten üstte olduğu için yalnız harita.
+import { ayarlar, harita, haritaGomme, sayfalar, tel } from '../lib/veri.js'; import { M } from '../lib/metin.js';
+const { dil, sadeHarita = false } = Astro.props, m = M[dil], s = sayfalar.contact[dil];
+---
+<section class="konum-bolum" id="konum">
+  {!sadeHarita && <div class="sar konum-ust"><h2>{m.konum}</h2><ul>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 7l8-3 10 4 8-3v20l-8 3-10-4-8 3zM11 4v20M21 8v20" /></svg><div><h3>{m.adres}</h3><p>{ayarlar.adres}</p><a class="ok" href={harita} target="_blank" rel="noopener noreferrer">{s.directions}</a></div></li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 7h26v18H3zM3 8l13 10L29 8" /></svg><div><h3>{m.eposta}</h3><a href={`mailto:${ayarlar.eposta}`}>{ayarlar.eposta}</a></div></li>
+    <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 3h14v26H9zM9 7h14M9 24h14M15 26.5h2" /></svg><div><h3>{m.telefon}</h3>{ayarlar.telefonlar.map((t) => <a href={`tel:${tel(t)}`}>{t}</a>)}</div></li>
+  </ul></div>}
+  <iframe class="harita" src={haritaGomme(dil)} title={m.haritaAd} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+</section>

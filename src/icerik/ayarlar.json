@@ -6,6 +6,7 @@
   "whatsapp": "0531 862 20 43",
   "eposta": "baktas@normil.com.tr",
   "adres": "Osmangazi Mah. Birikim Sok. Aslan Plaza No:1/12, Sancaktepe / İstanbul",
+  "harita_konumu": "40.9853966,29.2309415",
   "sektor_yili": 2015,
   "calisma_saatleri": {
     "tr": "",
@@ -14,7 +15,88 @@
   "ticari_unvan": "",
   "kayitli_adres": "",
   "sosyal": [],
-  "musteriler": [],
+  "markalar": [
+    {
+      "ad": "Asistal",
+      "logo": "/src/gorseller/markalar/asistal.webp"
+    },
+    {
+      "ad": "Çuhadaroğlu",
+      "logo": "/src/gorseller/markalar/cuhadaroglu.webp"
+    },
+    {
+      "ad": "Saray Alüminyum",
+      "logo": "/src/gorseller/markalar/saray-aluminyum.webp"
+    },
+    {
+      "ad": "Asaş",
+      "logo": "/src/gorseller/markalar/asas.webp"
+    },
+    {
+      "ad": "Alumil",
+      "logo": "/src/gorseller/markalar/alumil.webp"
+    },
+    {
+      "ad": "Şişecam",
+      "logo": "/src/gorseller/markalar/sisecam.webp"
+    },
+    {
+      "ad": "Akpa",
+      "logo": "/src/gorseller/markalar/akpa.webp"
+    },
+    {
+      "ad": "dormakaba",
+      "logo": "/src/gorseller/markalar/dormakaba.webp"
+    },
+    {
+      "ad": "Albond",
+      "logo": "/src/gorseller/markalar/albond.webp"
+    },
+    {
+      "ad": "Siegenia",
+      "logo": "/src/gorseller/markalar/siegenia.webp"
+    },
+    {
+      "ad": "Guardian SunGuard",
+      "logo": "/src/gorseller/markalar/guardian-sunguard.webp"
+    },
+    {
+      "ad": "G-U Gretsch-Unitas",
+      "logo": "/src/gorseller/markalar/gu.webp"
+    },
+    {
+      "ad": "AluTech Bond",
+      "logo": "/src/gorseller/markalar/alutech-bond.webp"
+    },
+    {
+      "ad": "Pilkington",
+      "logo": "/src/gorseller/markalar/pilkington.webp"
+    },
+    {
+      "ad": "Sistem Alüminyum",
+      "logo": "/src/gorseller/markalar/sistem-aluminyum.webp"
+    },
+    {
+      "ad": "Naturalbond",
+      "logo": "/src/gorseller/markalar/naturalbond.webp"
+    },
+    {
+      "ad": "Gentaş",
+      "logo": "/src/gorseller/markalar/gentas.webp"
+    },
+    {
+      "ad": "Saraybond",
+      "logo": "/src/gorseller/markalar/saraybond.webp"
+    },
+    {
+      "ad": "Dorma",
+      "logo": "/src/gorseller/markalar/dorma.webp"
+    },
+    {
+      "ad": "Stac",
+      "logo": "/src/gorseller/markalar/stac.webp"
+    }
+  ],
   "belgeler": [],
   "yorumlar": [],
   "fabrika": []

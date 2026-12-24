@@ -1,4 +1,4 @@
-// C-60 sistemi görselleri: 1 = profil köşe kesiti, 2 = çift kanatlı kapı ve vitrin.
+// C-60 sistemi görselleri: 1 = profil köşe kesiti, 2 = çift kanatlı kapı ve vitrin, 3 = tek kanatlı ofis girişi.
 // Kullanım: ./c60 sahne genislik yukseklik ornek cikti.ppm [x0 y0 x1 y1]   (ölçüler mm; son dört sayı yalnız o bölgeyi çizer)
 #include <cmath>
 #include <cstdio>
@@ -19,7 +19,7 @@ static V nrm(V a){return a*(1/sqrt(dot(a,a)));}
 struct R{unsigned long long s;double operator()(){s^=s<<13;s^=s>>7;s^=s<<17;return(s>>11)*(1.0/9007199254740992.0);}};
 enum M{BOYA,HAM,CONTA,CITA,CAMK,FON,DUVAR,ZEMIN,ODA,TAVAN,AHSAP,CELIK};
 struct H{double d;int m;};
-static int S;
+static int S;static bool OF=false; // OF: sahne 3, sahne 2'nin ofis düzeni
 static double kut2(double u,double z,double u0,double u1,double z0,double z1){
   double a=max(u0-u,u-u1),b=max(z0-z,z-z1);return min(max(a,b),0.0)+sqrt(max(a,0.)*max(a,0.)+max(b,0.)*max(b,0.));}
 static double kut3(V p,V a,V b){double x=max(a.x-p.x,p.x-b.x),y=max(a.y-p.y,p.y-b.y),z=max(a.z-p.z,p.z-b.z);
@@ -75,7 +75,8 @@ static void pano(H&h,V p,double x0,double x1,double y0,double y1){ // sabit caml
 static void kanat(H&h,V p,double x0,double x1,double y0,double y1){
   ek(h,hal(p,x0,x1,y0,y1,54,0,60,150),BOYA);ek(h,hal(p,x0+52,x1-52,y0+148,y1-52,23,3,57,23),BOYA);
   ek(h,hal(p,x0+73,x1-73,y0+169,y1-73,4,18,42,4),CONTA);}
-const double W=2100,YK=2850;
+static double W=2100,YK=2850;
+const double KX0=525,KX1=1555; // ofis kapısı kanadı
 static H sahne2(V p){H h{1e9,DUVAR};
   double duv=max(kut3(p,{-60000,-50,-40},{60000,9000,260}),-kut3(p,{-W-4,-100,-300},{W+4,YK+4,600}));ek(h,duv,DUVAR);
   ek(h,p.y+ (p.z<0?0.:0.),p.z<30?ZEMIN:AHSAP);
@@ -86,6 +87,15 @@ static H sahne2(V p){H h{1e9,DUVAR};
   double q=kut3(p,{-W-20,-10,-80},{W+20,YK+20,90});
   if(q>120){ek(h,q,BOYA);}
   else{
+    if(OF){
+      for(double x:{-1600.,-560.}){pano(h,p,x,x+1040,0,2250);pano(h,p,x,x+1040,2250,YK);}pano(h,p,480,1600,2250,YK);
+      ek(h,kut3(p,{480,0,0},{KX0-3,2250,60}),BOYA);ek(h,kut3(p,{KX1+3,0,0},{1600,2250,60}),BOYA);ek(h,kut3(p,{480,2205,0},{1600,2250,60}),BOYA);
+      kanat(h,p,KX0,KX1,8,2200);double kx=KX0+42;
+      ek(h,max(hypot(p.x-kx,p.z+58)-15,abs(p.y-1100)-300),CELIK);
+      for(double y:{880.,1320.})ek(h,max(hypot(p.x-kx,p.y-y)-8,max(-58-p.z,p.z-2)),CELIK);
+      ek(h,max(hypot(p.x-kx,p.y-700)-13,max(-6-p.z,p.z-2)),CELIK);
+      for(double y:{260.,1120.,1960.})ek(h,max(hypot(p.x-KX1-1.5,p.z+9)-9,abs(p.y-y)-48),BOYA);
+    }else{
     pano(h,p,-W,-880,0,2250);pano(h,p,880,W,0,2250);
     pano(h,p,-W,-880,2250,YK);pano(h,p,-880,880,2250,YK);pano(h,p,880,W,2250,YK);
     // kapı kasası ve kanatlar
@@ -97,8 +107,14 @@ static H sahne2(V p){H h{1e9,DUVAR};
     for(double y:{880.,1320.})ek(h,max(hypot(ax-42,p.y-y)-8,max(-58-p.z,p.z-2)),CELIK);
     if(p.x>0)ek(h,max(hypot(ax-42,p.y-700)-13,max(-6-p.z,p.z-2)),CELIK);
     // menteşeler
-    for(double y:{260.,1120.,1960.})ek(h,max(hypot(ax-832.5,p.z+9)-9,abs(p.y-y)-48),BOYA);
+    for(double y:{260.,1120.,1960.})ek(h,max(hypot(ax-832.5,p.z+9)-9,abs(p.y-y)-48),BOYA);}
   }
+  if(OF){ // toplantı masası, ahşap duvar paneli, dolap
+    ek(h,kut3(p,{-1500,715,2500},{900,750,3600})-3,AHSAP);
+    for(double x:{-1300.,700.})ek(h,kut3(p,{x-25,0,2750},{x+25,715,3350}),BOYA);
+    ek(h,kut3(p,{-3600,0,6440},{-900,3300,6500}),AHSAP);
+    ek(h,kut3(p,{300,0,6000},{2900,820,6500})-3,ODA);ek(h,kut3(p,{270,820,5970},{2930,850,6500}),AHSAP);
+    return h;}
   // içeride sade tezgâh ve raf
   ek(h,kut3(p,{-2300,0,4300},{-300,1000,4950})-4,ODA);ek(h,kut3(p,{-2340,1000,4260},{-260,1045,4990}),AHSAP);
   for(double y:{900.,1500.,2100.})ek(h,kut3(p,{700,y,6050},{3000,y+40,6500}),AHSAP);
@@ -149,7 +165,7 @@ static Y yuzey(int m,V p,V n){Y y{{.8,.8,.8},.04,.5,false,{0,0,0}};
 static double cam(V o,V d,double tm,double&co){double en=1e18;
   auto dene=[&](double z){if(abs(d.z)<1e-9)return;double t=(z-o.z)/d.z;if(t<(S==1?.02:.5)||t>tm||t>en)return;V p=o+d*t;bool ok;
     if(S==1){double u=min(p.x,p.y);ok=u>110&&p.x<LX+22&&p.y<LY+22&&p.x+p.y<KC-1;}
-    else{double x=abs(p.x);ok=p.y>0&&p.y<YK&&x<W; if(ok&&p.y<2205&&x<835)ok=p.y>150&&x>55&&x<778;}
+    else{double x=abs(p.x);ok=p.y>0&&p.y<YK&&x<W; if(ok&&OF){if(p.y<2205&&p.x>KX0-3&&p.x<KX1+3)ok=p.y>150&&p.x>KX0+52&&p.x<KX1-52;}else if(ok&&p.y<2205&&x<835)ok=p.y>150&&x>55&&x<778;}
     if(ok){en=t;co=abs(d.z);}};
   if(S==1){dene(22);dene(38);}else{dene(27);dene(33);}
   return en;}
@@ -176,8 +192,8 @@ static V izle(V o,V d,R&r,OZ&oz,bool ilk=true){V L{0,0,0},T{1,1,1};double uz=S==
     if(b>2){double q=max(T.x,max(T.y,T.z));if(r()>q)break;T=T*(1/q);}
   }
   double m=max(L.x,max(L.y,L.z));if(m>9)L=L*(9/m);return L;}
-int main(int c,char**v){S=atoi(v[1]);int bx=0,by=0,ex=1<<30,ey=1<<30;if(c>9){bx=atoi(v[6]);by=atoi(v[7]);ex=atoi(v[8]);ey=atoi(v[9]);}int w=atoi(v[2]),h=atoi(v[3]),n=atoi(v[4]);vector<V>f(w*h);vector<OZ>B(w*h);
-  V g,bak;double odak;if(S==1){g={1010,640,-900};bak={190,186,30};odak=3.05;}else{g={-1900,1500,-5200};bak={-70,1440,0};odak=1.78;}
+int main(int c,char**v){S=atoi(v[1]);if(S==3){S=2;OF=true;W=1600;YK=2800;}int bx=0,by=0,ex=1<<30,ey=1<<30;if(c>9){bx=atoi(v[6]);by=atoi(v[7]);ex=atoi(v[8]);ey=atoi(v[9]);}int w=atoi(v[2]),h=atoi(v[3]),n=atoi(v[4]);vector<V>f(w*h);vector<OZ>B(w*h);
+  V g,bak;double odak;if(S==1){g={1010,640,-900};bak={190,186,30};odak=3.05;}else{g={-1900,1500,-5200};bak={-70,1440,0};odak=1.78;if(OF){g={2350,1480,-4300};bak={120,1400,0};odak=1.5;}}
   V i=nrm(bak-g),sg=nrm(cross({0,1,0},i)),yk=cross(i,sg);
   if(S==2){i=nrm({i.x,0,i.z});sg=nrm(cross({0,1,0},i));yk={0,1,0};}
   atomic<int>s{0};vector<thread>T;int is=max(1,(int)thread::hardware_concurrency()-2);

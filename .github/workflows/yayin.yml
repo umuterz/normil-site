@@ -28,6 +28,29 @@ jobs:
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist }
+  # normil.com.tr: kurulan site "hostinger" dalına konur, Hostinger bu dalı yayınlar.
+  hostinger:
+    needs: kur
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm }
+      - uses: actions/cache@v4
+        with:
+          path: node_modules/.astro
+          key: gorsel-${{ hashFiles('src/gorseller/**') }}
+          restore-keys: gorsel-
+      - run: npm ci
+      - run: npm run build && npm test
+        env: { SITE_URL: 'https://normil.com.tr', BASE_PATH: / }
+      - name: hostinger dalına koy
+        run: |
+          git config user.name github-actions && git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          if git fetch --depth 1 origin hostinger; then git worktree add -B hostinger ../cikti FETCH_HEAD; else git worktree add --orphan -b hostinger ../cikti; fi
+          rsync -a --delete --exclude .git dist/ ../cikti/
+          cd ../cikti && git add -A && (git diff --cached --quiet || git commit -qm "Site: ${GITHUB_SHA::7}") && git push origin hostinger
   yayinla:
     needs: kur
     runs-on: ubuntu-latest

@@ -2,14 +2,14 @@
 import '@fontsource-variable/schibsted-grotesk';
 import '../stil/site.css';
 import { getImage } from 'astro:assets';
-import { ayarlar, gorsel, harita, kisalt, sayfalar, sayfaYolu, sistemler, tel, u, waLink } from '../lib/veri.js';
+import { acik, ayarlar, gorsel, harita, kisalt, sayfalar, sayfaYolu, sistemler, tel, u, waLink } from '../lib/veri.js';
 import { GRUPLAR, M } from '../lib/metin.js';
 const { dil, meta, yollar, aktif, foto, sema = [], bulunamadi = false } = Astro.props;
 const m = M[dil], diger = dil === 'tr' ? 'en' : 'tr';
 const mutlak = (y) => new URL(u(y), Astro.site).href;
 const og = await getImage({ src: gorsel((foto ?? sayfalar.home.fotograflar.hero[0]).gorsel), width: 1200, height: 630, fit: 'cover', format: 'jpg' });
 const baslik = `${meta.title} · NORMİL`, aciklama = kisalt(meta.description);
-const indeks = ayarlar.yayinda && !bulunamadi;
+const indeks = acik && !bulunamadi;
 const menu = ['systems', 'projects', 'about', 'contact'], ad = { systems: m.sistemler, projects: m.projeler, about: m.hakkimizda, contact: m.iletisim };
 const wa = waLink(sayfalar.contact[dil].whatsappText);
 const gruplar = Object.keys(GRUPLAR).filter((g) => sistemler.some((s) => s.grup === g));
@@ -32,7 +32,7 @@ const semalar = aktif === 'home' ? [{ '@context': 'https://schema.org', '@type':
 </head>
 <body class={`s-${aktif}`}>
   <a class="atla" href="#icerik">{m.atla}</a>
-  {!ayarlar.yayinda && <p class="deneme">{m.test}</p>}
+  {!acik && <p class="deneme">{m.test}</p>}
   <header class="ust"><div class="sar">
     <a class="marka" href={u(sayfaYolu(dil, 'home'))} aria-label="Normil Yapı Sistemleri"><img src={u('normil-logo.webp')} alt="" width="53" height="44" /><span><b>NORMİL</b><small>Yapı Sistemleri</small></span></a>
     <nav id="menu" aria-label={m.menu}>

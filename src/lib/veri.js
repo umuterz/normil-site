@@ -3,6 +3,8 @@ import { YOL } from './metin.js';
 const topla = (g) => Object.values(g).map((m) => m.default);
 const sira = (a, b) => b.bitis - a.bitis || b.baslangic - a.baslangic || a.ad.tr.localeCompare(b.ad.tr, 'tr');
 export { ayarlar };
+// GitHub Pages adresi deneme kopyasıdır: Google'a hep kapalı kalır.
+export const acik = ayarlar.yayinda && !/github\.io/.test(import.meta.env.SITE ?? '');
 export const projeler = topla(import.meta.glob('../icerik/projeler/*.json', { eager: true })).filter((p) => p.yayinda && p.fotograflar?.length).sort(sira);
 export const sistemler = topla(import.meta.glob('../icerik/sistemler/*.json', { eager: true })).filter((s) => s.yayinda && s.fotograflar?.length).sort((a, b) => a.sira - b.sira);
 export const sayfalar = Object.fromEntries(Object.entries(import.meta.glob('../icerik/sayfalar/*.json', { eager: true })).map(([y, m]) => [y.match(/(\w+)\.json$/)[1], m.default]));

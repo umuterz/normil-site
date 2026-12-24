@@ -966,7 +966,38 @@
         },
         {
          "name": "careers",
-         "label": "Kariyer",
+         "label": "Kariyer (bitmiş hâli)",
+         "widget": "object",
+         "fields": [
+          {
+           "name": "gorsel",
+           "label": "Görsel",
+           "widget": "image"
+          },
+          {
+           "name": "alt",
+           "label": "Görsel açıklaması",
+           "widget": "object",
+           "fields": [
+            {
+             "name": "tr",
+             "label": "Türkçe",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "en",
+             "label": "İngilizce",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "careersBefore",
+         "label": "Kariyer (şantiye hâli, aynı açıdan)",
          "widget": "object",
          "fields": [
           {
@@ -1244,8 +1275,40 @@
            "required": false
           },
           {
+           "name": "items",
+           "label": "Maddeler",
+           "widget": "list",
+           "collapsed": true,
+           "fields": [
+            {
+             "name": "title",
+             "label": "Başlık",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "text",
+             "label": "Metin",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          },
+          {
            "name": "action",
            "label": "Bağlantı yazısı",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "before",
+           "label": "Düğme: şantiye hâli",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "after",
+           "label": "Düğme: bitmiş hâli",
            "widget": "string",
            "required": false
           }
@@ -1500,8 +1563,40 @@
            "required": false
           },
           {
+           "name": "items",
+           "label": "Maddeler",
+           "widget": "list",
+           "collapsed": true,
+           "fields": [
+            {
+             "name": "title",
+             "label": "Başlık",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "text",
+             "label": "Metin",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          },
+          {
            "name": "action",
            "label": "Bağlantı yazısı",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "before",
+           "label": "Düğme: şantiye hâli",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "after",
+           "label": "Düğme: bitmiş hâli",
            "widget": "string",
            "required": false
           }

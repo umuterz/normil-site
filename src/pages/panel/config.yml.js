@@ -7,7 +7,7 @@ const metin = (name, label, ek = {}) => ({ name, label, widget: 'string', requir
 const uzun = (name, label, ek = {}) => ({ name, label, widget: 'text', required: false, ...ek });
 const iki = (name, label, w = 'string', ek = {}) => ({ name, label, widget: 'object', fields: [{ name: 'tr', label: 'Türkçe', widget: w, required: false, ...ek }, { name: 'en', label: 'İngilizce', widget: w, required: false, ...ek }] });
 const resim = { name: 'gorsel', label: 'Görsel', widget: 'image' };
-const foto = (r) => [resim, iki('alt', 'Görsel açıklaması'), ...(r ? [{ name: 'gorsellestirme', label: 'Mimari görselleştirme (fotoğraf değil)', widget: 'boolean', default: false, required: false }] : [])];
+const foto = (r) => [resim, iki('alt', 'Görsel açıklaması'), ...(r ? [{ name: 'gorsellestirme', label: 'Mimari görselleştirme (fotoğraf değil)', widget: 'boolean', default: false, required: false }, { name: 'odak', label: 'Kırpılırken görünecek yer', widget: 'select', options: [{ value: '', label: 'Orta' }, { value: 'ust', label: 'Üst (yüksek binalar)' }], default: '', required: false }] : [])];
 const fotolar = (name, label, r) => ({ name, label, widget: 'list', collapsed: true, fields: foto(r) });
 // Mevcut içeriğin şeklinden form alanı üretir
 const alan = (name, v, label = ETIKET[name] ?? name) => {

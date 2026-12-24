@@ -5,4 +5,4 @@ const { foto, dil, sizes = '100vw', oncelik = false, alt = foto.alt?.[dil] ?? ''
 const src = gorsel(foto.gorsel);
 const widths = [...new Set([480, 800, 1200, 1600].filter((w) => w < src.width).concat(Math.min(src.width, 1920)))];
 ---
-<Image src={src} alt={alt} widths={widths} sizes={sizes} loading={oncelik ? 'eager' : 'lazy'} fetchpriority={oncelik ? 'high' : undefined} class={sinif} />
+<Image src={src} alt={alt} widths={widths} sizes={sizes} loading={oncelik ? 'eager' : 'lazy'} fetchpriority={oncelik ? 'high' : undefined} class={sinif} style={foto.odak === 'ust' ? 'object-position:50% 12%' : undefined} />

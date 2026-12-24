@@ -1,0 +1,130 @@
+{
+  "anahtar": "oryapark-residence",
+  "yayinda": true,
+  "one_cikan": true,
+  "ad": {
+    "tr": "Oryapark Residence",
+    "en": "Oryapark Residence"
+  },
+  "adres": {
+    "tr": "oryapark-residence",
+    "en": "oryapark-residence"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Ümraniye",
+  "baslangic": 2026,
+  "bitis": 2026,
+  "tur": "residential",
+  "isveren": "Artaş Holding",
+  "alan_m2": null,
+  "sistemler": [
+    "compositePanel",
+    "meshFacade"
+  ],
+  "aciklama": {
+    "tr": "Artaş Holding’in Oryapark Residence projesinde cephe kaplama, doğrama ve korkuluk işlerini Acar Metal iş ortaklığıyla Şubat–Aralık 2026 arasında tamamladık.",
+    "en": "Working in partnership with Acar Metal, we completed the cladding, window and balustrade works for Artaş Holding’s Oryapark Residence between February and December 2026."
+  },
+  "kapsam": {
+    "tr": [
+      "3.500 m² alüminyum doğrama",
+      "12.000 m² alüminyum kompozit panel",
+      "1.000 m² alüminyum kompozit mesh cephe",
+      "1.500 m cam korkuluk sistemi",
+      "7.000 m alüminyum denizlik ve söve"
+    ],
+    "en": [
+      "3,500 m² aluminium windows and doors",
+      "12,000 m² aluminium composite panel cladding",
+      "1,000 m² aluminium composite mesh facade",
+      "1,500 m glass balustrade system",
+      "7,000 m aluminium sills and window surrounds"
+    ]
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/oryapark-residence-1.webp",
+      "alt": {
+        "tr": "Oryapark Residence kuleleri",
+        "en": "Oryapark Residence towers"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/oryapark-residence-2.webp",
+      "alt": {
+        "tr": "Oryapark Residence kuleleri, ön cephe",
+        "en": "Oryapark Residence towers, front facade"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/oryapark-residence-3.webp",
+      "alt": {
+        "tr": "Oryapark Residence kuleleri, havadan görünüş",
+        "en": "Oryapark Residence towers, aerial view"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/oryapark-residence-4.webp",
+      "alt": {
+        "tr": "Oryapark Residence girişi",
+        "en": "Oryapark Residence entrance"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/oryapark-residence-5.webp",
+      "alt": {
+        "tr": "Oryapark Residence kuleleri, yan cephe",
+        "en": "Oryapark Residence towers, side facade"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/oryapark-residence-6.webp",
+      "alt": {
+        "tr": "Oryapark Residence kuleleri, uygulama aşaması",
+        "en": "Oryapark Residence towers, during installation"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/oryapark-residence-7.webp",
+      "alt": {
+        "tr": "Oryapark Residence kuleleri, uygulama aşaması",
+        "en": "Oryapark Residence towers, during installation"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/oryapark-residence-8.webp",
+      "alt": {
+        "tr": "Oryapark Residence kuleleri, uygulama aşaması",
+        "en": "Oryapark Residence towers, during installation"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/oryapark-residence-9.webp",
+      "alt": {
+        "tr": "Oryapark Residence kuleleri, uygulama aşaması",
+        "en": "Oryapark Residence towers, during installation"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    }
+  ]
+}

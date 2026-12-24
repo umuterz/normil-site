@@ -1,0 +1,118 @@
+{
+  "anahtar": "tekmak-head-office",
+  "yayinda": true,
+  "one_cikan": true,
+  "ad": {
+    "tr": "Tekmak Merkez Ofis Binası",
+    "en": "Tekmak Head Office"
+  },
+  "adres": {
+    "tr": "tekmak-merkez-ofis-binasi",
+    "en": "tekmak-head-office"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Sancaktepe",
+  "baslangic": 2026,
+  "bitis": 2026,
+  "tur": "office",
+  "isveren": "Tekmak İstif Makineleri",
+  "alan_m2": null,
+  "sistemler": [
+    "compositePanel",
+    "meshFacade",
+    "cappedFacade"
+  ],
+  "aciklama": {
+    "tr": "Tekmak İstif Makineleri’nin Sancaktepe’deki merkez ofis binasında cephe, kaplama ve doğrama işlerini Mart–Kasım 2026 arasında tamamladık. Tedarikçilerimiz Metatek Alüminyum, Ons Alüminyum ve Alp Teknik oldu.",
+    "en": "We completed the facade, cladding and window works for the Tekmak İstif Makineleri head office in Sancaktepe between March and November 2026. Our suppliers were Metatek Alüminyum, Ons Alüminyum and Alp Teknik."
+  },
+  "kapsam": {
+    "tr": [
+      "Alüminyum doğrama sistemleri",
+      "Alüminyum kompozit panel uygulamaları",
+      "Alüminyum kompozit mesh cephe uygulamaları",
+      "Alüminyum dekoratif kutu profil uygulamaları",
+      "Cam korkuluk sistemleri",
+      "Alüminyum kapaklı giydirme cephe sistemleri"
+    ],
+    "en": [
+      "Aluminium window and door systems",
+      "Aluminium composite panel cladding",
+      "Aluminium composite mesh facade",
+      "Decorative aluminium box profiles",
+      "Glass balustrade systems",
+      "Capped aluminium curtain wall systems"
+    ]
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/tekmak-merkez-ofis-1.webp",
+      "alt": {
+        "tr": "Tekmak İstif Makineleri merkez ofis binası, ön cephe",
+        "en": "Tekmak İstif Makineleri head office building, front facade"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/tekmak-merkez-ofis-2.webp",
+      "alt": {
+        "tr": "Tekmak İstif Makineleri merkez ofis binası, köşe görünüşü",
+        "en": "Tekmak İstif Makineleri head office building, corner view"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/tekmak-merkez-ofis-3.webp",
+      "alt": {
+        "tr": "Tekmak İstif Makineleri merkez ofis binası, yan cephe",
+        "en": "Tekmak İstif Makineleri head office building, side facade"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/tekmak-merkez-ofis-4.webp",
+      "alt": {
+        "tr": "Tekmak İstif Makineleri merkez ofis binası, dalgalı mesh cephe",
+        "en": "Tekmak İstif Makineleri head office building, curved mesh facade"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/tekmak-merkez-ofis-5.webp",
+      "alt": {
+        "tr": "Tekmak İstif Makineleri merkez ofis binası, uygulama aşaması",
+        "en": "Tekmak İstif Makineleri head office building, during installation"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/tekmak-merkez-ofis-6.webp",
+      "alt": {
+        "tr": "Tekmak İstif Makineleri merkez ofis binası, uygulama aşaması",
+        "en": "Tekmak İstif Makineleri head office building, during installation"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/tekmak-merkez-ofis-7.webp",
+      "alt": {
+        "tr": "Tekmak İstif Makineleri merkez ofis binası, uygulama aşaması",
+        "en": "Tekmak İstif Makineleri head office building, during installation"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/tekmak-merkez-ofis-8.webp",
+      "alt": {
+        "tr": "Tekmak İstif Makineleri merkez ofis binası, uygulama aşaması",
+        "en": "Tekmak İstif Makineleri head office building, during installation"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    }
+  ]
+}

@@ -1,0 +1,3141 @@
+{
+ "backend": {
+  "name": "github",
+  "repo": "umuterz/normil-site",
+  "branch": "main",
+  "commit_messages": {
+   "create": "Yeni: {{slug}}",
+   "update": "Güncelleme: {{slug}}",
+   "delete": "Silindi: {{slug}}"
+  }
+ },
+ "media_folder": "src/gorseller",
+ "public_folder": "/src/gorseller",
+ "collections": [
+  {
+   "name": "projeler",
+   "label": "Projeler",
+   "label_singular": "Proje",
+   "folder": "src/icerik/projeler",
+   "extension": "json",
+   "format": "json",
+   "create": true,
+   "delete": true,
+   "slug": "{{fields.anahtar}}",
+   "identifier_field": "anahtar",
+   "summary": "{{ad.tr}} ({{bitis}})",
+   "fields": [
+    {
+     "name": "anahtar",
+     "label": "Kod",
+     "widget": "string",
+     "hint": "Kısa ve benzersiz; küçük harf, rakam ve tire. Sonradan değiştirmeyin.",
+     "pattern": [
+      "^[A-Za-z0-9-]+$",
+      "Sadece harf, rakam ve tire"
+     ]
+    },
+    {
+     "name": "yayinda",
+     "label": "Yayında",
+     "widget": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "one_cikan",
+     "label": "Ana sayfada öne çıkar",
+     "widget": "boolean",
+     "default": false,
+     "required": false
+    },
+    {
+     "name": "ad",
+     "label": "Proje adı",
+     "widget": "object",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "string",
+       "required": true
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "string",
+       "required": true
+      }
+     ]
+    },
+    {
+     "name": "adres",
+     "label": "Sayfa adresi",
+     "widget": "object",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "string",
+       "required": true,
+       "pattern": [
+        "^[a-z0-9-]+$",
+        "Küçük harf, rakam ve tire; Türkçe karakter yok"
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "string",
+       "required": true,
+       "pattern": [
+        "^[a-z0-9-]+$",
+        "Küçük harf, rakam ve tire; Türkçe karakter yok"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "sehir",
+     "label": "Şehir",
+     "widget": "object",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "string",
+       "required": true
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "string",
+       "required": true
+      }
+     ]
+    },
+    {
+     "name": "ilce",
+     "label": "İlçe",
+     "widget": "string",
+     "required": false
+    },
+    {
+     "name": "baslangic",
+     "label": "Başlangıç yılı",
+     "widget": "number",
+     "value_type": "int",
+     "min": 1950,
+     "max": 2100
+    },
+    {
+     "name": "bitis",
+     "label": "Bitiş yılı",
+     "widget": "number",
+     "value_type": "int",
+     "min": 1950,
+     "max": 2100
+    },
+    {
+     "name": "tur",
+     "label": "Yapı türü",
+     "widget": "select",
+     "options": [
+      {
+       "value": "office",
+       "label": "Ofis ve plaza"
+      },
+      {
+       "value": "residential",
+       "label": "Konut"
+      },
+      {
+       "value": "hotel",
+       "label": "Otel"
+      },
+      {
+       "value": "retail",
+       "label": "Mağaza ve AVM"
+      },
+      {
+       "value": "industrial",
+       "label": "Sanayi"
+      },
+      {
+       "value": "healthcare",
+       "label": "Sağlık"
+      },
+      {
+       "value": "education",
+       "label": "Eğitim"
+      },
+      {
+       "value": "public",
+       "label": "Kamu"
+      },
+      {
+       "value": "other",
+       "label": "Diğer"
+      }
+     ],
+     "required": false
+    },
+    {
+     "name": "isveren",
+     "label": "İşveren",
+     "widget": "string",
+     "required": false
+    },
+    {
+     "name": "alan_m2",
+     "label": "Cephe alanı (m²)",
+     "widget": "number",
+     "value_type": "float",
+     "required": false
+    },
+    {
+     "name": "sistemler",
+     "label": "Kullanılan sistemler",
+     "widget": "select",
+     "multiple": true,
+     "required": false,
+     "options": [
+      {
+       "value": "naturalStone",
+       "label": "Doğal Taş Kaplama Sistemleri"
+      },
+      {
+       "value": "compactLaminate",
+       "label": "Kompakt Lamine Kaplama Sistemleri"
+      },
+      {
+       "value": "compositePanel",
+       "label": "Kompozit Panel Kaplama"
+      },
+      {
+       "value": "meshFacade",
+       "label": "Mesh Cephe Kaplama Sistemleri"
+      },
+      {
+       "value": "structuralPanel",
+       "label": "Strüktürel Panel Cephe"
+      },
+      {
+       "value": "ceramicCladding",
+       "label": "Seramik Kaplama Sistemleri"
+      },
+      {
+       "value": "ceramicMechanical",
+       "label": "Seramik Mekanik Cephe Sistemleri"
+      },
+      {
+       "value": "siliconeFacade",
+       "label": "Silikon Cephe Sistemleri"
+      },
+      {
+       "value": "cappedFacade",
+       "label": "Kapaklı Cephe Sistemleri"
+      },
+      {
+       "value": "cassetteSilicone",
+       "label": "Kasetli Silikon Cephe Sistemleri"
+      },
+      {
+       "value": "transparentFacade",
+       "label": "Transparan Cephe Sistemleri"
+      },
+      {
+       "value": "skylight",
+       "label": "Skylight Cephe Sistemleri"
+      },
+      {
+       "value": "liftAndSlide",
+       "label": "Kaldır-Sür Sistemleri"
+      },
+      {
+       "value": "sliding",
+       "label": "Çek-Sür Sistemleri"
+      },
+      {
+       "value": "folding",
+       "label": "Katlanır Sistemler"
+      },
+      {
+       "value": "thermalWindows",
+       "label": "Alüminyum Doğramalar Yalıtımlı Sistemler"
+      },
+      {
+       "value": "series55Thermal",
+       "label": "55’lik Sistemler"
+      },
+      {
+       "value": "series65",
+       "label": "65’lik Sistemler"
+      },
+      {
+       "value": "series75",
+       "label": "75’lik Sistemler"
+      },
+      {
+       "value": "series95",
+       "label": "95’lik Sistemler"
+      },
+      {
+       "value": "nonThermalWindows",
+       "label": "Alüminyum Doğramalar Yalıtımsız Sistemler"
+      },
+      {
+       "value": "series55",
+       "label": "55 Seri"
+      },
+      {
+       "value": "aldoks",
+       "label": "Aldoks Sistemleri"
+      },
+      {
+       "value": "c60",
+       "label": "C-60 Sistemleri"
+      },
+      {
+       "value": "officePartitions",
+       "label": "Ofis Bölme Sistemleri"
+      },
+      {
+       "value": "facadeDesign",
+       "label": "Mimari Cephe Tasarımları"
+      },
+      {
+       "value": "architecturalDesign",
+       "label": "Mimari Projelendirme"
+      },
+      {
+       "value": "projectManagement",
+       "label": "Proje Yönetimi"
+      }
+     ]
+    },
+    {
+     "name": "aciklama",
+     "label": "Kısa açıklama",
+     "widget": "object",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "text",
+       "required": false
+      }
+     ]
+    },
+    {
+     "name": "kapsam",
+     "label": "İşin kapsamı",
+     "widget": "object",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "list",
+       "required": false,
+       "field": {
+        "name": "madde",
+        "label": "Madde",
+        "widget": "string"
+       }
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "list",
+       "required": false,
+       "field": {
+        "name": "madde",
+        "label": "Madde",
+        "widget": "string"
+       }
+      }
+     ]
+    },
+    {
+     "name": "fotograflar",
+     "label": "Fotoğraflar",
+     "widget": "list",
+     "collapsed": true,
+     "fields": [
+      {
+       "name": "gorsel",
+       "label": "Görsel",
+       "widget": "image"
+      },
+      {
+       "name": "alt",
+       "label": "Görsel açıklaması",
+       "widget": "object",
+       "fields": [
+        {
+         "name": "tr",
+         "label": "Türkçe",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "en",
+         "label": "İngilizce",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "gorsellestirme",
+       "label": "Mimari görselleştirme (fotoğraf değil)",
+       "widget": "boolean",
+       "default": false,
+       "required": false
+      },
+      {
+       "name": "odak",
+       "label": "Kırpılırken görünecek yer",
+       "widget": "select",
+       "options": [
+        {
+         "value": "",
+         "label": "Orta"
+        },
+        {
+         "value": "ust",
+         "label": "Üst (yüksek binalar)"
+        }
+       ],
+       "default": "",
+       "required": false
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "sistemler",
+   "label": "Sistemler",
+   "label_singular": "Sistem",
+   "folder": "src/icerik/sistemler",
+   "extension": "json",
+   "format": "json",
+   "create": true,
+   "delete": true,
+   "slug": "{{fields.anahtar}}",
+   "identifier_field": "anahtar",
+   "summary": "{{tr.name}}",
+   "fields": [
+    {
+     "name": "anahtar",
+     "label": "Kod",
+     "widget": "string",
+     "hint": "Kısa ve benzersiz; küçük harf, rakam ve tire. Sonradan değiştirmeyin.",
+     "pattern": [
+      "^[A-Za-z0-9-]+$",
+      "Sadece harf, rakam ve tire"
+     ]
+    },
+    {
+     "name": "yayinda",
+     "label": "Yayında",
+     "widget": "boolean",
+     "default": true,
+     "required": false
+    },
+    {
+     "name": "grup",
+     "label": "Grup",
+     "widget": "select",
+     "options": [
+      {
+       "value": "cladding",
+       "label": "Cephe Kaplama ve Levha Sistemleri"
+      },
+      {
+       "value": "facade",
+       "label": "Cephe Sistemleri"
+      },
+      {
+       "value": "sliding",
+       "label": "Sürme ve Katlanır Sistemler"
+      },
+      {
+       "value": "windows",
+       "label": "Kapı ve Pencere Sistemleri"
+      },
+      {
+       "value": "interior",
+       "label": "İç Mekân Sistemleri"
+      },
+      {
+       "value": "services",
+       "label": "Tasarım ve Proje Hizmetleri"
+      }
+     ]
+    },
+    {
+     "name": "sira",
+     "label": "Sıra",
+     "widget": "number",
+     "value_type": "int"
+    },
+    {
+     "name": "adres",
+     "label": "Sayfa adresi",
+     "widget": "object",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "string",
+       "required": true,
+       "pattern": [
+        "^[a-z0-9-]+$",
+        "Küçük harf, rakam ve tire; Türkçe karakter yok"
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "string",
+       "required": true,
+       "pattern": [
+        "^[a-z0-9-]+$",
+        "Küçük harf, rakam ve tire; Türkçe karakter yok"
+       ]
+      }
+     ]
+    },
+    {
+     "name": "fotograflar",
+     "label": "Görseller",
+     "widget": "list",
+     "collapsed": true,
+     "fields": [
+      {
+       "name": "gorsel",
+       "label": "Görsel",
+       "widget": "image"
+      },
+      {
+       "name": "alt",
+       "label": "Görsel açıklaması",
+       "widget": "object",
+       "fields": [
+        {
+         "name": "tr",
+         "label": "Türkçe",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "en",
+         "label": "İngilizce",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "katalog",
+     "label": "Katalog (PDF)",
+     "widget": "file",
+     "required": false,
+     "media_folder": "/public/belgeler",
+     "public_folder": "/belgeler"
+    },
+    {
+     "name": "teknik",
+     "label": "Teknik bilgiler",
+     "widget": "list",
+     "required": false,
+     "fields": [
+      {
+       "name": "ad",
+       "label": "Özellik",
+       "widget": "object",
+       "fields": [
+        {
+         "name": "tr",
+         "label": "Türkçe",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "en",
+         "label": "İngilizce",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "deger",
+       "label": "Değer",
+       "widget": "string",
+       "required": false
+      }
+     ]
+    },
+    {
+     "name": "tr",
+     "label": "Türkçe",
+     "widget": "object",
+     "collapsed": true,
+     "fields": [
+      {
+       "name": "name",
+       "label": "Ad",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "lede",
+       "label": "Giriş metni",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "name": "whatIsTitle",
+       "label": "\"Nedir\" başlığı",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "whatIs",
+       "label": "\"Nedir\" metni",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "name": "features",
+       "label": "Özellikler",
+       "widget": "list",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "title",
+         "label": "Başlık",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "text",
+         "label": "Metin",
+         "widget": "text",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "usesTitle",
+       "label": "Kullanım alanları başlığı",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "uses",
+       "label": "Kullanım alanları",
+       "widget": "list",
+       "required": false,
+       "field": {
+        "name": "madde",
+        "label": "Madde",
+        "widget": "text"
+       }
+      },
+      {
+       "name": "approachTitle",
+       "label": "Yaklaşım başlığı",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "steps",
+       "label": "Aşamalar",
+       "widget": "list",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "title",
+         "label": "Başlık",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "text",
+         "label": "Metin",
+         "widget": "text",
+         "required": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "en",
+     "label": "İngilizce",
+     "widget": "object",
+     "collapsed": true,
+     "fields": [
+      {
+       "name": "name",
+       "label": "Ad",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "lede",
+       "label": "Giriş metni",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "name": "whatIsTitle",
+       "label": "\"Nedir\" başlığı",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "whatIs",
+       "label": "\"Nedir\" metni",
+       "widget": "text",
+       "required": false
+      },
+      {
+       "name": "features",
+       "label": "Özellikler",
+       "widget": "list",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "title",
+         "label": "Başlık",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "text",
+         "label": "Metin",
+         "widget": "text",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "usesTitle",
+       "label": "Kullanım alanları başlığı",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "uses",
+       "label": "Kullanım alanları",
+       "widget": "list",
+       "required": false,
+       "field": {
+        "name": "madde",
+        "label": "Madde",
+        "widget": "text"
+       }
+      },
+      {
+       "name": "approachTitle",
+       "label": "Yaklaşım başlığı",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "steps",
+       "label": "Aşamalar",
+       "widget": "list",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "title",
+         "label": "Başlık",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "text",
+         "label": "Metin",
+         "widget": "text",
+         "required": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "sayfalar",
+   "label": "Sayfa metinleri",
+   "files": [
+    {
+     "name": "general",
+     "label": "Genel",
+     "file": "src/icerik/sayfalar/general.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "fotograflar",
+       "label": "Fotoğraflar",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "footer",
+         "label": "Alt bölüm",
+         "widget": "object",
+         "fields": [
+          {
+           "name": "gorsel",
+           "label": "Görsel",
+           "widget": "image"
+          },
+          {
+           "name": "alt",
+           "label": "Görsel açıklaması",
+           "widget": "object",
+           "fields": [
+            {
+             "name": "tr",
+             "label": "Türkçe",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "en",
+             "label": "İngilizce",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "tagline",
+         "label": "Slogan",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "tagline",
+         "label": "Slogan",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "home",
+     "label": "Ana sayfa",
+     "file": "src/icerik/sayfalar/home.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "fotograflar",
+       "label": "Fotoğraflar",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "hero",
+         "label": "Açılış fotoğrafları",
+         "widget": "list",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "gorsel",
+           "label": "Görsel",
+           "widget": "image"
+          },
+          {
+           "name": "alt",
+           "label": "Görsel açıklaması",
+           "widget": "object",
+           "fields": [
+            {
+             "name": "tr",
+             "label": "Türkçe",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "en",
+             "label": "İngilizce",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "intro",
+         "label": "Tanıtım",
+         "widget": "object",
+         "fields": [
+          {
+           "name": "gorsel",
+           "label": "Görsel",
+           "widget": "image"
+          },
+          {
+           "name": "alt",
+           "label": "Görsel açıklaması",
+           "widget": "object",
+           "fields": [
+            {
+             "name": "tr",
+             "label": "Türkçe",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "en",
+             "label": "İngilizce",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "featured",
+         "label": "Öne çıkan",
+         "widget": "object",
+         "fields": [
+          {
+           "name": "gorsel",
+           "label": "Görsel",
+           "widget": "image"
+          },
+          {
+           "name": "alt",
+           "label": "Görsel açıklaması",
+           "widget": "object",
+           "fields": [
+            {
+             "name": "tr",
+             "label": "Türkçe",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "en",
+             "label": "İngilizce",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "careers",
+         "label": "Kariyer",
+         "widget": "object",
+         "fields": [
+          {
+           "name": "gorsel",
+           "label": "Görsel",
+           "widget": "image"
+          },
+          {
+           "name": "alt",
+           "label": "Görsel açıklaması",
+           "widget": "object",
+           "fields": [
+            {
+             "name": "tr",
+             "label": "Türkçe",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "en",
+             "label": "İngilizce",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "hero",
+         "label": "Açılış",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "since",
+           "label": "Yıl açıklaması",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "systems",
+           "label": "Sistemler",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "projects",
+           "label": "Projeler",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "badge",
+           "label": "badge",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "intro",
+         "label": "Tanıtım",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "systems",
+         "label": "Sistemler",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "all",
+           "label": "Tümü bağlantısı",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "steps",
+         "label": "Aşamalar",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          },
+          {
+           "name": "items",
+           "label": "Maddeler",
+           "widget": "list",
+           "collapsed": true,
+           "fields": [
+            {
+             "name": "title",
+             "label": "Başlık",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "text",
+             "label": "Metin",
+             "widget": "text",
+             "required": false
+            },
+            {
+             "name": "drawing",
+             "label": "drawing",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "process",
+         "label": "Süreç",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "items",
+           "label": "Maddeler",
+           "widget": "list",
+           "collapsed": true,
+           "fields": [
+            {
+             "name": "title",
+             "label": "Başlık",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "text",
+             "label": "Metin",
+             "widget": "text",
+             "required": false
+            },
+            {
+             "name": "note",
+             "label": "note",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "drawing",
+             "label": "drawing",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "projects",
+         "label": "Projeler",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "careers",
+         "label": "Kariyer",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          },
+          {
+           "name": "action",
+           "label": "Bağlantı yazısı",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "hero",
+         "label": "Açılış",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "since",
+           "label": "Yıl açıklaması",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "systems",
+           "label": "Sistemler",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "projects",
+           "label": "Projeler",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "badge",
+           "label": "badge",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "intro",
+         "label": "Tanıtım",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "systems",
+         "label": "Sistemler",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          },
+          {
+           "name": "all",
+           "label": "Tümü bağlantısı",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "steps",
+         "label": "Aşamalar",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          },
+          {
+           "name": "items",
+           "label": "Maddeler",
+           "widget": "list",
+           "collapsed": true,
+           "fields": [
+            {
+             "name": "title",
+             "label": "Başlık",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "text",
+             "label": "Metin",
+             "widget": "text",
+             "required": false
+            },
+            {
+             "name": "drawing",
+             "label": "drawing",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "process",
+         "label": "Süreç",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "items",
+           "label": "Maddeler",
+           "widget": "list",
+           "collapsed": true,
+           "fields": [
+            {
+             "name": "title",
+             "label": "Başlık",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "text",
+             "label": "Metin",
+             "widget": "text",
+             "required": false
+            },
+            {
+             "name": "note",
+             "label": "note",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "drawing",
+             "label": "drawing",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "projects",
+         "label": "Projeler",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "careers",
+         "label": "Kariyer",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          },
+          {
+           "name": "action",
+           "label": "Bağlantı yazısı",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "systems",
+     "label": "Sistemler listesi",
+     "file": "src/icerik/sayfalar/systems.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "title",
+         "label": "Başlık",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "title",
+         "label": "Başlık",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "system",
+     "label": "Sistem sayfası ortak metinleri",
+     "file": "src/icerik/sayfalar/system.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "definition",
+         "label": "definition",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "uses",
+         "label": "Kullanım alanları",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "approach",
+         "label": "Yaklaşım başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "othersTitle",
+         "label": "Diğer sistemler başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "definition",
+         "label": "definition",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "uses",
+         "label": "Kullanım alanları",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "approach",
+         "label": "Yaklaşım başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "othersTitle",
+         "label": "Diğer sistemler başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "projects",
+     "label": "Projeler listesi",
+     "file": "src/icerik/sayfalar/projects.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "project",
+     "label": "Proje sayfası ortak metinleri",
+     "file": "src/icerik/sayfalar/project.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "metaDescription",
+         "label": "Google açıklaması ({name}, {location}, {years} yerleri korunmalı)",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "galleryTitle",
+         "label": "Galeri başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "metaDescription",
+         "label": "Google açıklaması ({name}, {location}, {years} yerleri korunmalı)",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "galleryTitle",
+         "label": "Galeri başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "quote",
+     "label": "Teklif al",
+     "file": "src/icerik/sayfalar/quote.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "asideTitle",
+         "label": "Yan kutu başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "needs",
+         "label": "Gerekenler",
+         "widget": "list",
+         "required": false,
+         "field": {
+          "name": "madde",
+          "label": "Madde",
+          "widget": "text"
+         }
+        },
+        {
+         "name": "asideNote",
+         "label": "Yan kutu notu",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "asideTitle",
+         "label": "Yan kutu başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "needs",
+         "label": "Gerekenler",
+         "widget": "list",
+         "required": false,
+         "field": {
+          "name": "madde",
+          "label": "Madde",
+          "widget": "text"
+         }
+        },
+        {
+         "name": "asideNote",
+         "label": "Yan kutu notu",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "about",
+     "label": "Hakkımızda",
+     "file": "src/icerik/sayfalar/about.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "fotograflar",
+       "label": "Fotoğraflar",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "story",
+         "label": "Hikâye",
+         "widget": "object",
+         "fields": [
+          {
+           "name": "gorsel",
+           "label": "Görsel",
+           "widget": "image"
+          },
+          {
+           "name": "alt",
+           "label": "Görsel açıklaması",
+           "widget": "object",
+           "fields": [
+            {
+             "name": "tr",
+             "label": "Türkçe",
+             "widget": "string",
+             "required": false
+            },
+            {
+             "name": "en",
+             "label": "İngilizce",
+             "widget": "string",
+             "required": false
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "title",
+         "label": "Başlık",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "storyTitle",
+         "label": "Hikâye başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "story",
+         "label": "Hikâye",
+         "widget": "list",
+         "required": false,
+         "field": {
+          "name": "madde",
+          "label": "Madde",
+          "widget": "text"
+         }
+        },
+        {
+         "name": "principlesTitle",
+         "label": "Prensipler başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "principlesBody",
+         "label": "Prensipler metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "principles",
+         "label": "Prensipler",
+         "widget": "list",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "text",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "missionTitle",
+         "label": "Misyon başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "mission",
+         "label": "Misyon",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "visionTitle",
+         "label": "Vizyon başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "vision",
+         "label": "Vizyon",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "title",
+         "label": "Başlık",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "storyTitle",
+         "label": "Hikâye başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "story",
+         "label": "Hikâye",
+         "widget": "list",
+         "required": false,
+         "field": {
+          "name": "madde",
+          "label": "Madde",
+          "widget": "text"
+         }
+        },
+        {
+         "name": "principlesTitle",
+         "label": "Prensipler başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "principlesBody",
+         "label": "Prensipler metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "principles",
+         "label": "Prensipler",
+         "widget": "list",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "text",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "missionTitle",
+         "label": "Misyon başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "mission",
+         "label": "Misyon",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "visionTitle",
+         "label": "Vizyon başlığı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "vision",
+         "label": "Vizyon",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "contact",
+     "label": "İletişim",
+     "file": "src/icerik/sayfalar/contact.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "directions",
+         "label": "Yol tarifi yazısı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "whatsappText",
+         "label": "Hazır WhatsApp mesajı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "cardTitle",
+         "label": "cardTitle",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "directions",
+         "label": "Yol tarifi yazısı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "whatsappText",
+         "label": "Hazır WhatsApp mesajı",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "cardTitle",
+         "label": "cardTitle",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "cta",
+         "label": "Sayfa sonu çağrısı",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "body",
+           "label": "Metin",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "privacy",
+     "label": "KVKK",
+     "file": "src/icerik/sayfalar/privacy.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "updated",
+         "label": "Güncelleme tarihi",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "intro",
+         "label": "Tanıtım",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "controllerTitle",
+         "label": "controllerTitle",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "controllerBody",
+         "label": "controllerBody",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "controller",
+         "label": "controller",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "tradeName",
+           "label": "tradeName",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "brand",
+           "label": "brand",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "address",
+           "label": "address",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "email",
+           "label": "email",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "phone",
+           "label": "phone",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "sections",
+         "label": "Bölümler",
+         "widget": "list",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "paragraphs",
+           "label": "Paragraflar",
+           "widget": "list",
+           "required": false,
+           "field": {
+            "name": "madde",
+            "label": "Madde",
+            "widget": "text"
+           }
+          },
+          {
+           "name": "bullets",
+           "label": "Maddeler",
+           "widget": "list",
+           "required": false,
+           "field": {
+            "name": "madde",
+            "label": "Madde",
+            "widget": "text"
+           }
+          }
+         ]
+        },
+        {
+         "name": "applyTitle",
+         "label": "applyTitle",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "apply",
+         "label": "Başvuru metni",
+         "widget": "text",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "updated",
+         "label": "Güncelleme tarihi",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "intro",
+         "label": "Tanıtım",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "controllerTitle",
+         "label": "controllerTitle",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "controllerBody",
+         "label": "controllerBody",
+         "widget": "text",
+         "required": false
+        },
+        {
+         "name": "controller",
+         "label": "controller",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "tradeName",
+           "label": "tradeName",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "brand",
+           "label": "brand",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "address",
+           "label": "address",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "email",
+           "label": "email",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "phone",
+           "label": "phone",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "sections",
+         "label": "Bölümler",
+         "widget": "list",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "paragraphs",
+           "label": "Paragraflar",
+           "widget": "list",
+           "required": false,
+           "field": {
+            "name": "madde",
+            "label": "Madde",
+            "widget": "text"
+           }
+          },
+          {
+           "name": "bullets",
+           "label": "Maddeler",
+           "widget": "list",
+           "required": false,
+           "field": {
+            "name": "madde",
+            "label": "Madde",
+            "widget": "text"
+           }
+          }
+         ]
+        },
+        {
+         "name": "applyTitle",
+         "label": "applyTitle",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "apply",
+         "label": "Başvuru metni",
+         "widget": "text",
+         "required": false
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "name": "notFound",
+     "label": "Bulunamadı sayfası",
+     "file": "src/icerik/sayfalar/notFound.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "tr",
+       "label": "Türkçe",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "en",
+       "label": "İngilizce",
+       "widget": "object",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "meta",
+         "label": "Google başlığı ve açıklaması",
+         "widget": "object",
+         "collapsed": true,
+         "fields": [
+          {
+           "name": "title",
+           "label": "Başlık",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "description",
+           "label": "Açıklama",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "lede",
+         "label": "Giriş metni",
+         "widget": "text",
+         "required": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "name": "ayarlar",
+   "label": "Firma ve ayarlar",
+   "files": [
+    {
+     "name": "ayarlar",
+     "label": "Firma ve ayarlar",
+     "file": "src/icerik/ayarlar.json",
+     "format": "json",
+     "fields": [
+      {
+       "name": "yayinda",
+       "label": "Site yayında (Google’a açık)",
+       "widget": "boolean",
+       "required": false
+      },
+      {
+       "name": "telefonlar",
+       "label": "Telefonlar",
+       "widget": "list",
+       "min": 1,
+       "field": {
+        "name": "telefon",
+        "label": "Telefon",
+        "widget": "string"
+       }
+      },
+      {
+       "name": "whatsapp",
+       "label": "WhatsApp",
+       "widget": "string",
+       "required": true
+      },
+      {
+       "name": "eposta",
+       "label": "E-posta",
+       "widget": "string",
+       "required": true
+      },
+      {
+       "name": "adres",
+       "label": "Adres",
+       "widget": "string",
+       "required": true
+      },
+      {
+       "name": "harita_konumu",
+       "label": "Harita konumu (enlem,boylam)",
+       "widget": "string",
+       "required": false,
+       "hint": "Google Haritalar’da binaya sağ tıklayınca çıkan iki sayı. Adres değişirse bunu da değiştirin."
+      },
+      {
+       "name": "sektor_yili",
+       "label": "Sektöre başlangıç yılı",
+       "widget": "number",
+       "value_type": "int",
+       "min": 1950,
+       "max": 2100
+      },
+      {
+       "name": "calisma_saatleri",
+       "label": "Çalışma saatleri",
+       "widget": "object",
+       "fields": [
+        {
+         "name": "tr",
+         "label": "Türkçe",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "en",
+         "label": "İngilizce",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "ticari_unvan",
+       "label": "Ticari unvan",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "kayitli_adres",
+       "label": "Kayıtlı adres",
+       "widget": "string",
+       "required": false
+      },
+      {
+       "name": "sosyal",
+       "label": "Sosyal medya",
+       "widget": "list",
+       "required": false,
+       "fields": [
+        {
+         "name": "ad",
+         "label": "Ad",
+         "widget": "string",
+         "required": false
+        },
+        {
+         "name": "adres",
+         "label": "Bağlantı",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "markalar",
+       "label": "Çalışılan markalar (kayan logolar)",
+       "widget": "list",
+       "required": false,
+       "fields": [
+        {
+         "name": "ad",
+         "label": "Marka adı",
+         "widget": "string",
+         "required": true
+        },
+        {
+         "name": "logo",
+         "label": "Logo (beyaz zeminli)",
+         "widget": "image"
+        }
+       ]
+      },
+      {
+       "name": "belgeler",
+       "label": "Belgeler",
+       "widget": "list",
+       "required": false,
+       "fields": [
+        {
+         "name": "ad",
+         "label": "Belge adı",
+         "widget": "object",
+         "fields": [
+          {
+           "name": "tr",
+           "label": "Türkçe",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "en",
+           "label": "İngilizce",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "dosya",
+         "label": "Dosya (PDF)",
+         "widget": "file",
+         "media_folder": "/public/belgeler",
+         "public_folder": "/belgeler"
+        }
+       ]
+      },
+      {
+       "name": "yorumlar",
+       "label": "Müşteri yorumları",
+       "widget": "list",
+       "required": false,
+       "fields": [
+        {
+         "name": "metin",
+         "label": "Yorum",
+         "widget": "object",
+         "fields": [
+          {
+           "name": "tr",
+           "label": "Türkçe",
+           "widget": "text",
+           "required": false
+          },
+          {
+           "name": "en",
+           "label": "İngilizce",
+           "widget": "text",
+           "required": false
+          }
+         ]
+        },
+        {
+         "name": "kisi",
+         "label": "Kişi ve kurum",
+         "widget": "string",
+         "required": false
+        }
+       ]
+      },
+      {
+       "name": "fabrika",
+       "label": "Fabrika fotoğrafları",
+       "widget": "list",
+       "collapsed": true,
+       "fields": [
+        {
+         "name": "gorsel",
+         "label": "Görsel",
+         "widget": "image"
+        },
+        {
+         "name": "alt",
+         "label": "Görsel açıklaması",
+         "widget": "object",
+         "fields": [
+          {
+           "name": "tr",
+           "label": "Türkçe",
+           "widget": "string",
+           "required": false
+          },
+          {
+           "name": "en",
+           "label": "İngilizce",
+           "widget": "string",
+           "required": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+  "anahtar": "makyol-head-office",
+  "yayinda": true,
+  "one_cikan": true,
+  "ad": {
+    "tr": "Makyol Merkez Ofis ve Ek Bina",
+    "en": "Makyol Head Office and Annex"
+  },
+  "adres": {
+    "tr": "makyol-merkez-ofis-ve-ek-bina",
+    "en": "makyol-head-office-and-annex"
+  },
+  "sehir": {
+    "tr": "İstanbul",
+    "en": "Istanbul"
+  },
+  "ilce": "Beşiktaş",
+  "baslangic": 2026,
+  "bitis": 2026,
+  "tur": "office",
+  "isveren": "Makyol İnşaat",
+  "alan_m2": null,
+  "sistemler": [
+    "compositePanel"
+  ],
+  "aciklama": {
+    "tr": "Makyol İnşaat merkez ofis binasının yenilenmesi ve ek bina projesinde doğrama, kompozit ve cam işlerini Studio 13 Mimarlık bünyesinde, Saygın Proje ortaklığıyla yürüttük ve Haziran 2026’da teslim ettik. Tedarikçimiz Metatek Alüminyum oldu.",
+    "en": "For the renovation of the Makyol İnşaat head office and its new annex, we carried out the window, composite and glazing works under Studio 13 Mimarlık in partnership with Saygın Proje, with handover in June 2026. Our supplier was Metatek Alüminyum."
+  },
+  "kapsam": {
+    "tr": [
+      "Alüminyum doğrama",
+      "Kompozit panel kaplama",
+      "Kompozit saçak",
+      "Cam işleri"
+    ],
+    "en": [
+      "Aluminium windows and doors",
+      "Composite panel cladding",
+      "Composite canopy",
+      "Glazing works"
+    ]
+  },
+  "fotograflar": [
+    {
+      "gorsel": "/src/gorseller/makyol-merkez-ofis-1.webp",
+      "alt": {
+        "tr": "Makyol İnşaat merkez ofis binası",
+        "en": "Makyol İnşaat head office building"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/makyol-merkez-ofis-2.webp",
+      "alt": {
+        "tr": "Makyol İnşaat merkez ofis binası, ön cephe",
+        "en": "Makyol İnşaat head office building, front facade"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/makyol-merkez-ofis-3.webp",
+      "alt": {
+        "tr": "Makyol İnşaat merkez ofis binası, bahçe cephesi",
+        "en": "Makyol İnşaat head office building, garden side"
+      },
+      "gorsellestirme": false,
+      "odak": "ust"
+    },
+    {
+      "gorsel": "/src/gorseller/makyol-merkez-ofis-4.webp",
+      "alt": {
+        "tr": "Makyol İnşaat ek binası, kompozit saçak",
+        "en": "Makyol İnşaat annex building, composite canopy"
+      },
+      "gorsellestirme": false
+    },
+    {
+      "gorsel": "/src/gorseller/makyol-merkez-ofis-5.webp",
+      "alt": {
+        "tr": "Makyol İnşaat ek binası, bahçe görünüşü",
+        "en": "Makyol İnşaat annex building, garden view"
+      },
+      "gorsellestirme": false
+    }
+  ]
+}

@@ -2,31 +2,24 @@
   "fotograflar": {
     "hero": [
       {
-        "gorsel": "/src/gorseller/nisantasi-nur-apartmani-1.webp",
+        "gorsel": "/src/gorseller/tekmak-merkez-ofis-1.webp",
         "alt": {
-          "tr": "Nişantaşı Nur Apartmanı",
-          "en": "Nişantaşı Nur Apartment"
+          "tr": "Tekmak Merkez Ofis Binası",
+          "en": "Tekmak Head Office"
         }
       },
       {
-        "gorsel": "/src/gorseller/balmumcu-ofis-2.webp",
+        "gorsel": "/src/gorseller/oryapark-residence-1.webp",
         "alt": {
-          "tr": "Balmumcu Ofis",
-          "en": "Balmumcu Office"
+          "tr": "Oryapark Residence",
+          "en": "Oryapark Residence"
         }
       },
       {
-        "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-4.webp",
+        "gorsel": "/src/gorseller/makyol-merkez-ofis-1.webp",
         "alt": {
-          "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
-          "en": "Sarıtaş Office and Production Building, Gebze"
-        }
-      },
-      {
-        "gorsel": "/src/gorseller/emlak-konut-koy-zekeriya-1.webp",
-        "alt": {
-          "tr": "Emlak Konut Köy Zekeriya",
-          "en": "Emlak Konut Köy Zekeriya"
+          "tr": "Makyol Merkez Ofis ve Ek Bina",
+          "en": "Makyol Head Office and Annex"
         }
       }
     ],

@@ -1,5 +1,6 @@
 ---
-import Markalar from '../parcalar/Markalar.astro'; import Konum from '../parcalar/Konum.astro';
+import Markalar from '../parcalar/Markalar.astro'; import Kariyer from '../parcalar/Kariyer.astro';
+import Konum from '../parcalar/Konum.astro';
 import '../stil/ana.css';
 import { getImage } from 'astro:assets';
 import Foto from '../parcalar/Foto.astro'; import Cagri from '../parcalar/Cagri.astro'; import CepheCizimi from '../parcalar/CepheCizimi.astro'; import CepheDene from '../parcalar/CepheDene.astro';
@@ -12,10 +13,13 @@ const gruplar = Object.keys(GRUPLAR).map((g) => ({ g, l: sistemler.filter((x) =>
 const onizleme = new Map(await Promise.all(sistemler.map(async (x) => { const g = gorsel(x.fotograflar[0].gorsel); return [x, (await getImage({ src: g, width: Math.min(g.width, 1200) })).src]; })));
 // Açılış fotoğrafı bir projeye aitse adı ve bağlantısı kendiliğinden gelir
 const kareler = await Promise.all(f.hero.map(async (x) => { const g = gorsel(x.gorsel), p = projeler.find((y) => y.fotograflar.some((z) => z.gorsel === x.gorsel)), ust = p?.fotograflar.find((z) => z.gorsel === x.gorsel).odak === 'ust'; return { ust, src: (await getImage({ src: g, width: Math.min(g.width, 1600) })).src, alt: x.alt[dil], ad: p?.ad[dil] ?? x.alt[dil], yer: p ? `${yer(p, dil)}, ${yillar(p)}` : '', url: p ? u(sayfaYolu(dil, 'projects', p.adres[dil])) : u(sayfaYolu(dil, 'projects')) }; }));
+// Açılış başlığı: harfler pencere kanadı gibi sırayla açılır (yalnız CSS)
+let sira = 0;
+const kelimeler = s.hero.title.trim().toLocaleUpperCase(dil === 'tr' ? 'tr-TR' : 'en').split(/\s+/).map((k) => [...k].map((h) => [h, sira++]));
 const SUTUN = [0, 31, 54, 77, 100], SATIR = [0, 30, 78, 100];
 ---
 <section class="acilis">
-  <div class="acilis-yazi"><h1>{s.hero.title}</h1><p>{m.acilis}</p><div class="butonlar"><a class="btn acik" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a><a class="btn cizgi" href={u(sayfaYolu(dil, 'projects'))}>{m.projeGor}</a></div></div>
+  <div class="acilis-yazi"><h1 class:list={['kanat', { alta: kelimeler.length < 4 }]} style={`--uzun:${Math.max(8, ...kelimeler.map((k) => k.length))}`} aria-label={s.hero.title}>{kelimeler.map((k) => <><span>{k.map(([h, n]) => <i style={`--n:${n}`}>{h}</i>)}</span>{' '}</>)}</h1><p>{m.acilis}</p><div class="butonlar"><a class="btn acik" href={u(sayfaYolu(dil, 'quote'))}>{m.teklif}</a><a class="btn cizgi" href={u(sayfaYolu(dil, 'projects'))}>{m.projeGor}</a></div></div>
   <div class="duvar" data-kareler={JSON.stringify(kareler)} data-sutun={SUTUN.join()} data-satir={SATIR.join()}>
     <div class="cam"><Foto foto={{ ...f.hero[0], odak: kareler[0].ust ? 'ust' : '' }} dil={dil} oncelik sizes="(max-width:960px) 100vw, 60vw" /><div class="yeni-cam" aria-hidden="true"></div><div class="perde" aria-hidden="true">{SATIR.slice(0, -1).flatMap((y, b) => SUTUN.slice(0, -1).map((x, a) => <b style={`left:${x}%;top:${y}%;width:${SUTUN[a + 1] - x}%;height:${SATIR[b + 1] - y}%;--g:${(150 + a * 130 + b * 110)}ms`} />))}</div><div class="parilti" aria-hidden="true"></div>
       {SUTUN.slice(1, -1).map((x) => <i class="dikey" style={`left:${x}%`} />)}{SATIR.slice(1, -1).map((y) => <i class="yatay" style={`top:${y}%`} />)}</div>
@@ -56,7 +60,7 @@ const SUTUN = [0, 31, 54, 77, 100], SATIR = [0, 30, 78, 100];
 
 <Markalar dil={dil} />
 {ayarlar.yorumlar.length > 0 && <section class="bolum"><div class="sar"><h2 class="kucuk">{m.yorumlar}</h2><ul class="yorumlar">{ayarlar.yorumlar.map((x) => <li><blockquote>{x.metin[dil]}</blockquote><p>{x.kisi}</p></li>)}</ul></div></section>}
-<section class="bolum" id="kariyer"><div class="sar iki"><figure><Foto foto={f.careers} dil={dil} sizes="(max-width:960px) 100vw, 620px" /></figure><div class="yazi"><h2>{s.careers.title}</h2><p>{s.careers.body}</p><a class="ok" href={`mailto:${ayarlar.eposta}?subject=${encodeURIComponent(m.kariyer)}`}>{s.careers.action}</a></div></div></section>
+<Kariyer dil={dil} />
 <Konum dil={dil} />
 <Cagri dil={dil} cta={sayfalar.projects[dil].cta} />
 

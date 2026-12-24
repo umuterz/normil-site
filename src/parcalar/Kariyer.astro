@@ -1,0 +1,37 @@
+---
+// Kariyer: iskeleli kare, bölüm ekrana gelince panel panel bitmiş cepheye dönüşür
+import '../stil/kariyer.css';
+import Foto from './Foto.astro';
+import { ayarlar, sayfalar } from '../lib/veri.js';
+import { M } from '../lib/metin.js';
+const { dil } = Astro.props, m = M[dil], s = sayfalar.home[dil].careers, f = sayfalar.home.fotograflar;
+const SUTUN = 5, SATIR = 6, olcu = '(max-width:960px) 100vw, 620px';
+---
+<section class="bolum lacivert" id="kariyer"><div class="sar iki">
+  <figure>
+    <div class="donusum"><Foto foto={f.careers} dil={dil} sizes={olcu} />
+      <div class="santiye" aria-hidden="true"><Foto foto={f.careersBefore} dil={dil} alt="" sizes={olcu} />
+        {Array.from({ length: SUTUN * SATIR }, (_, i) => { const a = i % SUTUN, b = Math.floor(i / SUTUN); return <b style={`left:${a * 100 / SUTUN}%;top:${b * 100 / SATIR}%;background-position:${a * 100 / (SUTUN - 1)}% ${b * 100 / (SATIR - 1)}%;--g:${(SATIR - 1 - b) * 190 + a * 70}ms`} />; })}</div>
+    </div>
+    <figcaption><span>{f.careers.alt[dil]}</span><button type="button" hidden data-once={s.before} data-sonra={s.after}>{s.before}</button></figcaption>
+  </figure>
+  <div class="yazi"><h2>{s.title}</h2><p>{s.body}</p>
+    <ul>{s.items.map((x) => <li><h3>{x.title}</h3><p>{x.text}</p></li>)}</ul>
+    <a class="btn acik" href={`mailto:${ayarlar.eposta}?subject=${encodeURIComponent(m.kariyer)}`}>{s.action}</a></div>
+</div></section>
+<script>
+  const kutu = document.querySelector('#kariyer .donusum'), dugme = document.querySelector('#kariyer figcaption button');
+  const [bitmis, once] = kutu.querySelectorAll('img');
+  const goster = (tamam) => { kutu.classList.toggle('tamam', tamam); dugme.textContent = tamam ? dugme.dataset.once : dugme.dataset.sonra; };
+  const kur = async () => {
+    bitmis.loading = once.loading = 'eager';
+    try { await Promise.all([bitmis.decode(), once.decode()]); } catch { return; }
+    kutu.style.setProperty('--bitmis', `url("${bitmis.currentSrc}")`);
+    dugme.hidden = false;
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { kutu.classList.add('hazir'); goster(true); return; }
+    kutu.classList.add('hazir'); goster(false);
+    new IntersectionObserver((k, g) => { if (k.some((x) => x.isIntersecting)) { g.disconnect(); setTimeout(() => goster(true), 500); } }, { threshold: 0.5 }).observe(kutu);
+  };
+  dugme.addEventListener('click', () => goster(!kutu.classList.contains('tamam')));
+  new IntersectionObserver((k, g) => { if (k.some((x) => x.isIntersecting)) { g.disconnect(); kur(); } }, { rootMargin: '600px' }).observe(kutu);
+</script>

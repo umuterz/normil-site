@@ -38,10 +38,17 @@
       }
     },
     "careers": {
-      "gorsel": "/src/gorseller/saritas-ofis-ve-uretim-binasi-gebze-5.webp",
+      "gorsel": "/src/gorseller/kariyer-bitmis.webp",
       "alt": {
-        "tr": "Sarıtaş Ofis ve Üretim Binası, Gebze",
-        "en": "Sarıtaş Office and Production Building, Gebze"
+        "tr": "Oryapark Residence, Ümraniye",
+        "en": "Oryapark Residence, Ümraniye"
+      }
+    },
+    "careersBefore": {
+      "gorsel": "/src/gorseller/kariyer-santiye.webp",
+      "alt": {
+        "tr": "Oryapark Residence, montaj aşaması",
+        "en": "Oryapark Residence, during installation"
       }
     }
   },
@@ -51,7 +58,7 @@
       "description": "Normil; alüminyum cephe sistemleri, kompozit kaplama, silikon cephe, doğrama ve mimari projelendirme çözümleriyle modern yapılara değer katar."
     },
     "hero": {
-      "title": "Binanın şehre bakan yüzü.",
+      "title": "Yapının yeni standardı",
       "since": "yılından bu yana sektörde",
       "systems": "sistem ve hizmet",
       "projects": "referans proje",
@@ -122,9 +129,25 @@
       "body": "Uygulama alanlarımızdan seçili projeler."
     },
     "careers": {
-      "title": "Cepheyi birlikte kuruyoruz",
-      "body": "Alüminyum cephe, kapı, pencere, sürme ve mimari sistem uygulamalarında kaliteyi, teknik disiplini ve estetik bakış açısını önemseyen çalışma arkadaşları arıyoruz.",
-      "action": "Bize yazın"
+      "title": "Cepheyi birlikte kuralım",
+      "body": "Projelendirmeden imalata, imalattan montaja, işini titizlikle yapan ekip arkadaşları arıyoruz.",
+      "items": [
+        {
+          "title": "Kalite",
+          "text": "Her birleşimde, her katta aynı özen."
+        },
+        {
+          "title": "Teknik disiplin",
+          "text": "Projeye, ölçüye ve iş güvenliğine bağlı çalışma."
+        },
+        {
+          "title": "Estetik bakış",
+          "text": "Detayı cephenin bütünüyle birlikte görmek."
+        }
+      ],
+      "action": "Bize katılın",
+      "before": "Şantiye hâlini göster",
+      "after": "Bitmiş hâlini göster"
     }
   },
   "en": {
@@ -133,7 +156,7 @@
       "description": "Normil adds value to modern buildings with aluminium facade systems, composite cladding, structural silicone facades, windows and architectural design."
     },
     "hero": {
-      "title": "The face a building turns to the city.",
+      "title": "The new standard in building",
       "since": "in the sector since",
       "systems": "systems and services",
       "projects": "reference projects",
@@ -204,9 +227,25 @@
       "body": "Selected projects from our work."
     },
     "careers": {
-      "title": "We build facades together",
-      "body": "We are looking for colleagues who care about quality, technical discipline and a sense of design in aluminium facade, door, window, sliding and architectural systems.",
-      "action": "Write to us"
+      "title": "Let’s build the facade together",
+      "body": "From design to fabrication and installation, we are looking for colleagues who take care in their work.",
+      "items": [
+        {
+          "title": "Quality",
+          "text": "The same care at every joint, on every floor."
+        },
+        {
+          "title": "Technical discipline",
+          "text": "Working true to the drawings, the dimensions and site safety."
+        },
+        {
+          "title": "An eye for design",
+          "text": "Seeing each detail as part of the whole facade."
+        }
+      ],
+      "action": "Join us",
+      "before": "Show it under construction",
+      "after": "Show it finished"
     }
   }
 }

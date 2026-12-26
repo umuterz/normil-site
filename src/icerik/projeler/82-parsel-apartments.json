@@ -31,20 +31,21 @@
   },
   "fotograflar": [
     {
+      "gorsel": "/src/gorseller/82-parsel-konutlari-2.webp",
+      "alt": {
+        "tr": "82 Parsel Konutları",
+        "en": "82 Parsel Apartments"
+      },
+      "gorsellestirme": true,
+      "odak": "ust"
+    },
+    {
       "gorsel": "/src/gorseller/82-parsel-konutlari-1.webp",
       "alt": {
         "tr": "82 Parsel Konutları",
         "en": "82 Parsel Apartments"
       },
       "gorsellestirme": false
-    },
-    {
-      "gorsel": "/src/gorseller/82-parsel-konutlari-2.webp",
-      "alt": {
-        "tr": "82 Parsel Konutları",
-        "en": "82 Parsel Apartments"
-      },
-      "gorsellestirme": true
     },
     {
       "gorsel": "/src/gorseller/82-parsel-konutlari-3.webp",

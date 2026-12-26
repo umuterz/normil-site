@@ -31,6 +31,14 @@
   },
   "fotograflar": [
     {
+      "gorsel": "/src/gorseller/iufm-resmi-kurum-binalari-genel.webp",
+      "alt": {
+        "tr": "İstanbul Finans Merkezi, genel görünüm",
+        "en": "Istanbul Financial Center, overall view"
+      },
+      "gorsellestirme": true
+    },
+    {
       "gorsel": "/src/gorseller/iufm-resmi-kurum-binalari-1.webp",
       "alt": {
         "tr": "IUFM Resmî Kurum Binaları",

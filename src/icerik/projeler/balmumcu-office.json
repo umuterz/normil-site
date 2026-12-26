@@ -31,15 +31,16 @@
   },
   "fotograflar": [
     {
-      "gorsel": "/src/gorseller/balmumcu-ofis-1.webp",
+      "gorsel": "/src/gorseller/balmumcu-ofis-2.webp",
       "alt": {
         "tr": "Balmumcu Ofis",
         "en": "Balmumcu Office"
       },
-      "gorsellestirme": false
+      "gorsellestirme": false,
+      "odak": "ust"
     },
     {
-      "gorsel": "/src/gorseller/balmumcu-ofis-2.webp",
+      "gorsel": "/src/gorseller/balmumcu-ofis-1.webp",
       "alt": {
         "tr": "Balmumcu Ofis",
         "en": "Balmumcu Office"

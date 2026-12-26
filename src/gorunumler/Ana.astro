@@ -53,7 +53,7 @@ const SUTUN = [0, 31, 54, 77, 100], SATIR = [0, 30, 78, 100];
 
 <section class="bolum beyaz vitrin">
   <div class="sar"><div class="baslik"><div><h2>{s.projects.title}</h2><p>{s.projects.body}</p></div><div class="vitrin-sag"><a class="ok" href={u(sayfaYolu(dil, 'projects'))}>{m.tumProjeler}</a><div class="yon koyu"><button type="button" data-kay="-1" aria-label={m.onceki}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg></button><button type="button" data-kay="1" aria-label={m.sonrakiF}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg></button></div></div></div></div>
-  <ul class="serit">{vitrin.map((p) => { const k = kapak(p), g = gorsel(k.gorsel); return <li class={g.width / g.height > 1.2 ? 'genis' : 'dar'}><a href={u(sayfaYolu(dil, 'projects', p.adres[dil]))}><span class="cerceve"><Foto foto={k} dil={dil} alt="" sizes="(max-width:640px) 84vw, 680px" /></span><h3>{p.ad[dil]}</h3><p>{yer(p, dil)}, {yillar(p)}</p></a></li>; })}</ul>
+  <ul class="serit">{vitrin.map((p) => { const k = kapak(p), g = gorsel(k.gorsel); return <li class={g.width / g.height > 1.2 ? 'genis' : 'dar'}><a href={u(sayfaYolu(dil, 'projects', p.adres[dil]))}><span class="cerceve"><Foto foto={k} dil={dil} alt="" sizes="(max-width:640px) 84vw, 680px" />{k.gorsellestirme && <span class="etiket">{m.gorsellestirme}</span>}</span><h3>{p.ad[dil]}</h3><p>{yer(p, dil)}, {yillar(p)}</p></a></li>; })}</ul>
 </section>
 
 <CepheDene dil={dil} />

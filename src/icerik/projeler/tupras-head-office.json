@@ -36,7 +36,8 @@
         "tr": "Tüpraş Genel Müdürlük Binası",
         "en": "Tüpraş Head Office Building"
       },
-      "gorsellestirme": true
+      "gorsellestirme": true,
+      "odak": "ust"
     },
     {
       "gorsel": "/src/gorseller/tupras-genel-mudurluk-binasi-2.webp",

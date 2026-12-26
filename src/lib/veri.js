@@ -26,8 +26,8 @@ export const harita = `https://www.google.com/maps/dir/?api=1&destination=${enco
 export const haritaGomme = (dil) => `https://www.google.com/maps?q=${encodeURIComponent(ayarlar.harita_konumu ? `${nokta} (Normil Yapı Sistemleri)` : nokta)}&hl=${dil}&z=16&output=embed`;
 export const yillar = (p) => (p.baslangic === p.bitis ? `${p.bitis}` : `${p.baslangic}–${p.bitis}`);
 export const yer = (p, dil) => [p.ilce, p.sehir[dil]].filter(Boolean).join(', ');
-// Kapak: varsa gerçek fotoğraf, yoksa ilk görsel
-export const kapak = (p) => p.fotograflar.find((f) => !f.gorsellestirme) ?? p.fotograflar[0];
+// Kapak: listedeki ilk görsel
+export const kapak = (p) => p.fotograflar[0];
 export const kisalt = (d, n = 155) => {
   if (d.length <= n) return d;
   const ilk = d.split(/(?<=[.!?])\s/)[0];

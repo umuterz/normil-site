@@ -31,7 +31,7 @@
   },
   "fotograflar": [
     {
-      "gorsel": "/src/gorseller/kagithane-ofis-1.webp",
+      "gorsel": "/src/gorseller/kagithane-ofis-2.webp",
       "alt": {
         "tr": "Kağıthane Ofis",
         "en": "Kağıthane Office"
@@ -39,7 +39,7 @@
       "gorsellestirme": false
     },
     {
-      "gorsel": "/src/gorseller/kagithane-ofis-2.webp",
+      "gorsel": "/src/gorseller/kagithane-ofis-1.webp",
       "alt": {
         "tr": "Kağıthane Ofis",
         "en": "Kağıthane Office"

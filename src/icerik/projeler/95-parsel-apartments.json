@@ -31,7 +31,7 @@
   },
   "fotograflar": [
     {
-      "gorsel": "/src/gorseller/95-parsel-konutlari-1.webp",
+      "gorsel": "/src/gorseller/95-parsel-konutlari-2.webp",
       "alt": {
         "tr": "95 Parsel Konutları",
         "en": "95 Parsel Apartments"
@@ -39,7 +39,7 @@
       "gorsellestirme": false
     },
     {
-      "gorsel": "/src/gorseller/95-parsel-konutlari-2.webp",
+      "gorsel": "/src/gorseller/95-parsel-konutlari-1.webp",
       "alt": {
         "tr": "95 Parsel Konutları",
         "en": "95 Parsel Apartments"

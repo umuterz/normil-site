@@ -366,6 +366,7 @@
      "name": "fotograflar",
      "label": "Fotoğraflar",
      "widget": "list",
+     "hint": "İlk sıradaki görsel projenin kapağıdır.",
      "collapsed": true,
      "fields": [
       {
